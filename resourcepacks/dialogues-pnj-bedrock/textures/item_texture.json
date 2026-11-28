@@ -178,6 +178,9 @@
     },
     "poubelle": {
       "textures": "textures/items/poubelle"
+    },
+    "dent_glouton": {
+      "textures": "textures/items/dent_glouton"
     }
   }
 }

@@ -921,6 +921,17 @@
           "allow_offhand": true,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:dent_glouton",
+        "bedrock_identifier": "rpgplugin:dent_glouton",
+        "display_name": "Dent de Glouton",
+        "bedrock_options": {
+          "icon": "dent_glouton",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [
