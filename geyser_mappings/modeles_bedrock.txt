@@ -30,6 +30,8 @@ dragon_mere_fly
 dragonnet
 ecouteur
 gelee
+glouton
+glouton_mache
 golem_poche
 loup_monture
 luciole
