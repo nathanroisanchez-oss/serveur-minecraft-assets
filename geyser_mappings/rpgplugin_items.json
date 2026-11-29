@@ -932,6 +932,17 @@
           "allow_offhand": true,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:dent_samehada",
+        "bedrock_identifier": "rpgplugin:dent_samehada",
+        "display_name": "Dent de Samehada",
+        "bedrock_options": {
+          "icon": "dent_samehada",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [
