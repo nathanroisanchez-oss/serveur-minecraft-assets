@@ -1,0 +1,38 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:hod",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/hod"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.hod"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.hod.idle",
+    "walk": "animation.rpgplugin.hod.walk",
+    "alerte": "animation.rpgplugin.hod.alerte",
+    "attack": "animation.rpgplugin.hod.attack",
+    "renifle": "animation.rpgplugin.hod.renifle",
+    "course": "animation.rpgplugin.hod.course"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}
