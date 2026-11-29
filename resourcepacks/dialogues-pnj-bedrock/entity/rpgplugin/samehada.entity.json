@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:samehada",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/samehada"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.samehada"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.samehada.idle",
+    "walk": "animation.rpgplugin.samehada.walk",
+    "charge": "animation.rpgplugin.samehada.charge",
+    "attack": "animation.rpgplugin.samehada.attack",
+    "tail": "animation.rpgplugin.samehada.tail",
+    "grab": "animation.rpgplugin.samehada.grab",
+    "jump": "animation.rpgplugin.samehada.jump",
+    "death": "animation.rpgplugin.samehada.death"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

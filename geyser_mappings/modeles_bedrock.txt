@@ -45,6 +45,8 @@ poubelle
 poubelle_ouverte
 renardeau
 sabaku
+samehada
+samehada_grab
 scorpion_geant
 scorpion_geant_corpse
 titan_cochon

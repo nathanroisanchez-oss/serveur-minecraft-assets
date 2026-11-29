@@ -181,6 +181,9 @@
     },
     "dent_glouton": {
       "textures": "textures/items/dent_glouton"
+    },
+    "dent_samehada": {
+      "textures": "textures/items/dent_samehada"
     }
   }
 }
