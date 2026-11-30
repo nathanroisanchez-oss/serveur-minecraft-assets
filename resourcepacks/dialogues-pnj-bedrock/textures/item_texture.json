@@ -182,6 +182,9 @@
     "dent_glouton": {
       "textures": "textures/items/dent_glouton"
     },
+    "plume_harpie": {
+      "textures": "textures/items/plume_harpie"
+    },
     "dent_samehada": {
       "textures": "textures/items/dent_samehada"
     }

@@ -1,0 +1,38 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:harpie",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/harpie"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.harpie"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.harpie.idle",
+    "walk": "animation.rpgplugin.harpie.walk",
+    "attack": "animation.rpgplugin.harpie.attack",
+    "jet": "animation.rpgplugin.harpie.jet",
+    "death": "animation.rpgplugin.harpie.death",
+    "spawn": "animation.rpgplugin.harpie.spawn"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

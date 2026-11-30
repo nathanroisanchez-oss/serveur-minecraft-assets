@@ -935,6 +935,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:plume_harpie",
+        "bedrock_identifier": "rpgplugin:plume_harpie",
+        "display_name": "Plume de Harpie",
+        "bedrock_options": {
+          "icon": "plume_harpie",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:dent_samehada",
         "bedrock_identifier": "rpgplugin:dent_samehada",
         "display_name": "Dent de Samehada",

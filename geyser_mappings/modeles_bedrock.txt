@@ -33,6 +33,7 @@ gelee
 glouton
 glouton_mache
 golem_poche
+harpie
 hod
 loup_monture
 luciole
