@@ -182,6 +182,30 @@
     "dent_glouton": {
       "textures": "textures/items/dent_glouton"
     },
+    "baguette": {
+      "textures": "textures/items/baguette"
+    },
+    "baguette_feu": {
+      "textures": "textures/items/baguette_feu"
+    },
+    "baguette_givre": {
+      "textures": "textures/items/baguette_givre"
+    },
+    "baguette_vent": {
+      "textures": "textures/items/baguette_vent"
+    },
+    "baguette_terre": {
+      "textures": "textures/items/baguette_terre"
+    },
+    "baguette_eau": {
+      "textures": "textures/items/baguette_eau"
+    },
+    "baguette_foudre": {
+      "textures": "textures/items/baguette_foudre"
+    },
+    "baguette_vide": {
+      "textures": "textures/items/baguette_vide"
+    },
     "plume_harpie": {
       "textures": "textures/items/plume_harpie"
     },

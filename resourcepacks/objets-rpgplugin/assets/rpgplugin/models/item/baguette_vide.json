@@ -1,0 +1,7 @@
+{
+ "parent": "rpgplugin:item/baguette",
+ "textures": {
+  "0": "rpgplugin:item/baguette_vide",
+  "particle": "rpgplugin:item/baguette_vide"
+ }
+}

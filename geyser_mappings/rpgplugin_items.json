@@ -4,6 +4,118 @@
     "minecraft:stick": [
       {
         "type": "definition",
+        "model": "rpgplugin:baguette",
+        "bedrock_identifier": "rpgplugin:baguette",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_feu",
+        "bedrock_identifier": "rpgplugin:baguette_feu",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_feu",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_givre",
+        "bedrock_identifier": "rpgplugin:baguette_givre",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_givre",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_vent",
+        "bedrock_identifier": "rpgplugin:baguette_vent",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_vent",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_terre",
+        "bedrock_identifier": "rpgplugin:baguette_terre",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_terre",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_eau",
+        "bedrock_identifier": "rpgplugin:baguette_eau",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_eau",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_foudre",
+        "bedrock_identifier": "rpgplugin:baguette_foudre",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_foudre",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_vide",
+        "bedrock_identifier": "rpgplugin:baguette_vide",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_vide",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:revolver",
         "bedrock_identifier": "rpgplugin:revolver",
         "display_name": "Revolver",
