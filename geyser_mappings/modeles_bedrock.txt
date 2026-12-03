@@ -29,6 +29,7 @@ dragon_mere_climb
 dragon_mere_fly
 dragonnet
 ecouteur
+esprit_loup
 gelee
 glouton
 glouton_mache

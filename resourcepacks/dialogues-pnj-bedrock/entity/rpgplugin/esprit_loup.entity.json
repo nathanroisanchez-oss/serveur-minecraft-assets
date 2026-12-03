@@ -1,0 +1,35 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:esprit_loup",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/esprit_loup"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.esprit_loup"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.esprit_loup.idle",
+    "walk": "animation.rpgplugin.esprit_loup.walk",
+    "attack": "animation.rpgplugin.esprit_loup.attack"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}
