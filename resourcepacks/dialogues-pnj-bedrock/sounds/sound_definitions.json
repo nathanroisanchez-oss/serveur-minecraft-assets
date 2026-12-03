@@ -5247,6 +5247,60 @@
       "sounds": [
         "sounds/pnjvoix/mage_baguette_sac_plein"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.quand_la_barre_est_vide.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_quand_la_barre_est_vide_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.quand_la_barre_est_vide.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_quand_la_barre_est_vide_rappel"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.quand_la_barre_est_vide.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_quand_la_barre_est_vide_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.quand_la_barre_est_vide.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_quand_la_barre_est_vide_terminee"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.mille_et_une_plantes.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_mille_et_une_plantes_propose"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.mille_et_une_plantes.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_mille_et_une_plantes_rappel"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.mille_et_une_plantes.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_mille_et_une_plantes_recompense"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.mille_et_une_plantes.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_mille_et_une_plantes_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.retour_aupres_d_oz.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_retour_aupres_d_oz_recompense"
+      ]
     }
   }
 }
