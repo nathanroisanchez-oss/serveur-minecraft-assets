@@ -4289,5 +4289,85 @@
     "sounds": [
       "pnjvoix:melisselherboriste_refus"
     ]
+  },
+  "pnj.ozlemage.la_vraie_magie.propose": {
+    "sounds": [
+      "pnjvoix:mage_la_vraie_magie_propose"
+    ]
+  },
+  "pnj.ozlemage.la_vraie_magie.rappel": {
+    "sounds": [
+      "pnjvoix:mage_la_vraie_magie_rappel"
+    ]
+  },
+  "pnj.ozlemage.la_vraie_magie.recompense": {
+    "sounds": [
+      "pnjvoix:mage_la_vraie_magie_recompense"
+    ]
+  },
+  "pnj.ozlemage.la_vraie_magie.terminee": {
+    "sounds": [
+      "pnjvoix:mage_la_vraie_magie_terminee"
+    ]
+  },
+  "pnj.ozlemage.la_vraie_magie.verrouillee": {
+    "sounds": [
+      "pnjvoix:mage_la_vraie_magie_verrouillee"
+    ]
+  },
+  "pnj.ozlemage.le_bois_qui_te_ressemble.propose": {
+    "sounds": [
+      "pnjvoix:mage_le_bois_qui_te_ressemble_propose"
+    ]
+  },
+  "pnj.ozlemage.le_bois_qui_te_ressemble.rappel": {
+    "sounds": [
+      "pnjvoix:mage_le_bois_qui_te_ressemble_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_bois_qui_te_ressemble.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_bois_qui_te_ressemble_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_bois_qui_te_ressemble.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_bois_qui_te_ressemble_terminee"
+    ]
+  },
+  "pnj.ozlemage.sans_poudre_ni_meche.propose": {
+    "sounds": [
+      "pnjvoix:mage_sans_poudre_ni_meche_propose"
+    ]
+  },
+  "pnj.ozlemage.sans_poudre_ni_meche.rappel": {
+    "sounds": [
+      "pnjvoix:mage_sans_poudre_ni_meche_rappel"
+    ]
+  },
+  "pnj.ozlemage.sans_poudre_ni_meche.recompense": {
+    "sounds": [
+      "pnjvoix:mage_sans_poudre_ni_meche_recompense"
+    ]
+  },
+  "pnj.ozlemage.sans_poudre_ni_meche.terminee": {
+    "sounds": [
+      "pnjvoix:mage_sans_poudre_ni_meche_terminee"
+    ]
+  },
+  "pnj.ozlemage.baguette.bois_choisi": {
+    "sounds": [
+      "pnjvoix:mage_baguette_bois_choisi"
+    ]
+  },
+  "pnj.ozlemage.baguette.baguette_perdue": {
+    "sounds": [
+      "pnjvoix:mage_baguette_baguette_perdue"
+    ]
+  },
+  "pnj.ozlemage.baguette.sac_plein": {
+    "sounds": [
+      "pnjvoix:mage_baguette_sac_plein"
+    ]
   }
 }

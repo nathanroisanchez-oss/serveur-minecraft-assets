@@ -5151,6 +5151,102 @@
       "sounds": [
         "sounds/pnjvoix/melisselherboriste_refus"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.la_vraie_magie.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_vraie_magie_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_vraie_magie.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_vraie_magie_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_vraie_magie.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_vraie_magie_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_vraie_magie.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_vraie_magie_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_vraie_magie.verrouillee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_vraie_magie_verrouillee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_bois_qui_te_ressemble.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_bois_qui_te_ressemble_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_bois_qui_te_ressemble.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_bois_qui_te_ressemble_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_bois_qui_te_ressemble.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_bois_qui_te_ressemble_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_bois_qui_te_ressemble.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_bois_qui_te_ressemble_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.sans_poudre_ni_meche.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_sans_poudre_ni_meche_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.sans_poudre_ni_meche.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_sans_poudre_ni_meche_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.sans_poudre_ni_meche.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_sans_poudre_ni_meche_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.sans_poudre_ni_meche.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_sans_poudre_ni_meche_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.baguette.bois_choisi": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_baguette_bois_choisi"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.baguette.baguette_perdue": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_baguette_baguette_perdue"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.baguette.sac_plein": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_baguette_sac_plein"
+      ]
     }
   }
 }
