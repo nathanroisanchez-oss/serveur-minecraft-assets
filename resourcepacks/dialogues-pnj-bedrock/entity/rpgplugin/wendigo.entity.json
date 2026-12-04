@@ -1,0 +1,43 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:wendigo",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/wendigo"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.wendigo"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.wendigo.idle",
+    "walk": "animation.rpgplugin.wendigo.walk",
+    "attack": "animation.rpgplugin.wendigo.attack",
+    "cast": "animation.rpgplugin.wendigo.cast",
+    "incant": "animation.rpgplugin.wendigo.incant",
+    "spawn": "animation.rpgplugin.wendigo.spawn",
+    "death": "animation.rpgplugin.wendigo.death",
+    "glace": "animation.rpgplugin.wendigo.glace",
+    "gestes": "controller.animation.rpgplugin.wendigo.gestes"
+   },
+   "scripts": {
+    "animate": [
+     "glace",
+     {
+      "idle": "query.modified_move_speed <= 0.02 && query.property('rpgplugin:dz') < 2.5"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02 && query.property('rpgplugin:dz') < 2.5"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

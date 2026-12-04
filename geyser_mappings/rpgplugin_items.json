@@ -1069,6 +1069,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:coeur_givre",
+        "bedrock_identifier": "rpgplugin:coeur_givre",
+        "display_name": "Cœur de givre",
+        "bedrock_options": {
+          "icon": "coeur_givre",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:dent_samehada",
         "bedrock_identifier": "rpgplugin:dent_samehada",
         "display_name": "Dent de Samehada",

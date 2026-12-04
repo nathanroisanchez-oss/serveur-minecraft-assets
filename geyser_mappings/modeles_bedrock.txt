@@ -74,3 +74,4 @@ trophee_metiers_or
 trophee_minijeux_argent
 trophee_minijeux_bronze
 trophee_minijeux_or
+wendigo

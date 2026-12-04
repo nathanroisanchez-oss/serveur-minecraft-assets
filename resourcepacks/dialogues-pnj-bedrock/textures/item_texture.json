@@ -212,6 +212,9 @@
     "tambour_raijin": {
       "textures": "textures/items/tambour_raijin"
     },
+    "coeur_givre": {
+      "textures": "textures/items/coeur_givre"
+    },
     "dent_samehada": {
       "textures": "textures/items/dent_samehada"
     }

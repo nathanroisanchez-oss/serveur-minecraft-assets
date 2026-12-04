@@ -5439,6 +5439,89 @@
       "sounds": [
         "sounds/pnjvoix/mage_retour_vers_le_vide_terminee"
       ]
+    },
+    "rpgplugin:wendigo.voix1": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/wendigo/voix1",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:wendigo.voix2": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/wendigo/voix2",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:wendigo.voix3": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/wendigo/voix3",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:wendigo.voix4": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/wendigo/voix4",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:wendigo.voix5": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/wendigo/voix5",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:wendigo.voix6": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/wendigo/voix6",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:wendigo.voix": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/wendigo/voix1",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/wendigo/voix2",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/wendigo/voix3",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/wendigo/voix4",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/wendigo/voix5",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/wendigo/voix6",
+          "stream": true
+        }
+      ]
     }
   }
 }

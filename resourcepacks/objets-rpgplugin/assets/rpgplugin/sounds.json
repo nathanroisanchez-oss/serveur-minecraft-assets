@@ -3,5 +3,82 @@
     "sounds": [
       "rpgplugin:grenade/sifflement"
     ]
+  },
+  "wendigo.voix1": {
+    "sounds": [
+      {
+        "name": "rpgplugin:wendigo/voix1",
+        "stream": true
+      }
+    ]
+  },
+  "wendigo.voix2": {
+    "sounds": [
+      {
+        "name": "rpgplugin:wendigo/voix2",
+        "stream": true
+      }
+    ]
+  },
+  "wendigo.voix3": {
+    "sounds": [
+      {
+        "name": "rpgplugin:wendigo/voix3",
+        "stream": true
+      }
+    ]
+  },
+  "wendigo.voix4": {
+    "sounds": [
+      {
+        "name": "rpgplugin:wendigo/voix4",
+        "stream": true
+      }
+    ]
+  },
+  "wendigo.voix5": {
+    "sounds": [
+      {
+        "name": "rpgplugin:wendigo/voix5",
+        "stream": true
+      }
+    ]
+  },
+  "wendigo.voix6": {
+    "sounds": [
+      {
+        "name": "rpgplugin:wendigo/voix6",
+        "stream": true
+      }
+    ]
+  },
+  "wendigo.voix": {
+    "subtitle": "Une voix dans le froid",
+    "sounds": [
+      {
+        "name": "rpgplugin:wendigo/voix1",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:wendigo/voix2",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:wendigo/voix3",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:wendigo/voix4",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:wendigo/voix5",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:wendigo/voix6",
+        "stream": true
+      }
+    ]
   }
 }
