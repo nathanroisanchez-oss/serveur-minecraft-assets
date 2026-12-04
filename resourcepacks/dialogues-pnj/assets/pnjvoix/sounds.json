@@ -4414,5 +4414,120 @@
     "sounds": [
       "pnjvoix:mage_retour_aupres_d_oz_recompense"
     ]
+  },
+  "pnj.ozlemage.ce_qui_dort_au_fond.propose": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_dort_au_fond_propose"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_dort_au_fond.rappel": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_dort_au_fond_rappel"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_dort_au_fond.recompense": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_dort_au_fond_recompense"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_dort_au_fond.terminee": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_dort_au_fond_terminee"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_dort_au_fond.verrouillee": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_dort_au_fond_verrouillee"
+    ]
+  },
+  "pnj.ozlemage.la_magie_que_j_ignore.propose": {
+    "sounds": [
+      "pnjvoix:mage_la_magie_que_j_ignore_propose"
+    ]
+  },
+  "pnj.ozlemage.la_magie_que_j_ignore.rappel": {
+    "sounds": [
+      "pnjvoix:mage_la_magie_que_j_ignore_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.la_magie_que_j_ignore.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_la_magie_que_j_ignore_recompense"
+    ]
+  },
+  "pnj.ozlemage.la_magie_que_j_ignore.terminee": {
+    "sounds": [
+      "pnjvoix:mage_la_magie_que_j_ignore_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_corps_avant_le_vide.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_le_corps_avant_le_vide_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_corps_avant_le_vide.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_le_corps_avant_le_vide_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_corps_avant_le_vide.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_le_corps_avant_le_vide_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_corps_avant_le_vide.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_le_corps_avant_le_vide_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_corps_avant_le_vide.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_le_corps_avant_le_vide_terminee"
+    ]
+  },
+  "pnj.ozlemage.l_oeuvre_d_oz.recompense": {
+    "sounds": [
+      "pnjvoix:mage_l_oeuvre_d_oz_recompense"
+    ]
+  },
+  "pnj.ozlemage.ce_que_garde_la_terre.propose": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_garde_la_terre_propose"
+    ]
+  },
+  "pnj.ozlemage.ce_que_garde_la_terre.rappel": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_garde_la_terre_rappel"
+    ]
+  },
+  "pnj.ozlemage.ce_que_garde_la_terre.recompense": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_garde_la_terre_recompense"
+    ]
+  },
+  "pnj.ozlemage.ce_que_garde_la_terre.verrouillee": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_garde_la_terre_verrouillee"
+    ]
+  },
+  "pnj.ozlemage.retour_vers_le_vide.propose": {
+    "sounds": [
+      "pnjvoix:mage_retour_vers_le_vide_propose"
+    ]
+  },
+  "pnj.ozlemage.retour_vers_le_vide.rappel": {
+    "sounds": [
+      "pnjvoix:mage_retour_vers_le_vide_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.retour_vers_le_vide.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_retour_vers_le_vide_recompense"
+    ]
+  },
+  "pnj.ozlemage.retour_vers_le_vide.terminee": {
+    "sounds": [
+      "pnjvoix:mage_retour_vers_le_vide_terminee"
+    ]
   }
 }

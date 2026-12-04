@@ -5301,6 +5301,144 @@
       "sounds": [
         "sounds/pnjvoix/mage_retour_aupres_d_oz_recompense"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_dort_au_fond.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_dort_au_fond_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_dort_au_fond.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_dort_au_fond_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_dort_au_fond.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_dort_au_fond_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_dort_au_fond.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_dort_au_fond_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_dort_au_fond.verrouillee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_dort_au_fond_verrouillee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_magie_que_j_ignore.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_magie_que_j_ignore_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_magie_que_j_ignore.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_magie_que_j_ignore_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.la_magie_que_j_ignore.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_la_magie_que_j_ignore_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_magie_que_j_ignore.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_magie_que_j_ignore_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_corps_avant_le_vide.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_corps_avant_le_vide_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_corps_avant_le_vide.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_corps_avant_le_vide_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_corps_avant_le_vide.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_corps_avant_le_vide_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_corps_avant_le_vide.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_corps_avant_le_vide_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_corps_avant_le_vide.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_corps_avant_le_vide_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.l_oeuvre_d_oz.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_l_oeuvre_d_oz_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_que_garde_la_terre.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_que_garde_la_terre_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_que_garde_la_terre.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_que_garde_la_terre_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_que_garde_la_terre.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_que_garde_la_terre_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_que_garde_la_terre.verrouillee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_que_garde_la_terre_verrouillee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.retour_vers_le_vide.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_retour_vers_le_vide_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.retour_vers_le_vide.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_retour_vers_le_vide_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.retour_vers_le_vide.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_retour_vers_le_vide_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.retour_vers_le_vide.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_retour_vers_le_vide_terminee"
+      ]
     }
   }
 }
