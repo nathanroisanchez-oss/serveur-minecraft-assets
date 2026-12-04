@@ -1058,6 +1058,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:tambour_raijin",
+        "bedrock_identifier": "rpgplugin:tambour_raijin",
+        "display_name": "Tambour de Raijin",
+        "bedrock_options": {
+          "icon": "tambour_raijin",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:dent_samehada",
         "bedrock_identifier": "rpgplugin:dent_samehada",
         "display_name": "Dent de Samehada",

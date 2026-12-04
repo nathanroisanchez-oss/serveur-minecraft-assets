@@ -1,0 +1,54 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:raijin",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/raijin"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.raijin"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.raijin.idle",
+    "walk": "animation.rpgplugin.raijin.walk",
+    "drum": "animation.rpgplugin.raijin.drum",
+    "attack": "animation.rpgplugin.raijin.attack",
+    "cast": "animation.rpgplugin.raijin.cast",
+    "strike": "animation.rpgplugin.raijin.strike",
+    "spawn": "animation.rpgplugin.raijin.spawn",
+    "death": "animation.rpgplugin.raijin.death",
+    "tam1": "animation.rpgplugin.raijin.tam1",
+    "tam2": "animation.rpgplugin.raijin.tam2",
+    "tam3": "animation.rpgplugin.raijin.tam3",
+    "tam4": "animation.rpgplugin.raijin.tam4",
+    "tam5": "animation.rpgplugin.raijin.tam5",
+    "tam6": "animation.rpgplugin.raijin.tam6",
+    "tam7": "animation.rpgplugin.raijin.tam7",
+    "tambours": "animation.rpgplugin.raijin.tambours",
+    "gestes": "controller.animation.rpgplugin.raijin.gestes"
+   },
+   "scripts": {
+    "animate": [
+     "tambours",
+     {
+      "idle": "query.modified_move_speed <= 0.02 && query.property('rpgplugin:dy') < 0.5"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02 && query.property('rpgplugin:dy') < 0.5"
+     },
+     {
+      "drum": "query.property('rpgplugin:dy') > 0.5"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

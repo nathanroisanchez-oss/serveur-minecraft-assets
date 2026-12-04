@@ -209,6 +209,9 @@
     "plume_harpie": {
       "textures": "textures/items/plume_harpie"
     },
+    "tambour_raijin": {
+      "textures": "textures/items/tambour_raijin"
+    },
     "dent_samehada": {
       "textures": "textures/items/dent_samehada"
     }

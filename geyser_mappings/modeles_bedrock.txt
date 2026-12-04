@@ -45,6 +45,7 @@ parachute_chute
 pierre_passage
 poubelle
 poubelle_ouverte
+raijin
 renardeau
 sabaku
 samehada
