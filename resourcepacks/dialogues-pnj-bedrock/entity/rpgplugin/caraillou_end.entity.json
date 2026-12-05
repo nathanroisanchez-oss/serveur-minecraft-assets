@@ -1,0 +1,42 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:caraillou_end",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/caraillou_end"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.caraillou_end"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.caraillou_end.idle",
+    "walk": "animation.rpgplugin.caraillou_end.walk",
+    "attack": "animation.rpgplugin.caraillou_end.attack",
+    "spawn": "animation.rpgplugin.caraillou_end.spawn",
+    "retour": "animation.rpgplugin.caraillou_end.retour",
+    "death": "animation.rpgplugin.caraillou_end.death",
+    "usure": "animation.rpgplugin.caraillou_end.usure",
+    "gestes": "controller.animation.rpgplugin.caraillou_end.gestes"
+   },
+   "scripts": {
+    "animate": [
+     "usure",
+     {
+      "idle": "query.modified_move_speed <= 0.02 && query.property('rpgplugin:dz') < 0.5"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02 && query.property('rpgplugin:dz') < 0.5"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

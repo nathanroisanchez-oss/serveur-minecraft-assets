@@ -1,0 +1,56 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.rpgplugin.caraillou_ardoise.gestes": {
+   "initial_state": "rien",
+   "states": {
+    "rien": {
+     "transitions": [
+      {
+       "attack": "query.property('rpgplugin:dz') > 0.5 && query.property('rpgplugin:dz') < 1.5"
+      },
+      {
+       "spawn": "query.property('rpgplugin:dz') > 1.5 && query.property('rpgplugin:dz') < 2.5"
+      },
+      {
+       "retour": "query.property('rpgplugin:dz') > 2.5 && query.property('rpgplugin:dz') < 3.5"
+      }
+     ]
+    },
+    "attack": {
+     "animations": [
+      "attack"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 0.5 || query.property('rpgplugin:dz') > 1.5"
+      }
+     ],
+     "blend_transition": 0.05
+    },
+    "spawn": {
+     "animations": [
+      "spawn"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 1.5 || query.property('rpgplugin:dz') > 2.5"
+      }
+     ],
+     "blend_transition": 0.05
+    },
+    "retour": {
+     "animations": [
+      "retour"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 2.5 || query.property('rpgplugin:dz') > 3.5"
+      }
+     ],
+     "blend_transition": 0.05
+    }
+   }
+  }
+ }
+}

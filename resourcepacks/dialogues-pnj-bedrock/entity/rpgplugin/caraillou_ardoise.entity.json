@@ -1,0 +1,42 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:caraillou_ardoise",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/caraillou_ardoise"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.caraillou_ardoise"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.caraillou_ardoise.idle",
+    "walk": "animation.rpgplugin.caraillou_ardoise.walk",
+    "attack": "animation.rpgplugin.caraillou_ardoise.attack",
+    "spawn": "animation.rpgplugin.caraillou_ardoise.spawn",
+    "retour": "animation.rpgplugin.caraillou_ardoise.retour",
+    "death": "animation.rpgplugin.caraillou_ardoise.death",
+    "usure": "animation.rpgplugin.caraillou_ardoise.usure",
+    "gestes": "controller.animation.rpgplugin.caraillou_ardoise.gestes"
+   },
+   "scripts": {
+    "animate": [
+     "usure",
+     {
+      "idle": "query.modified_move_speed <= 0.02 && query.property('rpgplugin:dz') < 0.5"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02 && query.property('rpgplugin:dz') < 0.5"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

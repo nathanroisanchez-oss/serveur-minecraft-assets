@@ -2,6 +2,10 @@
 araignee_monture
 aventurier_araignee
 borne_ascenseur
+caraillou
+caraillou_ardoise
+caraillou_end
+caraillou_nether
 chimere
 chimere_corpse
 chimere_morte

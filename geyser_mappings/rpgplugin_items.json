@@ -1080,6 +1080,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:coeur_pierre",
+        "bedrock_identifier": "rpgplugin:coeur_pierre",
+        "display_name": "Cœur de pierre",
+        "bedrock_options": {
+          "icon": "coeur_pierre",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:dent_samehada",
         "bedrock_identifier": "rpgplugin:dent_samehada",
         "display_name": "Dent de Samehada",

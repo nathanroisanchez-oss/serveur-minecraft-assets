@@ -215,6 +215,9 @@
     "coeur_givre": {
       "textures": "textures/items/coeur_givre"
     },
+    "coeur_pierre": {
+      "textures": "textures/items/coeur_pierre"
+    },
     "dent_samehada": {
       "textures": "textures/items/dent_samehada"
     }
