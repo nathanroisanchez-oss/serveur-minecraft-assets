@@ -1,0 +1,38 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:titan_squelette",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/titan_squelette"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.titan_squelette"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.titan_squelette.idle",
+    "walk": "animation.rpgplugin.titan_squelette.walk",
+    "attack": "animation.rpgplugin.titan_squelette.attack",
+    "death": "animation.rpgplugin.titan_squelette.death",
+    "inspire": "animation.rpgplugin.titan_squelette.inspire",
+    "cri": "animation.rpgplugin.titan_squelette.cri"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

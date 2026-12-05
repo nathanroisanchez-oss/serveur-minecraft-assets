@@ -53,6 +53,7 @@ samehada_grab
 scorpion_geant
 scorpion_geant_corpse
 titan_cochon
+titan_squelette
 troll_gros
 troll_soldat
 troll_sorcier
