@@ -47,6 +47,8 @@ ordinateur_tucker
 parachute
 parachute_chute
 pierre_passage
+portail_vide_1
+portail_vide_2
 poubelle
 poubelle_ouverte
 raijin
