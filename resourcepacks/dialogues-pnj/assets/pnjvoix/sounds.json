@@ -4529,5 +4529,40 @@
     "sounds": [
       "pnjvoix:mage_retour_vers_le_vide_terminee"
     ]
+  },
+  "pnj.yenneferlasorciere.le_silence_avant_le_voile.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_le_silence_avant_le_voile_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_silence_avant_le_voile.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_le_silence_avant_le_voile_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_silence_avant_le_voile.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_le_silence_avant_le_voile_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_silence_avant_le_voile.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_le_silence_avant_le_voile_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_silence_avant_le_voile.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_le_silence_avant_le_voile_terminee"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_tient_debout.recompense": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_tient_debout_recompense"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_tient_debout.terminee": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_tient_debout_terminee"
+    ]
   }
 }

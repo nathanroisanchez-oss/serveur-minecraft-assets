@@ -5522,6 +5522,48 @@
           "stream": true
         }
       ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_silence_avant_le_voile.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_silence_avant_le_voile_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_silence_avant_le_voile.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_silence_avant_le_voile_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_silence_avant_le_voile.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_silence_avant_le_voile_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_silence_avant_le_voile.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_silence_avant_le_voile_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_silence_avant_le_voile.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_silence_avant_le_voile_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_tient_debout.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_tient_debout_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_tient_debout.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_tient_debout_terminee"
+      ]
     }
   }
 }
