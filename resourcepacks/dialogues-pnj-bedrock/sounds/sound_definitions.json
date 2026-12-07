@@ -5774,6 +5774,174 @@
       "sounds": [
         "sounds/pnjvoix/mage_l_orage_apprivoise_terminee"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_ne_fond_pas.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_ne_fond_pas_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_ne_fond_pas.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_ne_fond_pas_refus"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_ne_fond_pas.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_ne_fond_pas_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_ne_fond_pas.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_ne_fond_pas_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_ne_fond_pas.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_ne_fond_pas_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_saut_sans_regard.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_saut_sans_regard_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_saut_sans_regard.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_saut_sans_regard_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_saut_sans_regard.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_saut_sans_regard_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_saut_sans_regard.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_saut_sans_regard_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_saut_sans_regard.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_saut_sans_regard_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_froid_qui_retient.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_froid_qui_retient_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_froid_qui_retient.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_froid_qui_retient_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_froid_qui_retient.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_froid_qui_retient_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_froid_qui_retient.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_froid_qui_retient_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_plume_du_ciel.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_plume_du_ciel_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_plume_du_ciel.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_plume_du_ciel_refus"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_plume_du_ciel.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_plume_du_ciel_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_plume_du_ciel.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_plume_du_ciel_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_plume_du_ciel.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_plume_du_ciel_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_que_le_vide_attire.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_que_le_vide_attire_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_que_le_vide_attire.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_que_le_vide_attire_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_que_le_vide_attire.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_que_le_vide_attire_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_que_le_vide_attire.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_que_le_vide_attire_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_que_le_vide_attire.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_que_le_vide_attire_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_souffle_retenu.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_souffle_retenu_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_souffle_retenu.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_souffle_retenu_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_souffle_retenu.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_souffle_retenu_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_souffle_retenu.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_souffle_retenu_terminee"
+      ]
     }
   }
 }

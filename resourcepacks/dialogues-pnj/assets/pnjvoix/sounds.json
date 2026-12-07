@@ -4739,5 +4739,145 @@
     "sounds": [
       "pnjvoix:mage_l_orage_apprivoise_terminee"
     ]
+  },
+  "pnj.ozlemage.le_coeur_qui_ne_fond_pas.propose": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_ne_fond_pas_propose"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_ne_fond_pas.refus": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_ne_fond_pas_refus"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_ne_fond_pas.rappel": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_ne_fond_pas_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_ne_fond_pas.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_ne_fond_pas_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_ne_fond_pas.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_ne_fond_pas_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_saut_sans_regard.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_le_saut_sans_regard_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_saut_sans_regard.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_le_saut_sans_regard_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_saut_sans_regard.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_le_saut_sans_regard_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_saut_sans_regard.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_le_saut_sans_regard_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_saut_sans_regard.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_le_saut_sans_regard_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_froid_qui_retient.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_le_froid_qui_retient_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_froid_qui_retient.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_le_froid_qui_retient_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_froid_qui_retient.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_froid_qui_retient_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_froid_qui_retient.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_froid_qui_retient_terminee"
+    ]
+  },
+  "pnj.ozlemage.la_plume_du_ciel.propose": {
+    "sounds": [
+      "pnjvoix:mage_la_plume_du_ciel_propose"
+    ]
+  },
+  "pnj.ozlemage.la_plume_du_ciel.refus": {
+    "sounds": [
+      "pnjvoix:mage_la_plume_du_ciel_refus"
+    ]
+  },
+  "pnj.ozlemage.la_plume_du_ciel.rappel": {
+    "sounds": [
+      "pnjvoix:mage_la_plume_du_ciel_rappel"
+    ]
+  },
+  "pnj.ozlemage.la_plume_du_ciel.recompense": {
+    "sounds": [
+      "pnjvoix:mage_la_plume_du_ciel_recompense"
+    ]
+  },
+  "pnj.ozlemage.la_plume_du_ciel.terminee": {
+    "sounds": [
+      "pnjvoix:mage_la_plume_du_ciel_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_le_vide_attire.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_le_vide_attire_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_le_vide_attire.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_le_vide_attire_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_le_vide_attire.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_le_vide_attire_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_le_vide_attire.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_le_vide_attire_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_le_vide_attire.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_le_vide_attire_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_souffle_retenu.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_le_souffle_retenu_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_souffle_retenu.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_le_souffle_retenu_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_souffle_retenu.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_souffle_retenu_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_souffle_retenu.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_souffle_retenu_terminee"
+    ]
   }
 }
