@@ -4649,5 +4649,95 @@
     "sounds": [
       "pnjvoix:mage_l_esprit_du_loup_terminee"
     ]
+  },
+  "pnj.ozlemage.le_tambour_de_l_orage.propose": {
+    "sounds": [
+      "pnjvoix:mage_le_tambour_de_l_orage_propose"
+    ]
+  },
+  "pnj.ozlemage.le_tambour_de_l_orage.refus": {
+    "sounds": [
+      "pnjvoix:mage_le_tambour_de_l_orage_refus"
+    ]
+  },
+  "pnj.ozlemage.le_tambour_de_l_orage.rappel": {
+    "sounds": [
+      "pnjvoix:mage_le_tambour_de_l_orage_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_tambour_de_l_orage.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_tambour_de_l_orage_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_tambour_de_l_orage.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_tambour_de_l_orage_terminee"
+    ]
+  },
+  "pnj.ozlemage.ce_que_yennefer_veut_montrer.propose": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_yennefer_veut_montrer_propose"
+    ]
+  },
+  "pnj.ozlemage.ce_que_yennefer_veut_montrer.rappel": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_yennefer_veut_montrer_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_yennefer_veut_montrer.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_yennefer_veut_montrer_recompense"
+    ]
+  },
+  "pnj.ozlemage.ce_que_yennefer_veut_montrer.terminee": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_yennefer_veut_montrer_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.par_d_autres_yeux.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_par_d_autres_yeux_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.par_d_autres_yeux.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_par_d_autres_yeux_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.par_d_autres_yeux.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_par_d_autres_yeux_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.par_d_autres_yeux.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_par_d_autres_yeux_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.par_d_autres_yeux.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_par_d_autres_yeux_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.l_orage_apprivoise.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_l_orage_apprivoise_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.l_orage_apprivoise.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_l_orage_apprivoise_rappel"
+    ]
+  },
+  "pnj.ozlemage.l_orage_apprivoise.recompense": {
+    "sounds": [
+      "pnjvoix:mage_l_orage_apprivoise_recompense"
+    ]
+  },
+  "pnj.ozlemage.l_orage_apprivoise.terminee": {
+    "sounds": [
+      "pnjvoix:mage_l_orage_apprivoise_terminee"
+    ]
   }
 }
