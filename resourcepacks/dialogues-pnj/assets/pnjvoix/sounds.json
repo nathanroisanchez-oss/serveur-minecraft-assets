@@ -4564,5 +4564,90 @@
     "sounds": [
       "pnjvoix:mage_ce_qui_tient_debout_terminee"
     ]
+  },
+  "pnj.ozlemage.la_magie_des_invocations.propose": {
+    "sounds": [
+      "pnjvoix:mage_la_magie_des_invocations_propose"
+    ]
+  },
+  "pnj.ozlemage.la_magie_des_invocations.rappel": {
+    "sounds": [
+      "pnjvoix:mage_la_magie_des_invocations_rappel"
+    ]
+  },
+  "pnj.davyletrappeur.la_magie_des_invocations.recompense": {
+    "sounds": [
+      "pnjvoix:davy_la_magie_des_invocations_recompense"
+    ]
+  },
+  "pnj.ozlemage.la_magie_des_invocations.terminee": {
+    "sounds": [
+      "pnjvoix:mage_la_magie_des_invocations_terminee"
+    ]
+  },
+  "pnj.davyletrappeur.les_derniers_de_leur_espece.propose": {
+    "sounds": [
+      "pnjvoix:davy_les_derniers_de_leur_espece_propose"
+    ]
+  },
+  "pnj.davyletrappeur.les_derniers_de_leur_espece.refus": {
+    "sounds": [
+      "pnjvoix:davy_les_derniers_de_leur_espece_refus"
+    ]
+  },
+  "pnj.davyletrappeur.les_derniers_de_leur_espece.rappel": {
+    "sounds": [
+      "pnjvoix:davy_les_derniers_de_leur_espece_rappel"
+    ]
+  },
+  "pnj.davyletrappeur.les_derniers_de_leur_espece.recompense": {
+    "sounds": [
+      "pnjvoix:davy_les_derniers_de_leur_espece_recompense"
+    ]
+  },
+  "pnj.davyletrappeur.les_derniers_de_leur_espece.terminee": {
+    "sounds": [
+      "pnjvoix:davy_les_derniers_de_leur_espece_terminee"
+    ]
+  },
+  "pnj.davyletrappeur.celui_qui_devore_la_faune.propose": {
+    "sounds": [
+      "pnjvoix:davy_celui_qui_devore_la_faune_propose"
+    ]
+  },
+  "pnj.davyletrappeur.celui_qui_devore_la_faune.rappel": {
+    "sounds": [
+      "pnjvoix:davy_celui_qui_devore_la_faune_rappel"
+    ]
+  },
+  "pnj.davyletrappeur.celui_qui_devore_la_faune.recompense": {
+    "sounds": [
+      "pnjvoix:davy_celui_qui_devore_la_faune_recompense"
+    ]
+  },
+  "pnj.davyletrappeur.celui_qui_devore_la_faune.terminee": {
+    "sounds": [
+      "pnjvoix:davy_celui_qui_devore_la_faune_terminee"
+    ]
+  },
+  "pnj.ozlemage.l_esprit_du_loup.propose": {
+    "sounds": [
+      "pnjvoix:mage_l_esprit_du_loup_propose"
+    ]
+  },
+  "pnj.ozlemage.l_esprit_du_loup.rappel": {
+    "sounds": [
+      "pnjvoix:mage_l_esprit_du_loup_rappel"
+    ]
+  },
+  "pnj.ozlemage.l_esprit_du_loup.recompense": {
+    "sounds": [
+      "pnjvoix:mage_l_esprit_du_loup_recompense"
+    ]
+  },
+  "pnj.ozlemage.l_esprit_du_loup.terminee": {
+    "sounds": [
+      "pnjvoix:mage_l_esprit_du_loup_terminee"
+    ]
   }
 }

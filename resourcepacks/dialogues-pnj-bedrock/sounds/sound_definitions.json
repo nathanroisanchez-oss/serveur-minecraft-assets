@@ -5564,6 +5564,108 @@
       "sounds": [
         "sounds/pnjvoix/mage_ce_qui_tient_debout_terminee"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.la_magie_des_invocations.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_magie_des_invocations_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_magie_des_invocations.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_magie_des_invocations_rappel"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.la_magie_des_invocations.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_la_magie_des_invocations_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_magie_des_invocations.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_magie_des_invocations_terminee"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.les_derniers_de_leur_espece.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_les_derniers_de_leur_espece_propose"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.les_derniers_de_leur_espece.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_les_derniers_de_leur_espece_refus"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.les_derniers_de_leur_espece.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_les_derniers_de_leur_espece_rappel"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.les_derniers_de_leur_espece.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_les_derniers_de_leur_espece_recompense"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.les_derniers_de_leur_espece.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_les_derniers_de_leur_espece_terminee"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.celui_qui_devore_la_faune.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_celui_qui_devore_la_faune_propose"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.celui_qui_devore_la_faune.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_celui_qui_devore_la_faune_rappel"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.celui_qui_devore_la_faune.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_celui_qui_devore_la_faune_recompense"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.celui_qui_devore_la_faune.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_celui_qui_devore_la_faune_terminee"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.l_esprit_du_loup.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_l_esprit_du_loup_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.l_esprit_du_loup.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_l_esprit_du_loup_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.l_esprit_du_loup.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_l_esprit_du_loup_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.l_esprit_du_loup.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_l_esprit_du_loup_terminee"
+      ]
     }
   }
 }
