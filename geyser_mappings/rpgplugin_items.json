@@ -116,6 +116,76 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:baguette_nature",
+        "bedrock_identifier": "rpgplugin:baguette_nature",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_nature",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_poison",
+        "bedrock_identifier": "rpgplugin:baguette_poison",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_poison",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_lumiere",
+        "bedrock_identifier": "rpgplugin:baguette_lumiere",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_lumiere",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_sang",
+        "bedrock_identifier": "rpgplugin:baguette_sang",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_sang",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:baguette_son",
+        "bedrock_identifier": "rpgplugin:baguette_son",
+        "display_name": "Baguette de mage",
+        "bedrock_options": {
+          "icon": "baguette_son",
+          "allow_offhand": true,
+          "display_handheld": true
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:revolver",
         "bedrock_identifier": "rpgplugin:revolver",
         "display_name": "Revolver",

@@ -206,6 +206,21 @@
     "baguette_vide": {
       "textures": "textures/items/baguette_vide"
     },
+    "baguette_nature": {
+      "textures": "textures/items/baguette_nature"
+    },
+    "baguette_poison": {
+      "textures": "textures/items/baguette_poison"
+    },
+    "baguette_lumiere": {
+      "textures": "textures/items/baguette_lumiere"
+    },
+    "baguette_sang": {
+      "textures": "textures/items/baguette_sang"
+    },
+    "baguette_son": {
+      "textures": "textures/items/baguette_son"
+    },
     "plume_harpie": {
       "textures": "textures/items/plume_harpie"
     },
