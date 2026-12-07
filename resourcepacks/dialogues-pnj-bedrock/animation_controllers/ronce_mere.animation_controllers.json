@@ -1,0 +1,70 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.rpgplugin.ronce_mere.gestes": {
+   "initial_state": "rien",
+   "states": {
+    "rien": {
+     "transitions": [
+      {
+       "attack": "query.property('rpgplugin:dz') > 0.5 && query.property('rpgplugin:dz') < 1.5"
+      },
+      {
+       "ronces": "query.property('rpgplugin:dz') > 1.5 && query.property('rpgplugin:dz') < 2.5"
+      },
+      {
+       "grab": "query.property('rpgplugin:dz') > 2.5 && query.property('rpgplugin:dz') < 3.5"
+      },
+      {
+       "enfouir": "query.property('rpgplugin:dz') > 3.5 && query.property('rpgplugin:dz') < 4.5"
+      }
+     ]
+    },
+    "attack": {
+     "animations": [
+      "attack"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 0.5 || query.property('rpgplugin:dz') > 1.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "ronces": {
+     "animations": [
+      "ronces"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 1.5 || query.property('rpgplugin:dz') > 2.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "grab": {
+     "animations": [
+      "grab"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 2.5 || query.property('rpgplugin:dz') > 3.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "enfouir": {
+     "animations": [
+      "enfouir"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 3.5 || query.property('rpgplugin:dz') > 4.5"
+      }
+     ],
+     "blend_transition": 0.1
+    }
+   }
+  }
+ }
+}

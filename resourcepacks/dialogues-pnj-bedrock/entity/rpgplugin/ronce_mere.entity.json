@@ -1,0 +1,38 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:ronce_mere",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/ronce_mere"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.ronce_mere"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.ronce_mere.idle",
+    "attack": "animation.rpgplugin.ronce_mere.attack",
+    "ronces": "animation.rpgplugin.ronce_mere.ronces",
+    "grab": "animation.rpgplugin.ronce_mere.grab",
+    "spawn": "animation.rpgplugin.ronce_mere.spawn",
+    "enfouir": "animation.rpgplugin.ronce_mere.enfouir",
+    "death": "animation.rpgplugin.ronce_mere.death",
+    "gestes": "controller.animation.rpgplugin.ronce_mere.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 3.5"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

@@ -53,6 +53,7 @@ poubelle
 poubelle_ouverte
 raijin
 renardeau
+ronce_mere
 sabaku
 samehada
 samehada_grab

@@ -1128,6 +1128,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:graine_coeur",
+        "bedrock_identifier": "rpgplugin:graine_coeur",
+        "display_name": "Graine-cœur",
+        "bedrock_options": {
+          "icon": "graine_coeur",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:tambour_raijin",
         "bedrock_identifier": "rpgplugin:tambour_raijin",
         "display_name": "Tambour de Raijin",
