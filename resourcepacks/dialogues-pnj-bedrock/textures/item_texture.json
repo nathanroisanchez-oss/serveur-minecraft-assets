@@ -224,6 +224,9 @@
     "plume_harpie": {
       "textures": "textures/items/plume_harpie"
     },
+    "miroir_neant": {
+      "textures": "textures/items/miroir_neant"
+    },
     "coeur_saignant": {
       "textures": "textures/items/coeur_saignant"
     },

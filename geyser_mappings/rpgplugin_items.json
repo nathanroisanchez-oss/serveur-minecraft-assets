@@ -1128,6 +1128,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:miroir_neant",
+        "bedrock_identifier": "rpgplugin:miroir_neant",
+        "display_name": "Miroir de néant",
+        "bedrock_options": {
+          "icon": "miroir_neant",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:coeur_saignant",
         "bedrock_identifier": "rpgplugin:coeur_saignant",
         "display_name": "Cœur saignant",
