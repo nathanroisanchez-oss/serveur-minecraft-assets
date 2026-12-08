@@ -227,6 +227,9 @@
     "miroir_neant": {
       "textures": "textures/items/miroir_neant"
     },
+    "lanterne_passeur": {
+      "textures": "textures/items/lanterne_passeur"
+    },
     "coeur_saignant": {
       "textures": "textures/items/coeur_saignant"
     },

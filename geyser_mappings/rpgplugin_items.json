@@ -1139,6 +1139,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:lanterne_passeur",
+        "bedrock_identifier": "rpgplugin:lanterne_passeur",
+        "display_name": "Lanterne du Passeur",
+        "bedrock_options": {
+          "icon": "lanterne_passeur",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:coeur_saignant",
         "bedrock_identifier": "rpgplugin:coeur_saignant",
         "display_name": "Cœur saignant",
