@@ -1,0 +1,37 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:ancre_vide",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/ancre_vide"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.ancre_vide"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.ancre_vide.idle",
+    "annonce": "animation.rpgplugin.ancre_vide.annonce",
+    "death": "animation.rpgplugin.ancre_vide.death",
+    "gestes": "controller.animation.rpgplugin.ancre_vide.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:egare_enchaine",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/egare_enchaine"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.egare_enchaine"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.egare_enchaine.idle",
+    "walk": "animation.rpgplugin.egare_enchaine.walk",
+    "agrippe": "animation.rpgplugin.egare_enchaine.agrippe",
+    "spawn": "animation.rpgplugin.egare_enchaine.spawn",
+    "death": "animation.rpgplugin.egare_enchaine.death",
+    "gestes": "controller.animation.rpgplugin.egare_enchaine.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

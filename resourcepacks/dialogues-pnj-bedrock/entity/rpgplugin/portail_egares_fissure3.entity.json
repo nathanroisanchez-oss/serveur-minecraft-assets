@@ -1,0 +1,33 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:portail_egares_fissure3",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/portail_egares"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.portail_egares"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.portail_egares.idle",
+    "fissure1": "animation.rpgplugin.portail_egares.fissure1",
+    "fissure2": "animation.rpgplugin.portail_egares.fissure2",
+    "fissure3": "animation.rpgplugin.portail_egares.fissure3",
+    "spawn": "animation.rpgplugin.portail_egares.spawn",
+    "death": "animation.rpgplugin.portail_egares.death"
+   },
+   "scripts": {
+    "animate": [
+     "fissure3"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

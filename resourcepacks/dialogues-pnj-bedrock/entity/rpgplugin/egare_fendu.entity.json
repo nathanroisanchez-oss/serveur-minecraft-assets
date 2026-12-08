@@ -1,0 +1,39 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:egare_fendu",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/egare_fendu"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.egare_fendu"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.egare_fendu.idle",
+    "walk": "animation.rpgplugin.egare_fendu.walk",
+    "agrippe": "animation.rpgplugin.egare_fendu.agrippe",
+    "spawn": "animation.rpgplugin.egare_fendu.spawn",
+    "death": "animation.rpgplugin.egare_fendu.death",
+    "gestes": "controller.animation.rpgplugin.egare_fendu.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

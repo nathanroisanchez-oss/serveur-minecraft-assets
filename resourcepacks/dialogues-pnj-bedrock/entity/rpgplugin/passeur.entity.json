@@ -1,0 +1,42 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:passeur",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/passeur"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.passeur"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.passeur.idle",
+    "walk": "animation.rpgplugin.passeur.walk",
+    "incante": "animation.rpgplugin.passeur.incante",
+    "entree": "animation.rpgplugin.passeur.entree",
+    "sortie": "animation.rpgplugin.passeur.sortie",
+    "spawn": "animation.rpgplugin.passeur.spawn",
+    "death": "animation.rpgplugin.passeur.death",
+    "despawn": "animation.rpgplugin.passeur.despawn",
+    "gestes": "controller.animation.rpgplugin.passeur.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

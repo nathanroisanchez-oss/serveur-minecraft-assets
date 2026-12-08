@@ -1,0 +1,98 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.rpgplugin.passeur.gestes": {
+   "initial_state": "rien",
+   "states": {
+    "rien": {
+     "transitions": [
+      {
+       "incante": "query.property('rpgplugin:dz') > 0.5 && query.property('rpgplugin:dz') < 1.5"
+      },
+      {
+       "entree": "query.property('rpgplugin:dz') > 1.5 && query.property('rpgplugin:dz') < 2.5"
+      },
+      {
+       "sortie": "query.property('rpgplugin:dz') > 2.5 && query.property('rpgplugin:dz') < 3.5"
+      },
+      {
+       "spawn": "query.property('rpgplugin:dz') > 3.5 && query.property('rpgplugin:dz') < 4.5"
+      },
+      {
+       "death": "query.property('rpgplugin:dz') > 4.5 && query.property('rpgplugin:dz') < 5.5"
+      },
+      {
+       "despawn": "query.property('rpgplugin:dz') > 5.5 && query.property('rpgplugin:dz') < 6.5"
+      }
+     ]
+    },
+    "incante": {
+     "animations": [
+      "incante"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 0.5 || query.property('rpgplugin:dz') > 1.5"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "entree": {
+     "animations": [
+      "entree"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 1.5 || query.property('rpgplugin:dz') > 2.5"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "sortie": {
+     "animations": [
+      "sortie"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 2.5 || query.property('rpgplugin:dz') > 3.5"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "spawn": {
+     "animations": [
+      "spawn"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 3.5 || query.property('rpgplugin:dz') > 4.5"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "death": {
+     "animations": [
+      "death"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 4.5 || query.property('rpgplugin:dz') > 5.5"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "despawn": {
+     "animations": [
+      "despawn"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 5.5 || query.property('rpgplugin:dz') > 6.5"
+      }
+     ],
+     "blend_transition": 0.15
+    }
+   }
+  }
+ }
+}

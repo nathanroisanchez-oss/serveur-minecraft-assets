@@ -1,4 +1,5 @@
 # Modeles qui ont une version Bedrock (un identifiant par ligne). Ecrit par outils_modeles/vers_bedrock.py ; lu par l'extension Geyser RpgModeles et par le plugin.
+ancre_vide
 araignee_monture
 aventurier_araignee
 borne_ascenseur
@@ -33,6 +34,10 @@ dragon_mere_climb
 dragon_mere_fly
 dragonnet
 ecouteur
+egare_enchaine
+egare_fendu
+egare_transperce
+egare_veilleur
 esprit_loup
 fee_lueur
 fee_lueur_fuite
@@ -44,12 +49,18 @@ harpie
 hod
 loup_monture
 luciole
+main_vide
 mimique
 ordinateur_tucker
 parachute
 parachute_chute
+passeur
 penitent
 pierre_passage
+portail_egares
+portail_egares_fissure1
+portail_egares_fissure2
+portail_egares_fissure3
 portail_vide_1
 portail_vide_2
 poubelle
@@ -64,6 +75,7 @@ scorpion_geant
 scorpion_geant_corpse
 titan_cochon
 titan_squelette
+trappe_vide
 troll_gros
 troll_soldat
 troll_sorcier

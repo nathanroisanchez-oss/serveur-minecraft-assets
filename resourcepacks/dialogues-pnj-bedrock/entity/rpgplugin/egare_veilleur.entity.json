@@ -1,0 +1,39 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:egare_veilleur",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/egare_veilleur"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.egare_veilleur"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.egare_veilleur.idle",
+    "walk": "animation.rpgplugin.egare_veilleur.walk",
+    "agrippe": "animation.rpgplugin.egare_veilleur.agrippe",
+    "spawn": "animation.rpgplugin.egare_veilleur.spawn",
+    "death": "animation.rpgplugin.egare_veilleur.death",
+    "gestes": "controller.animation.rpgplugin.egare_veilleur.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}
