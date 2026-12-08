@@ -1128,6 +1128,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:coeur_saignant",
+        "bedrock_identifier": "rpgplugin:coeur_saignant",
+        "display_name": "Cœur saignant",
+        "bedrock_options": {
+          "icon": "coeur_saignant",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:croc_vipere",
         "bedrock_identifier": "rpgplugin:croc_vipere",
         "display_name": "Croc de vipère",
