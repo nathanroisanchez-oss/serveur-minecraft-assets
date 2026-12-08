@@ -1128,6 +1128,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:croc_vipere",
+        "bedrock_identifier": "rpgplugin:croc_vipere",
+        "display_name": "Croc de vipère",
+        "bedrock_options": {
+          "icon": "croc_vipere",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:flamme_captive",
         "bedrock_identifier": "rpgplugin:flamme_captive",
         "display_name": "Flamme captive",
