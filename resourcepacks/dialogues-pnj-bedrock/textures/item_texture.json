@@ -224,6 +224,9 @@
     "plume_harpie": {
       "textures": "textures/items/plume_harpie"
     },
+    "flamme_captive": {
+      "textures": "textures/items/flamme_captive"
+    },
     "graine_coeur": {
       "textures": "textures/items/graine_coeur"
     },

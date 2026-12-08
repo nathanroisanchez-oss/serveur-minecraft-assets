@@ -34,6 +34,8 @@ dragon_mere_fly
 dragonnet
 ecouteur
 esprit_loup
+fee_lueur
+fee_lueur_fuite
 gelee
 glouton
 glouton_mache

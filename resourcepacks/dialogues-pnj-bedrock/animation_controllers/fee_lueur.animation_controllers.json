@@ -1,0 +1,84 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.rpgplugin.fee_lueur.gestes": {
+   "initial_state": "rien",
+   "states": {
+    "rien": {
+     "transitions": [
+      {
+       "fuite": "query.property('rpgplugin:dz') > 0.5 && query.property('rpgplugin:dz') < 1.5"
+      },
+      {
+       "eclat": "query.property('rpgplugin:dz') > 1.5 && query.property('rpgplugin:dz') < 2.5"
+      },
+      {
+       "cache": "query.property('rpgplugin:dz') > 2.5 && query.property('rpgplugin:dz') < 3.5"
+      },
+      {
+       "spawn": "query.property('rpgplugin:dz') > 3.5 && query.property('rpgplugin:dz') < 4.5"
+      },
+      {
+       "death": "query.property('rpgplugin:dz') > 4.5 && query.property('rpgplugin:dz') < 5.5"
+      }
+     ]
+    },
+    "fuite": {
+     "animations": [
+      "fuite"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 0.5 || query.property('rpgplugin:dz') > 1.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "eclat": {
+     "animations": [
+      "eclat"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 1.5 || query.property('rpgplugin:dz') > 2.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "cache": {
+     "animations": [
+      "cache"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 2.5 || query.property('rpgplugin:dz') > 3.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "spawn": {
+     "animations": [
+      "spawn"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 3.5 || query.property('rpgplugin:dz') > 4.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "death": {
+     "animations": [
+      "death"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 4.5 || query.property('rpgplugin:dz') > 5.5"
+      }
+     ],
+     "blend_transition": 0.1
+    }
+   }
+  }
+ }
+}

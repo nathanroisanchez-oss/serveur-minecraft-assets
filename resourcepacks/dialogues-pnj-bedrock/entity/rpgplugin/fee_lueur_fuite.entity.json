@@ -1,0 +1,33 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:fee_lueur_fuite",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/fee_lueur"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.fee_lueur"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.fee_lueur.idle",
+    "fuite": "animation.rpgplugin.fee_lueur.fuite",
+    "eclat": "animation.rpgplugin.fee_lueur.eclat",
+    "cache": "animation.rpgplugin.fee_lueur.cache",
+    "spawn": "animation.rpgplugin.fee_lueur.spawn",
+    "death": "animation.rpgplugin.fee_lueur.death"
+   },
+   "scripts": {
+    "animate": [
+     "fuite"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

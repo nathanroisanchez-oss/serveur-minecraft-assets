@@ -1128,6 +1128,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:flamme_captive",
+        "bedrock_identifier": "rpgplugin:flamme_captive",
+        "display_name": "Flamme captive",
+        "bedrock_options": {
+          "icon": "flamme_captive",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:graine_coeur",
         "bedrock_identifier": "rpgplugin:graine_coeur",
         "display_name": "Graine-cœur",
