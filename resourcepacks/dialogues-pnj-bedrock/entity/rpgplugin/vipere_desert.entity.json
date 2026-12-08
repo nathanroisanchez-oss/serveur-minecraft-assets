@@ -1,0 +1,42 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:vipere_desert",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/vipere_desert"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.vipere_desert"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.vipere_desert.idle",
+    "walk": "animation.rpgplugin.vipere_desert.walk",
+    "morsure": "animation.rpgplugin.vipere_desert.morsure",
+    "crachat": "animation.rpgplugin.vipere_desert.crachat",
+    "etreinte": "animation.rpgplugin.vipere_desert.etreinte",
+    "embuscade": "animation.rpgplugin.vipere_desert.embuscade",
+    "spawn": "animation.rpgplugin.vipere_desert.spawn",
+    "death": "animation.rpgplugin.vipere_desert.death",
+    "gestes": "controller.animation.rpgplugin.vipere_desert.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:vipere_jungle",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/vipere_jungle"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.vipere_jungle"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.vipere_jungle.idle",
+    "walk": "animation.rpgplugin.vipere_jungle.walk",
+    "morsure": "animation.rpgplugin.vipere_jungle.morsure",
+    "crachat": "animation.rpgplugin.vipere_jungle.crachat",
+    "etreinte": "animation.rpgplugin.vipere_jungle.etreinte",
+    "embuscade": "animation.rpgplugin.vipere_jungle.embuscade",
+    "spawn": "animation.rpgplugin.vipere_jungle.spawn",
+    "death": "animation.rpgplugin.vipere_jungle.death",
+    "gestes": "controller.animation.rpgplugin.vipere_jungle.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

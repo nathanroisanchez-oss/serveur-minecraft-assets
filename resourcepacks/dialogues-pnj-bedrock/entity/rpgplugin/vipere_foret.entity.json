@@ -1,0 +1,42 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:vipere_foret",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/vipere_foret"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.vipere_foret"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.vipere_foret.idle",
+    "walk": "animation.rpgplugin.vipere_foret.walk",
+    "morsure": "animation.rpgplugin.vipere_foret.morsure",
+    "crachat": "animation.rpgplugin.vipere_foret.crachat",
+    "etreinte": "animation.rpgplugin.vipere_foret.etreinte",
+    "embuscade": "animation.rpgplugin.vipere_foret.embuscade",
+    "spawn": "animation.rpgplugin.vipere_foret.spawn",
+    "death": "animation.rpgplugin.vipere_foret.death",
+    "gestes": "controller.animation.rpgplugin.vipere_foret.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

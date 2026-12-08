@@ -84,4 +84,7 @@ trophee_metiers_or
 trophee_minijeux_argent
 trophee_minijeux_bronze
 trophee_minijeux_or
+vipere_desert
+vipere_foret
+vipere_jungle
 wendigo
