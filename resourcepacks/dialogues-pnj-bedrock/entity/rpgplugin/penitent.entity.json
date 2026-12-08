@@ -1,0 +1,43 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:penitent",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/penitent"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.penitent"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.penitent.idle",
+    "walk": "animation.rpgplugin.penitent.walk",
+    "coup": "animation.rpgplugin.penitent.coup",
+    "balayage": "animation.rpgplugin.penitent.balayage",
+    "saignee": "animation.rpgplugin.penitent.saignee",
+    "lien": "animation.rpgplugin.penitent.lien",
+    "spawn": "animation.rpgplugin.penitent.spawn",
+    "death": "animation.rpgplugin.penitent.death",
+    "despawn": "animation.rpgplugin.penitent.despawn",
+    "gestes": "controller.animation.rpgplugin.penitent.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

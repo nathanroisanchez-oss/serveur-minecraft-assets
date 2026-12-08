@@ -48,6 +48,7 @@ mimique
 ordinateur_tucker
 parachute
 parachute_chute
+penitent
 pierre_passage
 portail_vide_1
 portail_vide_2
