@@ -5942,6 +5942,85 @@
       "sounds": [
         "sounds/pnjvoix/mage_le_souffle_retenu_terminee"
       ]
+    },
+    "rpgplugin:passeur.voix1": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/passeur/voix1",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:passeur.voix2": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/passeur/voix2",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:passeur.voix3": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/passeur/voix3",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:passeur.voix4": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/passeur/voix4",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:passeur.voix5": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/passeur/voix5",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:passeur.voix": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/passeur/voix1",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/passeur/voix2",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/passeur/voix3",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/passeur/voix4",
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/passeur/voix5",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:passeur.musique": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/passeur/musique",
+          "stream": true
+        }
+      ]
     }
   }
 }

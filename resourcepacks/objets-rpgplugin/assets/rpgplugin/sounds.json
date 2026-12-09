@@ -80,5 +80,79 @@
         "stream": true
       }
     ]
+  },
+  "passeur.voix1": {
+    "sounds": [
+      {
+        "name": "rpgplugin:passeur/voix1",
+        "stream": true
+      }
+    ]
+  },
+  "passeur.voix2": {
+    "sounds": [
+      {
+        "name": "rpgplugin:passeur/voix2",
+        "stream": true
+      }
+    ]
+  },
+  "passeur.voix3": {
+    "sounds": [
+      {
+        "name": "rpgplugin:passeur/voix3",
+        "stream": true
+      }
+    ]
+  },
+  "passeur.voix4": {
+    "sounds": [
+      {
+        "name": "rpgplugin:passeur/voix4",
+        "stream": true
+      }
+    ]
+  },
+  "passeur.voix5": {
+    "sounds": [
+      {
+        "name": "rpgplugin:passeur/voix5",
+        "stream": true
+      }
+    ]
+  },
+  "passeur.voix": {
+    "subtitle": "Une voix appelle",
+    "sounds": [
+      {
+        "name": "rpgplugin:passeur/voix1",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:passeur/voix2",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:passeur/voix3",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:passeur/voix4",
+        "stream": true
+      },
+      {
+        "name": "rpgplugin:passeur/voix5",
+        "stream": true
+      }
+    ]
+  },
+  "passeur.musique": {
+    "subtitle": "Une boîte à musique",
+    "sounds": [
+      {
+        "name": "rpgplugin:passeur/musique",
+        "stream": true
+      }
+    ]
   }
 }
