@@ -4879,5 +4879,90 @@
     "sounds": [
       "pnjvoix:mage_le_souffle_retenu_terminee"
     ]
+  },
+  "pnj.vegapunklinventeur.le_feu_est_pret.recompense": {
+    "sounds": [
+      "pnjvoix:vegapunklinventeur_le_feu_est_pret_recompense"
+    ]
+  },
+  "pnj.vegapunklinventeur.l_epreuve_du_feu.propose": {
+    "sounds": [
+      "pnjvoix:vegapunklinventeur_l_epreuve_du_feu_propose"
+    ]
+  },
+  "pnj.vegapunklinventeur.l_epreuve_du_feu.rappel": {
+    "sounds": [
+      "pnjvoix:vegapunklinventeur_l_epreuve_du_feu_rappel"
+    ]
+  },
+  "pnj.vegapunklinventeur.l_epreuve_du_feu.terminee": {
+    "sounds": [
+      "pnjvoix:vegapunklinventeur_l_epreuve_du_feu_terminee"
+    ]
+  },
+  "pnj.vegapunklinventeur.l_epreuve_du_feu.recompense": {
+    "sounds": [
+      "pnjvoix:vegapunklinventeur_l_epreuve_du_feu_recompense"
+    ]
+  },
+  "pnj.vegapunklinventeur.l_epreuve_du_feu.refus": {
+    "sounds": [
+      "pnjvoix:vegapunklinventeur_l_epreuve_du_feu_refus"
+    ]
+  },
+  "pnj.roidagobert.le_roi_t_attend.recompense": {
+    "sounds": [
+      "pnjvoix:roidagobert_le_roi_t_attend_recompense"
+    ]
+  },
+  "pnj.roidagobert.les_dernieres_heures.propose": {
+    "sounds": [
+      "pnjvoix:roidagobert_les_dernieres_heures_propose"
+    ]
+  },
+  "pnj.roidagobert.les_dernieres_heures.rappel": {
+    "sounds": [
+      "pnjvoix:roidagobert_les_dernieres_heures_rappel"
+    ]
+  },
+  "pnj.roidagobert.les_dernieres_heures.terminee": {
+    "sounds": [
+      "pnjvoix:roidagobert_les_dernieres_heures_terminee"
+    ]
+  },
+  "pnj.roidagobert.les_dernieres_heures.recompense": {
+    "sounds": [
+      "pnjvoix:roidagobert_les_dernieres_heures_recompense"
+    ]
+  },
+  "pnj.roidagobert.les_dernieres_heures.refus": {
+    "sounds": [
+      "pnjvoix:roidagobert_les_dernieres_heures_refus"
+    ]
+  },
+  "pnj.roidagobert.le_dernier_toast.propose": {
+    "sounds": [
+      "pnjvoix:roidagobert_le_dernier_toast_propose"
+    ]
+  },
+  "pnj.roidagobert.le_dernier_toast.rappel": {
+    "sounds": [
+      "pnjvoix:roidagobert_le_dernier_toast_rappel"
+    ]
+  },
+  "pnj.roidagobert.le_dernier_toast.terminee": {
+    "sounds": [
+      "pnjvoix:roidagobert_le_dernier_toast_terminee"
+    ]
+  },
+  "pnj.roidagobert.le_dernier_toast.recompense": {
+    "sounds": [
+      "pnjvoix:roidagobert_le_dernier_toast_recompense"
+    ]
+  },
+  "pnj.roidagobert.le_dernier_toast.refus": {
+    "sounds": [
+      "pnjvoix:roidagobert_le_dernier_toast_refus"
+    ]
   }
 }

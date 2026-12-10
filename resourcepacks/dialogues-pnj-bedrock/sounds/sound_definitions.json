@@ -6021,6 +6021,108 @@
           "stream": true
         }
       ]
+    },
+    "pnjvoix:pnj.vegapunklinventeur.le_feu_est_pret.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/vegapunklinventeur_le_feu_est_pret_recompense"
+      ]
+    },
+    "pnjvoix:pnj.vegapunklinventeur.l_epreuve_du_feu.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/vegapunklinventeur_l_epreuve_du_feu_propose"
+      ]
+    },
+    "pnjvoix:pnj.vegapunklinventeur.l_epreuve_du_feu.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/vegapunklinventeur_l_epreuve_du_feu_rappel"
+      ]
+    },
+    "pnjvoix:pnj.vegapunklinventeur.l_epreuve_du_feu.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/vegapunklinventeur_l_epreuve_du_feu_terminee"
+      ]
+    },
+    "pnjvoix:pnj.vegapunklinventeur.l_epreuve_du_feu.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/vegapunklinventeur_l_epreuve_du_feu_recompense"
+      ]
+    },
+    "pnjvoix:pnj.vegapunklinventeur.l_epreuve_du_feu.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/vegapunklinventeur_l_epreuve_du_feu_refus"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.le_roi_t_attend.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_le_roi_t_attend_recompense"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.les_dernieres_heures.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_les_dernieres_heures_propose"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.les_dernieres_heures.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_les_dernieres_heures_rappel"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.les_dernieres_heures.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_les_dernieres_heures_terminee"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.les_dernieres_heures.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_les_dernieres_heures_recompense"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.les_dernieres_heures.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_les_dernieres_heures_refus"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.le_dernier_toast.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_le_dernier_toast_propose"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.le_dernier_toast.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_le_dernier_toast_rappel"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.le_dernier_toast.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_le_dernier_toast_terminee"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.le_dernier_toast.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_le_dernier_toast_recompense"
+      ]
+    },
+    "pnjvoix:pnj.roidagobert.le_dernier_toast.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/roidagobert_le_dernier_toast_refus"
+      ]
     }
   }
 }
