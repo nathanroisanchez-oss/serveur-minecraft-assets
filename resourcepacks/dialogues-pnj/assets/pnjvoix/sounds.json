@@ -2346,7 +2346,7 @@
   },
   "pnj.lucien.refus": {
     "sounds": [
-      "pnjvoix:defaut_refus_remy"
+      "pnjvoix:lucien_refus_propre"
     ]
   },
   "pnj.lucien.verrouillee": {
@@ -2431,7 +2431,7 @@
   },
   "pnj.gimlilemineur.refus": {
     "sounds": [
-      "pnjvoix:defaut_refus_remy"
+      "pnjvoix:gimlilemineur_refus_propre"
     ]
   },
   "pnj.gimlilemineur.verrouillee": {
@@ -2461,7 +2461,7 @@
   },
   "pnj.perrine.refus": {
     "sounds": [
-      "pnjvoix:defaut_refus_vivienne"
+      "pnjvoix:perrine_refus_propre"
     ]
   },
   "pnj.perrine.verrouillee": {
@@ -2541,7 +2541,7 @@
   },
   "pnj.jojolebizarre.refus": {
     "sounds": [
-      "pnjvoix:defaut_refus_remy"
+      "pnjvoix:jojolebizarre_refus_propre"
     ]
   },
   "pnj.jojolebizarre.verrouillee": {
