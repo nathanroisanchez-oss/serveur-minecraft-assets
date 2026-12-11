@@ -154,5 +154,32 @@
         "stream": true
       }
     ]
+  },
+  "hod.respiration": {
+    "subtitle": "Une respiration rauque",
+    "sounds": [
+      {
+        "name": "rpgplugin:hod/respiration1",
+        "stream": false
+      }
+    ]
+  },
+  "hod.claquements": {
+    "subtitle": "Des claquements de gorge",
+    "sounds": [
+      {
+        "name": "rpgplugin:hod/claquements",
+        "stream": true
+      }
+    ]
+  },
+  "hod.cri": {
+    "subtitle": "Un cri étranglé",
+    "sounds": [
+      {
+        "name": "rpgplugin:hod/cri",
+        "stream": false
+      }
+    ]
   }
 }

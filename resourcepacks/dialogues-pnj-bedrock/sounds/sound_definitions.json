@@ -6123,6 +6123,36 @@
       "sounds": [
         "sounds/pnjvoix/roidagobert_le_dernier_toast_refus"
       ]
+    },
+    "rpgplugin:hod.respiration": {
+      "category": "hostile",
+      "max_distance": 48.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/hod/respiration1",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:hod.claquements": {
+      "category": "hostile",
+      "max_distance": 48.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/hod/claquements",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:hod.cri": {
+      "category": "hostile",
+      "max_distance": 48.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/hod/cri",
+          "stream": false
+        }
+      ]
     }
   }
 }
