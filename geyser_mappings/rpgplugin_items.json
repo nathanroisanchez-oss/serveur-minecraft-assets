@@ -1128,6 +1128,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:collier_crocs",
+        "bedrock_identifier": "rpgplugin:collier_crocs",
+        "display_name": "Collier de crocs",
+        "bedrock_options": {
+          "icon": "collier_crocs",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:miroir_neant",
         "bedrock_identifier": "rpgplugin:miroir_neant",
         "display_name": "Miroir de néant",
