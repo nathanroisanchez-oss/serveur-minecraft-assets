@@ -256,6 +256,120 @@
     },
     "dent_samehada": {
       "textures": "textures/items/dent_samehada"
+    },
+    "multi_outil_00000": {
+      "textures": "textures/items/multi_outil_00000"
+    },
+    "multi_outil_00001": {
+      "textures": "textures/items/multi_outil_00001"
+    },
+    "multi_outil_00010": {
+      "textures": "textures/items/multi_outil_00010"
+    },
+    "multi_outil_00011": {
+      "textures": "textures/items/multi_outil_00011"
+    },
+    "multi_outil_00100": {
+      "textures": "textures/items/multi_outil_00100"
+    },
+    "multi_outil_00101": {
+      "textures": "textures/items/multi_outil_00101"
+    },
+    "multi_outil_00110": {
+      "textures": "textures/items/multi_outil_00110"
+    },
+    "multi_outil_00111": {
+      "textures": "textures/items/multi_outil_00111"
+    },
+    "multi_outil_01000": {
+      "textures": "textures/items/multi_outil_01000"
+    },
+    "multi_outil_01001": {
+      "textures": "textures/items/multi_outil_01001"
+    },
+    "multi_outil_01010": {
+      "textures": "textures/items/multi_outil_01010"
+    },
+    "multi_outil_01011": {
+      "textures": "textures/items/multi_outil_01011"
+    },
+    "multi_outil_01100": {
+      "textures": "textures/items/multi_outil_01100"
+    },
+    "multi_outil_01101": {
+      "textures": "textures/items/multi_outil_01101"
+    },
+    "multi_outil_01110": {
+      "textures": "textures/items/multi_outil_01110"
+    },
+    "multi_outil_01111": {
+      "textures": "textures/items/multi_outil_01111"
+    },
+    "multi_outil_10000": {
+      "textures": "textures/items/multi_outil_10000"
+    },
+    "multi_outil_10001": {
+      "textures": "textures/items/multi_outil_10001"
+    },
+    "multi_outil_10010": {
+      "textures": "textures/items/multi_outil_10010"
+    },
+    "multi_outil_10011": {
+      "textures": "textures/items/multi_outil_10011"
+    },
+    "multi_outil_10100": {
+      "textures": "textures/items/multi_outil_10100"
+    },
+    "multi_outil_10101": {
+      "textures": "textures/items/multi_outil_10101"
+    },
+    "multi_outil_10110": {
+      "textures": "textures/items/multi_outil_10110"
+    },
+    "multi_outil_10111": {
+      "textures": "textures/items/multi_outil_10111"
+    },
+    "multi_outil_11000": {
+      "textures": "textures/items/multi_outil_11000"
+    },
+    "multi_outil_11001": {
+      "textures": "textures/items/multi_outil_11001"
+    },
+    "multi_outil_11010": {
+      "textures": "textures/items/multi_outil_11010"
+    },
+    "multi_outil_11011": {
+      "textures": "textures/items/multi_outil_11011"
+    },
+    "multi_outil_11100": {
+      "textures": "textures/items/multi_outil_11100"
+    },
+    "multi_outil_11101": {
+      "textures": "textures/items/multi_outil_11101"
+    },
+    "multi_outil_11110": {
+      "textures": "textures/items/multi_outil_11110"
+    },
+    "multi_outil_11111": {
+      "textures": "textures/items/multi_outil_11111"
+    },
+    "magnetite_marquee": {
+      "textures": "textures/items/magnetite_marquee"
+    },
+    "magnetite_chargee": {
+      "textures": "textures/items/magnetite_chargee"
+    },
+    "cristal_ecoute": {
+      "textures": "textures/items/cristal_ecoute"
+    },
+    "os_forgeron": {
+      "textures": "textures/items/os_forgeron"
+    },
+    "graines_yggdrasil": {
+      "textures": "textures/items/graines_yggdrasil"
+    },
+    "fruit_yggdrasil": {
+      "textures": "textures/items/fruit_yggdrasil"
     }
   }
 }

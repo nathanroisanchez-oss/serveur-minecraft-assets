@@ -1246,6 +1246,424 @@
           "allow_offhand": true,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00000",
+        "bedrock_identifier": "rpgplugin:multi_outil_00000",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00000",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00001",
+        "bedrock_identifier": "rpgplugin:multi_outil_00001",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00001",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00010",
+        "bedrock_identifier": "rpgplugin:multi_outil_00010",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00010",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00011",
+        "bedrock_identifier": "rpgplugin:multi_outil_00011",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00011",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00100",
+        "bedrock_identifier": "rpgplugin:multi_outil_00100",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00100",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00101",
+        "bedrock_identifier": "rpgplugin:multi_outil_00101",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00101",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00110",
+        "bedrock_identifier": "rpgplugin:multi_outil_00110",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00110",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_00111",
+        "bedrock_identifier": "rpgplugin:multi_outil_00111",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_00111",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01000",
+        "bedrock_identifier": "rpgplugin:multi_outil_01000",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01000",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01001",
+        "bedrock_identifier": "rpgplugin:multi_outil_01001",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01001",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01010",
+        "bedrock_identifier": "rpgplugin:multi_outil_01010",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01010",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01011",
+        "bedrock_identifier": "rpgplugin:multi_outil_01011",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01011",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01100",
+        "bedrock_identifier": "rpgplugin:multi_outil_01100",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01100",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01101",
+        "bedrock_identifier": "rpgplugin:multi_outil_01101",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01101",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01110",
+        "bedrock_identifier": "rpgplugin:multi_outil_01110",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01110",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_01111",
+        "bedrock_identifier": "rpgplugin:multi_outil_01111",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_01111",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10000",
+        "bedrock_identifier": "rpgplugin:multi_outil_10000",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10000",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10001",
+        "bedrock_identifier": "rpgplugin:multi_outil_10001",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10001",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10010",
+        "bedrock_identifier": "rpgplugin:multi_outil_10010",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10010",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10011",
+        "bedrock_identifier": "rpgplugin:multi_outil_10011",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10011",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10100",
+        "bedrock_identifier": "rpgplugin:multi_outil_10100",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10100",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10101",
+        "bedrock_identifier": "rpgplugin:multi_outil_10101",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10101",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10110",
+        "bedrock_identifier": "rpgplugin:multi_outil_10110",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10110",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_10111",
+        "bedrock_identifier": "rpgplugin:multi_outil_10111",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_10111",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11000",
+        "bedrock_identifier": "rpgplugin:multi_outil_11000",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11000",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11001",
+        "bedrock_identifier": "rpgplugin:multi_outil_11001",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11001",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11010",
+        "bedrock_identifier": "rpgplugin:multi_outil_11010",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11010",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11011",
+        "bedrock_identifier": "rpgplugin:multi_outil_11011",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11011",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11100",
+        "bedrock_identifier": "rpgplugin:multi_outil_11100",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11100",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11101",
+        "bedrock_identifier": "rpgplugin:multi_outil_11101",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11101",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11110",
+        "bedrock_identifier": "rpgplugin:multi_outil_11110",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11110",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:multi_outil_11111",
+        "bedrock_identifier": "rpgplugin:multi_outil_11111",
+        "display_name": "Multi-outil",
+        "bedrock_options": {
+          "icon": "multi_outil_11111",
+          "allow_offhand": true,
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:magnetite_marquee",
+        "bedrock_identifier": "rpgplugin:magnetite_marquee",
+        "display_name": "Magnétite marquée",
+        "bedrock_options": {
+          "icon": "magnetite_marquee",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:magnetite_chargee",
+        "bedrock_identifier": "rpgplugin:magnetite_chargee",
+        "display_name": "Magnétite chargée",
+        "bedrock_options": {
+          "icon": "magnetite_chargee",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:cristal_ecoute",
+        "bedrock_identifier": "rpgplugin:cristal_ecoute",
+        "display_name": "Cristal d'écoute",
+        "bedrock_options": {
+          "icon": "cristal_ecoute",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:os_forgeron",
+        "bedrock_identifier": "rpgplugin:os_forgeron",
+        "display_name": "Os du forgeron",
+        "bedrock_options": {
+          "icon": "os_forgeron",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:graines_yggdrasil",
+        "bedrock_identifier": "rpgplugin:graines_yggdrasil",
+        "display_name": "Graines d'Yggdrasil",
+        "bedrock_options": {
+          "icon": "graines_yggdrasil",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:fruit_yggdrasil",
+        "bedrock_identifier": "rpgplugin:fruit_yggdrasil",
+        "display_name": "Fruit d'Yggdrasil",
+        "bedrock_options": {
+          "icon": "fruit_yggdrasil",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [
