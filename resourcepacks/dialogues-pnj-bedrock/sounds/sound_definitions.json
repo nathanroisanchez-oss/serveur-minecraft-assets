@@ -6162,6 +6162,102 @@
           "stream": true
         }
       ]
+    },
+    "pnjvoix:oubli.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_propose"
+      ]
+    },
+    "pnjvoix:oubli.encours": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_encours"
+      ]
+    },
+    "pnjvoix:oubli.manque": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_manque"
+      ]
+    },
+    "pnjvoix:oubli.donne": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_donne"
+      ]
+    },
+    "pnjvoix:oubli.liste.1": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_1"
+      ]
+    },
+    "pnjvoix:oubli.liste.2": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_2"
+      ]
+    },
+    "pnjvoix:oubli.liste.3": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_3"
+      ]
+    },
+    "pnjvoix:oubli.liste.4": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_4"
+      ]
+    },
+    "pnjvoix:oubli.liste.5": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_5"
+      ]
+    },
+    "pnjvoix:oubli.liste.6": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_6"
+      ]
+    },
+    "pnjvoix:oubli.liste.7": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_7"
+      ]
+    },
+    "pnjvoix:oubli.liste.8": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_8"
+      ]
+    },
+    "pnjvoix:oubli.liste.9": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_9"
+      ]
+    },
+    "pnjvoix:oubli.liste.10": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_10"
+      ]
+    },
+    "pnjvoix:oubli.liste.11": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_11"
+      ]
+    },
+    "pnjvoix:oubli.liste.12": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_oubli_liste_12"
+      ]
     }
   }
 }

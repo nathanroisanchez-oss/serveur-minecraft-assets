@@ -4964,5 +4964,93 @@
     "sounds": [
       "pnjvoix:roidagobert_le_dernier_toast_refus"
     ]
+  },
+  "bienvenue.hub": {
+    "sounds": [
+      {
+        "name": "pnjvoix:bienvenue_hub",
+        "stream": true
+      }
+    ]
+  },
+  "oubli.propose": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_propose"
+    ]
+  },
+  "oubli.encours": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_encours"
+    ]
+  },
+  "oubli.manque": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_manque"
+    ]
+  },
+  "oubli.donne": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_donne"
+    ]
+  },
+  "oubli.liste.1": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_1"
+    ]
+  },
+  "oubli.liste.2": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_2"
+    ]
+  },
+  "oubli.liste.3": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_3"
+    ]
+  },
+  "oubli.liste.4": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_4"
+    ]
+  },
+  "oubli.liste.5": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_5"
+    ]
+  },
+  "oubli.liste.6": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_6"
+    ]
+  },
+  "oubli.liste.7": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_7"
+    ]
+  },
+  "oubli.liste.8": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_8"
+    ]
+  },
+  "oubli.liste.9": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_9"
+    ]
+  },
+  "oubli.liste.10": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_10"
+    ]
+  },
+  "oubli.liste.11": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_11"
+    ]
+  },
+  "oubli.liste.12": {
+    "sounds": [
+      "pnjvoix:maomao_oubli_liste_12"
+    ]
   }
 }
