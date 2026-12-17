@@ -1,0 +1,31 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:coffre_epique",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/coffre_epique"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.coffre_epique"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.coffre_epique.idle",
+    "open": "animation.rpgplugin.coffre_epique.open"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

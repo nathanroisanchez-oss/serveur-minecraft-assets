@@ -1,0 +1,31 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:coffre_commun",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/coffre_commun"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.coffre_commun"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.coffre_commun.idle",
+    "open": "animation.rpgplugin.coffre_commun.open"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

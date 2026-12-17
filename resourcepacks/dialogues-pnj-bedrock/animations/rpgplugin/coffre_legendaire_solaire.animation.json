@@ -1,0 +1,141 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.rpgplugin.coffre_legendaire_solaire.idle": {
+   "loop": true,
+   "animation_length": 3,
+   "bones": {
+    "flotte": {
+     "position": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "1.5": [
+       0,
+       2,
+       0
+      ],
+      "3.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "halo": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "3.0": [
+       0,
+       0,
+       36
+      ]
+     }
+    }
+   }
+  },
+  "animation.rpgplugin.coffre_legendaire_solaire.open": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 1.2,
+   "bones": {
+    "corps": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.1": [
+       0,
+       0,
+       4
+      ],
+      "0.2": [
+       0,
+       0,
+       -4
+      ],
+      "0.3": [
+       0,
+       0,
+       4
+      ],
+      "0.4": [
+       0,
+       0,
+       -4
+      ],
+      "0.5": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "couvercle": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.5": [
+       0,
+       0,
+       0
+      ],
+      "0.7": [
+       110,
+       0,
+       0
+      ],
+      "0.85": [
+       100,
+       0,
+       0
+      ]
+     }
+    },
+    "flotte": {
+     "position": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.5": [
+       0,
+       6,
+       0
+      ],
+      "1.2": [
+       0,
+       6,
+       0
+      ]
+     }
+    },
+    "halo": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "1.2": [
+       0,
+       0,
+       216
+      ]
+     }
+    }
+   }
+  }
+ }
+}

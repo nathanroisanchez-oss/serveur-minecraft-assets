@@ -101,3 +101,8 @@ vipere_desert
 vipere_foret
 vipere_jungle
 wendigo
+coffre_commun
+coffre_rare
+coffre_epique
+coffre_legendaire_solaire
+coffre_legendaire_astral

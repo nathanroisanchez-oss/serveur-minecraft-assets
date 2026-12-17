@@ -6153,6 +6153,15 @@
           "stream": false
         }
       ]
+    },
+    "pnjvoix:bienvenue.hub": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/bienvenue_hub",
+          "stream": true
+        }
+      ]
     }
   }
 }
