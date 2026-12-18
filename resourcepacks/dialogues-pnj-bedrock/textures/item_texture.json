@@ -227,6 +227,9 @@
     "collier_crocs": {
       "textures": "textures/items/collier_crocs"
     },
+    "deambulateur": {
+      "textures": "textures/items/deambulateur"
+    },
     "miroir_neant": {
       "textures": "textures/items/miroir_neant"
     },
