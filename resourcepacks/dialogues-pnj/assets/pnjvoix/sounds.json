@@ -5082,5 +5082,75 @@
     "sounds": [
       "pnjvoix:maomao_mille_et_une_plantes_verrouillee"
     ]
+  },
+  "pnj.ozlemage.le_coeur_de_la_roche.propose": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_de_la_roche_propose"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_de_la_roche.refus": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_de_la_roche_refus"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_de_la_roche.rappel": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_de_la_roche_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_de_la_roche.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_de_la_roche_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_de_la_roche.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_de_la_roche_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.savoir_revenir.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_savoir_revenir_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.savoir_revenir.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_savoir_revenir_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.savoir_revenir.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_savoir_revenir_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.savoir_revenir.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_savoir_revenir_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.savoir_revenir.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_savoir_revenir_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.la_peau_de_pierre.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_la_peau_de_pierre_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.la_peau_de_pierre.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_la_peau_de_pierre_rappel"
+    ]
+  },
+  "pnj.ozlemage.la_peau_de_pierre.recompense": {
+    "sounds": [
+      "pnjvoix:mage_la_peau_de_pierre_recompense"
+    ]
+  },
+  "pnj.ozlemage.la_peau_de_pierre.terminee": {
+    "sounds": [
+      "pnjvoix:mage_la_peau_de_pierre_terminee"
+    ]
   }
 }

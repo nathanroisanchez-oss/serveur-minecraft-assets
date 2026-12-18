@@ -6294,6 +6294,90 @@
       "sounds": [
         "sounds/pnjvoix/maomao_mille_et_une_plantes_verrouillee"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_de_la_roche.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_de_la_roche_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_de_la_roche.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_de_la_roche_refus"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_de_la_roche.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_de_la_roche_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_de_la_roche.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_de_la_roche_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_de_la_roche.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_de_la_roche_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.savoir_revenir.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_savoir_revenir_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.savoir_revenir.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_savoir_revenir_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.savoir_revenir.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_savoir_revenir_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.savoir_revenir.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_savoir_revenir_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.savoir_revenir.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_savoir_revenir_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.la_peau_de_pierre.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_la_peau_de_pierre_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.la_peau_de_pierre.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_la_peau_de_pierre_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_peau_de_pierre.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_peau_de_pierre_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_peau_de_pierre.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_peau_de_pierre_terminee"
+      ]
     }
   }
 }
