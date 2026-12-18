@@ -5052,5 +5052,35 @@
     "sounds": [
       "pnjvoix:maomao_oubli_liste_12"
     ]
+  },
+  "pnj.eitrileforgeron.l_etal_d_eitri.propose": {
+    "sounds": [
+      "pnjvoix:eitri_l_etal_d_eitri_propose"
+    ]
+  },
+  "pnj.eitrileforgeron.l_etal_d_eitri.rappel": {
+    "sounds": [
+      "pnjvoix:eitri_l_etal_d_eitri_rappel"
+    ]
+  },
+  "pnj.eitrileforgeron.l_etal_d_eitri.recompense": {
+    "sounds": [
+      "pnjvoix:eitri_l_etal_d_eitri_recompense"
+    ]
+  },
+  "pnj.eitrileforgeron.l_etal_d_eitri.terminee": {
+    "sounds": [
+      "pnjvoix:eitri_l_etal_d_eitri_terminee"
+    ]
+  },
+  "pnj.eitrileforgeron.l_etal_d_eitri.refus": {
+    "sounds": [
+      "pnjvoix:eitri_l_etal_d_eitri_refus"
+    ]
+  },
+  "pnj.maomaolapothicaire.mille_et_une_plantes.verrouillee": {
+    "sounds": [
+      "pnjvoix:maomao_mille_et_une_plantes_verrouillee"
+    ]
   }
 }

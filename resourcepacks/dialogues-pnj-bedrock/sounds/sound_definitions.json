@@ -6258,6 +6258,42 @@
       "sounds": [
         "sounds/pnjvoix/maomao_oubli_liste_12"
       ]
+    },
+    "pnjvoix:pnj.eitrileforgeron.l_etal_d_eitri.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/eitri_l_etal_d_eitri_propose"
+      ]
+    },
+    "pnjvoix:pnj.eitrileforgeron.l_etal_d_eitri.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/eitri_l_etal_d_eitri_rappel"
+      ]
+    },
+    "pnjvoix:pnj.eitrileforgeron.l_etal_d_eitri.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/eitri_l_etal_d_eitri_recompense"
+      ]
+    },
+    "pnjvoix:pnj.eitrileforgeron.l_etal_d_eitri.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/eitri_l_etal_d_eitri_terminee"
+      ]
+    },
+    "pnjvoix:pnj.eitrileforgeron.l_etal_d_eitri.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/eitri_l_etal_d_eitri_refus"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.mille_et_une_plantes.verrouillee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_mille_et_une_plantes_verrouillee"
+      ]
     }
   }
 }
