@@ -1197,6 +1197,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:hochet_mioche",
+        "bedrock_identifier": "rpgplugin:hochet_mioche",
+        "display_name": "Hochet de Mioche",
+        "bedrock_options": {
+          "icon": "hochet_mioche",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:flamme_captive",
         "bedrock_identifier": "rpgplugin:flamme_captive",
         "display_name": "Flamme captive",

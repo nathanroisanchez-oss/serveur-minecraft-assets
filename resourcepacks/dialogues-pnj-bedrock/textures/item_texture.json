@@ -242,6 +242,9 @@
     "croc_vipere": {
       "textures": "textures/items/croc_vipere"
     },
+    "hochet_mioche": {
+      "textures": "textures/items/hochet_mioche"
+    },
     "flamme_captive": {
       "textures": "textures/items/flamme_captive"
     },
