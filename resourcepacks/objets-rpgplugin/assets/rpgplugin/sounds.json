@@ -181,5 +181,130 @@
         "stream": false
       }
     ]
+  },
+  "mioche.phrase1": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase1",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase2": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase2",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase3": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase3",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase4": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase4",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase5": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase5",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase6": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase6",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase7": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase7",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase8": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase8",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase9": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase9",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.phrase10": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/phrase10",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une voix d'enfant"
+  },
+  "mioche.rire": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/rire1",
+        "stream": false
+      },
+      {
+        "name": "rpgplugin:mioche/rire2",
+        "stream": false
+      },
+      {
+        "name": "rpgplugin:mioche/rire3",
+        "stream": false
+      }
+    ],
+    "subtitle": "Un rire d'enfant"
+  },
+  "mioche.comptine": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/comptine",
+        "stream": false
+      }
+    ],
+    "subtitle": "Une comptine"
+  },
+  "mioche.fin": {
+    "sounds": [
+      {
+        "name": "rpgplugin:mioche/rire2",
+        "stream": false
+      }
+    ],
+    "subtitle": "Un dernier rire"
   }
 }

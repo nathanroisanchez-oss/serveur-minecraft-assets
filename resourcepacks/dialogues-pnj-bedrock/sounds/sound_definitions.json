@@ -6378,6 +6378,131 @@
       "sounds": [
         "sounds/pnjvoix/mage_la_peau_de_pierre_terminee"
       ]
+    },
+    "rpgplugin:mioche.phrase1": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase1",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase2": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase2",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase3": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase3",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase4": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase4",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase5": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase5",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase6": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase6",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase7": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase7",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase8": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase8",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase9": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase9",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.phrase10": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/phrase10",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.rire": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/rire1",
+          "stream": false
+        },
+        {
+          "name": "sounds/rpgplugin/mioche/rire2",
+          "stream": false
+        },
+        {
+          "name": "sounds/rpgplugin/mioche/rire3",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.comptine": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/comptine",
+          "stream": false
+        }
+      ]
+    },
+    "rpgplugin:mioche.fin": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/mioche/rire2",
+          "stream": false
+        }
+      ]
     }
   }
 }
