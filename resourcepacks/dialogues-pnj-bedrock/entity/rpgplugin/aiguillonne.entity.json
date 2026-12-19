@@ -1,0 +1,35 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:aiguillonne",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/aiguillonne"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.aiguillonne"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.aiguillonne.idle",
+    "walk": "animation.rpgplugin.aiguillonne.walk",
+    "piqure": "animation.rpgplugin.aiguillonne.piqure",
+    "death": "animation.rpgplugin.aiguillonne.death",
+    "gestes": "controller.animation.rpgplugin.aiguillonne.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

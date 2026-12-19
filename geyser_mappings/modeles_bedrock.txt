@@ -1,4 +1,5 @@
 # Modeles qui ont une version Bedrock (un identifiant par ligne). Ecrit par outils_modeles/vers_bedrock.py ; lu par l'extension Geyser RpgModeles et par le plugin.
+aiguillonne
 ancre_vide
 araignee_monture
 aventurier_araignee
