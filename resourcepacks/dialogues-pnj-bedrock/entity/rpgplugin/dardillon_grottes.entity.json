@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:dardillon_grottes",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/dardillon_grottes"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.dardillon_grottes"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.dardillon_grottes.idle",
+    "walk": "animation.rpgplugin.dardillon_grottes.walk",
+    "queue": "animation.rpgplugin.dardillon_grottes.queue",
+    "piqure": "animation.rpgplugin.dardillon_grottes.piqure",
+    "spawn": "animation.rpgplugin.dardillon_grottes.spawn",
+    "death": "animation.rpgplugin.dardillon_grottes.death",
+    "gestes": "controller.animation.rpgplugin.dardillon_grottes.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:dardillon_commun",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/dardillon_commun"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.dardillon_commun"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.dardillon_commun.idle",
+    "walk": "animation.rpgplugin.dardillon_commun.walk",
+    "queue": "animation.rpgplugin.dardillon_commun.queue",
+    "piqure": "animation.rpgplugin.dardillon_commun.piqure",
+    "spawn": "animation.rpgplugin.dardillon_commun.spawn",
+    "death": "animation.rpgplugin.dardillon_commun.death",
+    "gestes": "controller.animation.rpgplugin.dardillon_commun.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

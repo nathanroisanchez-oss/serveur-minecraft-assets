@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:dardillon_foret",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/dardillon_foret"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.dardillon_foret"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.dardillon_foret.idle",
+    "walk": "animation.rpgplugin.dardillon_foret.walk",
+    "queue": "animation.rpgplugin.dardillon_foret.queue",
+    "piqure": "animation.rpgplugin.dardillon_foret.piqure",
+    "spawn": "animation.rpgplugin.dardillon_foret.spawn",
+    "death": "animation.rpgplugin.dardillon_foret.death",
+    "gestes": "controller.animation.rpgplugin.dardillon_foret.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

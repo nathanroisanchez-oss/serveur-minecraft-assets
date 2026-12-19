@@ -1,0 +1,40 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:dardillon_badlands",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/dardillon_badlands"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.dardillon_badlands"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.dardillon_badlands.idle",
+    "walk": "animation.rpgplugin.dardillon_badlands.walk",
+    "queue": "animation.rpgplugin.dardillon_badlands.queue",
+    "piqure": "animation.rpgplugin.dardillon_badlands.piqure",
+    "spawn": "animation.rpgplugin.dardillon_badlands.spawn",
+    "death": "animation.rpgplugin.dardillon_badlands.death",
+    "gestes": "controller.animation.rpgplugin.dardillon_badlands.gestes"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
+     },
+     "gestes"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

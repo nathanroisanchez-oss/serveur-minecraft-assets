@@ -1,0 +1,70 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.rpgplugin.dardillon_savane.gestes": {
+   "initial_state": "rien",
+   "states": {
+    "rien": {
+     "transitions": [
+      {
+       "queue": "query.property('rpgplugin:dz') > 0.5 && query.property('rpgplugin:dz') < 1.5"
+      },
+      {
+       "piqure": "query.property('rpgplugin:dz') > 1.5 && query.property('rpgplugin:dz') < 2.5"
+      },
+      {
+       "spawn": "query.property('rpgplugin:dz') > 2.5 && query.property('rpgplugin:dz') < 3.5"
+      },
+      {
+       "death": "query.property('rpgplugin:dz') > 3.5 && query.property('rpgplugin:dz') < 4.5"
+      }
+     ]
+    },
+    "queue": {
+     "animations": [
+      "queue"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 0.5 || query.property('rpgplugin:dz') > 1.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "piqure": {
+     "animations": [
+      "piqure"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 1.5 || query.property('rpgplugin:dz') > 2.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "spawn": {
+     "animations": [
+      "spawn"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 2.5 || query.property('rpgplugin:dz') > 3.5"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "death": {
+     "animations": [
+      "death"
+     ],
+     "transitions": [
+      {
+       "rien": "query.property('rpgplugin:dz') < 3.5 || query.property('rpgplugin:dz') > 4.5"
+      }
+     ],
+     "blend_transition": 0.1
+    }
+   }
+  }
+ }
+}
