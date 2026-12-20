@@ -280,6 +280,18 @@
     },
     "laissez_passer_abondance": {
       "textures": "textures/items/laissez_passer_abondance"
+    },
+    "cle_commun": {
+      "textures": "textures/items/cle_commun"
+    },
+    "cle_rare": {
+      "textures": "textures/items/cle_rare"
+    },
+    "cle_epique": {
+      "textures": "textures/items/cle_epique"
+    },
+    "cle_legendaire": {
+      "textures": "textures/items/cle_legendaire"
     }
   }
 }

@@ -1355,6 +1355,54 @@
           "display_handheld": false
         }
       }
+    ],
+    "minecraft:trial_key": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:cle_commun",
+        "bedrock_identifier": "rpgplugin:cle_commun",
+        "display_name": "Clé de coffre Commun",
+        "bedrock_options": {
+          "icon": "cle_commun",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:cle_rare",
+        "bedrock_identifier": "rpgplugin:cle_rare",
+        "display_name": "Clé de coffre Rare",
+        "bedrock_options": {
+          "icon": "cle_rare",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:ominous_trial_key": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:cle_epique",
+        "bedrock_identifier": "rpgplugin:cle_epique",
+        "display_name": "Clé de coffre Épique",
+        "bedrock_options": {
+          "icon": "cle_epique",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:cle_legendaire",
+        "bedrock_identifier": "rpgplugin:cle_legendaire",
+        "display_name": "Clé de coffre Légendaire",
+        "bedrock_options": {
+          "icon": "cle_legendaire",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
     ]
   }
 }
