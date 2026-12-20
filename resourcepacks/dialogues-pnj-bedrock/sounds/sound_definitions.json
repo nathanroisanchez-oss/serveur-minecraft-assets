@@ -6503,6 +6503,90 @@
           "stream": false
         }
       ]
+    },
+    "pnjvoix:pnj.ozlemage.la_graine_qui_mord.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_graine_qui_mord_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_graine_qui_mord.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_graine_qui_mord_refus"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_graine_qui_mord.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_graine_qui_mord_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_graine_qui_mord.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_graine_qui_mord_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_graine_qui_mord.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_graine_qui_mord_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.a_la_place_de_l_autre.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_a_la_place_de_l_autre_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.a_la_place_de_l_autre.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_a_la_place_de_l_autre_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.a_la_place_de_l_autre.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_a_la_place_de_l_autre_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.a_la_place_de_l_autre.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_a_la_place_de_l_autre_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.a_la_place_de_l_autre.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_a_la_place_de_l_autre_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_qui_retient_sans_blesser.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_qui_retient_sans_blesser_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_qui_retient_sans_blesser.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_qui_retient_sans_blesser_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_retient_sans_blesser.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_retient_sans_blesser_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_qui_retient_sans_blesser.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_qui_retient_sans_blesser_terminee"
+      ]
     }
   }
 }

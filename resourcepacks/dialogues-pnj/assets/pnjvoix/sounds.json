@@ -5152,5 +5152,75 @@
     "sounds": [
       "pnjvoix:mage_la_peau_de_pierre_terminee"
     ]
+  },
+  "pnj.ozlemage.la_graine_qui_mord.propose": {
+    "sounds": [
+      "pnjvoix:mage_la_graine_qui_mord_propose"
+    ]
+  },
+  "pnj.ozlemage.la_graine_qui_mord.refus": {
+    "sounds": [
+      "pnjvoix:mage_la_graine_qui_mord_refus"
+    ]
+  },
+  "pnj.ozlemage.la_graine_qui_mord.rappel": {
+    "sounds": [
+      "pnjvoix:mage_la_graine_qui_mord_rappel"
+    ]
+  },
+  "pnj.ozlemage.la_graine_qui_mord.recompense": {
+    "sounds": [
+      "pnjvoix:mage_la_graine_qui_mord_recompense"
+    ]
+  },
+  "pnj.ozlemage.la_graine_qui_mord.terminee": {
+    "sounds": [
+      "pnjvoix:mage_la_graine_qui_mord_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.a_la_place_de_l_autre.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_a_la_place_de_l_autre_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.a_la_place_de_l_autre.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_a_la_place_de_l_autre_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.a_la_place_de_l_autre.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_a_la_place_de_l_autre_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.a_la_place_de_l_autre.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_a_la_place_de_l_autre_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.a_la_place_de_l_autre.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_a_la_place_de_l_autre_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_qui_retient_sans_blesser.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_qui_retient_sans_blesser_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_qui_retient_sans_blesser.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_qui_retient_sans_blesser_rappel"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_retient_sans_blesser.recompense": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_retient_sans_blesser_recompense"
+    ]
+  },
+  "pnj.ozlemage.ce_qui_retient_sans_blesser.terminee": {
+    "sounds": [
+      "pnjvoix:mage_ce_qui_retient_sans_blesser_terminee"
+    ]
   }
 }
