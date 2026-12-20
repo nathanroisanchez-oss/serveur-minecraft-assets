@@ -262,6 +262,9 @@
     },
     "dent_samehada": {
       "textures": "textures/items/dent_samehada"
+    },
+    "jeton_casino": {
+      "textures": "textures/items/jeton_casino"
     }
   }
 }

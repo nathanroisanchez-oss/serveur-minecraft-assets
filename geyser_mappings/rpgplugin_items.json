@@ -1285,6 +1285,19 @@
           "display_handheld": false
         }
       }
+    ],
+    "minecraft:gold_nugget": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:jeton_casino",
+        "bedrock_identifier": "rpgplugin:jeton_casino",
+        "display_name": "Jeton du casino",
+        "bedrock_options": {
+          "icon": "jeton_casino",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
     ]
   }
 }
