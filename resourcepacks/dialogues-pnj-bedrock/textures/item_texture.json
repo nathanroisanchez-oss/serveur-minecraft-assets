@@ -265,6 +265,21 @@
     },
     "jeton_casino": {
       "textures": "textures/items/jeton_casino"
+    },
+    "munition_sniper": {
+      "textures": "textures/items/munition_sniper"
+    },
+    "munition_lance_flammes": {
+      "textures": "textures/items/munition_lance_flammes"
+    },
+    "chevaliere_danzo": {
+      "textures": "textures/items/chevaliere_danzo"
+    },
+    "bouteille_mer": {
+      "textures": "textures/items/bouteille_mer"
+    },
+    "laissez_passer_abondance": {
+      "textures": "textures/items/laissez_passer_abondance"
     }
   }
 }

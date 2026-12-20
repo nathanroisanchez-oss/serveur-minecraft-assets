@@ -1271,6 +1271,28 @@
           "allow_offhand": true,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:bouteille_mer",
+        "bedrock_identifier": "rpgplugin:bouteille_mer",
+        "display_name": "Bouteille à la mer",
+        "bedrock_options": {
+          "icon": "bouteille_mer",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:laissez_passer_abondance",
+        "bedrock_identifier": "rpgplugin:laissez_passer_abondance",
+        "display_name": "Laissez-passer des Terres d'Abondance",
+        "bedrock_options": {
+          "icon": "laissez_passer_abondance",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [
@@ -1294,6 +1316,41 @@
         "display_name": "Jeton du casino",
         "bedrock_options": {
           "icon": "jeton_casino",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:munition_sniper",
+        "bedrock_identifier": "rpgplugin:munition_sniper",
+        "display_name": "Munition de sniper",
+        "bedrock_options": {
+          "icon": "munition_sniper",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:chevaliere_danzo",
+        "bedrock_identifier": "rpgplugin:chevaliere_danzo",
+        "display_name": "Chevaliere de Danzo",
+        "bedrock_options": {
+          "icon": "chevaliere_danzo",
+          "allow_offhand": true,
+          "display_handheld": false
+        }
+      }
+    ],
+    "minecraft:magma_cream": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:munition_lance_flammes",
+        "bedrock_identifier": "rpgplugin:munition_lance_flammes",
+        "display_name": "Munition de lance-flammes",
+        "bedrock_options": {
+          "icon": "munition_lance_flammes",
           "allow_offhand": true,
           "display_handheld": false
         }
