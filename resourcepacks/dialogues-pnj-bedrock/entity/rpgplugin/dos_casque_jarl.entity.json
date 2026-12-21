@@ -1,0 +1,28 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:dos_casque_jarl",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/dos_casque_jarl"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.dos_casque_jarl"
+   },
+   "animations": {
+    "pose": "animation.rpgplugin.dos_casque_jarl.pose"
+   },
+   "scripts": {
+    "animate": [
+     "pose"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

@@ -114,3 +114,4 @@ vipere_desert
 vipere_foret
 vipere_jungle
 wendigo
+dos_casque_jarl
