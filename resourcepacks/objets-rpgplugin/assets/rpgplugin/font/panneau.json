@@ -21,7 +21,7 @@
   {
    "type": "bitmap",
    "file": "rpgplugin:font/panneau_pied.png",
-   "ascent": 6,
+   "ascent": 5,
    "height": 5,
    "chars": [
     "\ue221"
