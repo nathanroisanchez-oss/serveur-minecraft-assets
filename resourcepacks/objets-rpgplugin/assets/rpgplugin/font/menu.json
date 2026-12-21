@@ -2,6 +2,60 @@
  "providers": [
   {
    "type": "bitmap",
+   "file": "rpgplugin:font/menu_accessoire.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue463"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_magie.png",
+   "ascent": -94,
+   "height": 17,
+   "chars": [
+    "\ue462"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_verrou.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue461"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_competences.png",
+   "ascent": -4,
+   "height": 36,
+   "chars": [
+    "\ue460"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_sac.png",
+   "ascent": 24,
+   "height": 233,
+   "chars": [
+    "\ue403"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_personnage.png",
+   "ascent": 24,
+   "height": 233,
+   "chars": [
+    "\ue402"
+   ]
+  },
+  {
+   "type": "bitmap",
    "file": "rpgplugin:font/menu_quete.png",
    "ascent": 22,
    "height": 177,

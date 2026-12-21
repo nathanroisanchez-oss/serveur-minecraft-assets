@@ -1293,6 +1293,160 @@
           "allow_offhand": true,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_niveau",
+        "bedrock_identifier": "rpgplugin:menu_niveau",
+        "display_name": "Niveau",
+        "bedrock_options": {
+          "icon": "menu_niveau",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_clan",
+        "bedrock_identifier": "rpgplugin:menu_clan",
+        "display_name": "Clan",
+        "bedrock_options": {
+          "icon": "menu_clan",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_force",
+        "bedrock_identifier": "rpgplugin:menu_force",
+        "display_name": "Force",
+        "bedrock_options": {
+          "icon": "menu_force",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_agilite",
+        "bedrock_identifier": "rpgplugin:menu_agilite",
+        "display_name": "Agilité",
+        "bedrock_options": {
+          "icon": "menu_agilite",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_vitalite",
+        "bedrock_identifier": "rpgplugin:menu_vitalite",
+        "display_name": "Vitalité",
+        "bedrock_options": {
+          "icon": "menu_vitalite",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_intelligence",
+        "bedrock_identifier": "rpgplugin:menu_intelligence",
+        "display_name": "Intelligence",
+        "bedrock_options": {
+          "icon": "menu_intelligence",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_vitesse",
+        "bedrock_identifier": "rpgplugin:menu_vitesse",
+        "display_name": "Vitesse",
+        "bedrock_options": {
+          "icon": "menu_vitesse",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_saut",
+        "bedrock_identifier": "rpgplugin:menu_saut",
+        "display_name": "Saut",
+        "bedrock_options": {
+          "icon": "menu_saut",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_quetes",
+        "bedrock_identifier": "rpgplugin:menu_quetes",
+        "display_name": "Journal de quêtes",
+        "bedrock_options": {
+          "icon": "menu_quetes",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_pass",
+        "bedrock_identifier": "rpgplugin:menu_pass",
+        "display_name": "Pass de saison",
+        "bedrock_options": {
+          "icon": "menu_pass",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_succes",
+        "bedrock_identifier": "rpgplugin:menu_succes",
+        "display_name": "Succès",
+        "bedrock_options": {
+          "icon": "menu_succes",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_metiers",
+        "bedrock_identifier": "rpgplugin:menu_metiers",
+        "display_name": "Métiers",
+        "bedrock_options": {
+          "icon": "menu_metiers",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_magie",
+        "bedrock_identifier": "rpgplugin:menu_magie",
+        "display_name": "Magie",
+        "bedrock_options": {
+          "icon": "menu_magie",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_cadenas",
+        "bedrock_identifier": "rpgplugin:menu_cadenas",
+        "display_name": "Pas encore débloqué",
+        "bedrock_options": {
+          "icon": "menu_cadenas",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [

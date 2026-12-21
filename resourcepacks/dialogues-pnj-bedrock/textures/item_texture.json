@@ -292,6 +292,48 @@
     },
     "cle_legendaire": {
       "textures": "textures/items/cle_legendaire"
+    },
+    "menu_niveau": {
+      "textures": "textures/items/menu_niveau"
+    },
+    "menu_clan": {
+      "textures": "textures/items/menu_clan"
+    },
+    "menu_force": {
+      "textures": "textures/items/menu_force"
+    },
+    "menu_agilite": {
+      "textures": "textures/items/menu_agilite"
+    },
+    "menu_vitalite": {
+      "textures": "textures/items/menu_vitalite"
+    },
+    "menu_intelligence": {
+      "textures": "textures/items/menu_intelligence"
+    },
+    "menu_vitesse": {
+      "textures": "textures/items/menu_vitesse"
+    },
+    "menu_saut": {
+      "textures": "textures/items/menu_saut"
+    },
+    "menu_quetes": {
+      "textures": "textures/items/menu_quetes"
+    },
+    "menu_pass": {
+      "textures": "textures/items/menu_pass"
+    },
+    "menu_succes": {
+      "textures": "textures/items/menu_succes"
+    },
+    "menu_metiers": {
+      "textures": "textures/items/menu_metiers"
+    },
+    "menu_magie": {
+      "textures": "textures/items/menu_magie"
+    },
+    "menu_cadenas": {
+      "textures": "textures/items/menu_cadenas"
     }
   }
 }

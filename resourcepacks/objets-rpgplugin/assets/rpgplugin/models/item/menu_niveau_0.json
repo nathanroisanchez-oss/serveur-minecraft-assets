@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/generated", "textures": {"layer0": "rpgplugin:item/menu_niveau", "layer1": "rpgplugin:item/menu_chiffre_0"}}
