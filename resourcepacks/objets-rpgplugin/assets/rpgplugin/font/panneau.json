@@ -12,8 +12,8 @@
   {
    "type": "bitmap",
    "file": "rpgplugin:font/panneau_logo.png",
-   "ascent": 17,
-   "height": 18,
+   "ascent": 20,
+   "height": 21,
    "chars": [
     "\ue220"
    ]
