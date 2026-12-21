@@ -1,0 +1,42 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/panneau_icones.png",
+   "ascent": 7,
+   "height": 8,
+   "chars": [
+    "\ue200\ue201\ue202\ue203\ue204\ue205\ue206\ue207\ue208\ue209\ue20a\ue20b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/panneau_logo.png",
+   "ascent": 17,
+   "height": 18,
+   "chars": [
+    "\ue220"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/panneau_pied.png",
+   "ascent": 6,
+   "height": 5,
+   "chars": [
+    "\ue221"
+   ]
+  },
+  {
+   "type": "space",
+   "advances": {
+    "\ue2f0": 1,
+    "\ue2f1": 2,
+    "\ue2f2": 4,
+    "\ue2f3": 8,
+    "\ue2f4": 16,
+    "\ue2f5": 32
+   }
+  }
+ ]
+}
