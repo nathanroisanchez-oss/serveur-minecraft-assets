@@ -1,0 +1,187 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_quete.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue400"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_boussole.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue401"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_vert.png",
+   "ascent": -4,
+   "height": 17,
+   "chars": [
+    "\ue410"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_vert.png",
+   "ascent": -22,
+   "height": 17,
+   "chars": [
+    "\ue411"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_vert.png",
+   "ascent": -40,
+   "height": 17,
+   "chars": [
+    "\ue412"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_rouge.png",
+   "ascent": -4,
+   "height": 17,
+   "chars": [
+    "\ue414"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_rouge.png",
+   "ascent": -22,
+   "height": 17,
+   "chars": [
+    "\ue415"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_rouge.png",
+   "ascent": -40,
+   "height": 17,
+   "chars": [
+    "\ue416"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_violet.png",
+   "ascent": -4,
+   "height": 17,
+   "chars": [
+    "\ue418"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_violet.png",
+   "ascent": -22,
+   "height": 17,
+   "chars": [
+    "\ue419"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_violet.png",
+   "ascent": -40,
+   "height": 17,
+   "chars": [
+    "\ue41a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_gris.png",
+   "ascent": -4,
+   "height": 17,
+   "chars": [
+    "\ue41c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_gris.png",
+   "ascent": -22,
+   "height": 17,
+   "chars": [
+    "\ue41d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_gris.png",
+   "ascent": -40,
+   "height": 17,
+   "chars": [
+    "\ue41e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_annuler.png",
+   "ascent": -4,
+   "height": 17,
+   "chars": [
+    "\ue420"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_annuler.png",
+   "ascent": -22,
+   "height": 17,
+   "chars": [
+    "\ue421"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_annuler.png",
+   "ascent": -40,
+   "height": 17,
+   "chars": [
+    "\ue422"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_cadre.png",
+   "ascent": -20,
+   "height": 19,
+   "chars": [
+    "\ue430"
+   ]
+  },
+  {
+   "type": "space",
+   "advances": {
+    "\ue440": 1,
+    "\ue441": 2,
+    "\ue442": 4,
+    "\ue443": 8,
+    "\ue444": 16,
+    "\ue445": 32,
+    "\ue446": 64,
+    "\ue447": 128,
+    "\ue450": -1,
+    "\ue451": -2,
+    "\ue452": -4,
+    "\ue453": -8,
+    "\ue454": -16,
+    "\ue455": -32,
+    "\ue456": -64,
+    "\ue457": -128
+   }
+  }
+ ]
+}
