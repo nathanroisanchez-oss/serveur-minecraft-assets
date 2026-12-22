@@ -63,6 +63,7 @@ harpie
 herisson
 herisson_boule
 hod
+leo_junior
 loup_monture
 luciole
 main_vide

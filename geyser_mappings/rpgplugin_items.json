@@ -1613,6 +1613,20 @@
         "components": {
           "minecraft:max_stack_size": 1
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:familier_leo_junior",
+        "bedrock_identifier": "rpgplugin:familier_leo_junior",
+        "display_name": "Bébé cochon",
+        "bedrock_options": {
+          "icon": "familier_leo_junior",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
       }
     ]
   }

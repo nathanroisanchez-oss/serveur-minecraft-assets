@@ -1,0 +1,35 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:leo_junior",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/leo_junior"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.leo_junior"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.leo_junior.idle",
+    "walk": "animation.rpgplugin.leo_junior.walk",
+    "happy": "animation.rpgplugin.leo_junior.happy"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

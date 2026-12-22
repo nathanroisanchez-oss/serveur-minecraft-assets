@@ -346,6 +346,9 @@
     },
     "familier_herisson": {
       "textures": "textures/items/familier_herisson"
+    },
+    "familier_leo_junior": {
+      "textures": "textures/items/familier_leo_junior"
     }
   }
 }
