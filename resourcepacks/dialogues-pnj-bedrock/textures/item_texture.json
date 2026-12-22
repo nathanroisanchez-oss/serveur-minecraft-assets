@@ -337,6 +337,12 @@
     },
     "menu_recettes": {
       "textures": "textures/items/menu_recettes"
+    },
+    "potion_paix": {
+      "textures": "textures/items/potion_paix"
+    },
+    "potion_discretion": {
+      "textures": "textures/items/potion_discretion"
     }
   }
 }

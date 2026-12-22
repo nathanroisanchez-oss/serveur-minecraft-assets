@@ -1568,6 +1568,36 @@
           "display_handheld": false
         }
       }
+    ],
+    "minecraft:potion": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:potion_paix",
+        "bedrock_identifier": "rpgplugin:potion_paix",
+        "display_name": "Potion de paix",
+        "bedrock_options": {
+          "icon": "potion_paix",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 16
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:potion_discretion",
+        "bedrock_identifier": "rpgplugin:potion_discretion",
+        "display_name": "Potion de discrétion",
+        "bedrock_options": {
+          "icon": "potion_discretion",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 16
+        }
+      }
     ]
   }
 }

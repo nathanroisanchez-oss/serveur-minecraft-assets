@@ -5358,5 +5358,25 @@
         "stream": true
       }
     ]
+  },
+  "pnj.maomaolapothicaire.vivre_cache.propose": {
+    "sounds": [
+      "pnjvoix:maomao_vivre_cache_propose"
+    ]
+  },
+  "pnj.maomaolapothicaire.vivre_cache.rappel": {
+    "sounds": [
+      "pnjvoix:maomao_vivre_cache_rappel"
+    ]
+  },
+  "pnj.maomaolapothicaire.vivre_cache.recompense": {
+    "sounds": [
+      "pnjvoix:maomao_vivre_cache_recompense"
+    ]
+  },
+  "pnj.maomaolapothicaire.vivre_cache.terminee": {
+    "sounds": [
+      "pnjvoix:maomao_vivre_cache_terminee"
+    ]
   }
 }

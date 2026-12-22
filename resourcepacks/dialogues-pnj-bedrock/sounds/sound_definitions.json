@@ -6740,6 +6740,30 @@
           "stream": true
         }
       ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.vivre_cache.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_vivre_cache_propose"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.vivre_cache.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_vivre_cache_rappel"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.vivre_cache.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_vivre_cache_recompense"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.vivre_cache.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_vivre_cache_terminee"
+      ]
     }
   }
 }
