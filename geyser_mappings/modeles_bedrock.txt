@@ -33,6 +33,7 @@ disjoncteur_enclenche
 dos_ailes_ange
 dos_ailes_demon
 dos_bonnet_noel
+dos_casque_jarl
 dos_sac_cuir
 dos_sac_cuivre
 dos_sac_diamant
@@ -59,6 +60,8 @@ glouton
 glouton_mache
 golem_poche
 harpie
+herisson
+herisson_boule
 hod
 loup_monture
 luciole
@@ -114,4 +117,3 @@ vipere_desert
 vipere_foret
 vipere_jungle
 wendigo
-dos_casque_jarl
