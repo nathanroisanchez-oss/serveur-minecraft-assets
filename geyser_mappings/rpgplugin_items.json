@@ -1296,6 +1296,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:menu_recettes",
+        "bedrock_identifier": "rpgplugin:menu_recettes",
+        "display_name": "Recettes custom",
+        "bedrock_options": {
+          "icon": "menu_recettes",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:menu_niveau",
         "bedrock_identifier": "rpgplugin:menu_niveau",
         "display_name": "Niveau",

@@ -2,6 +2,69 @@
  "providers": [
   {
    "type": "bitmap",
+   "file": "rpgplugin:font/menu_recettes_page.png",
+   "ascent": -94,
+   "height": 17,
+   "chars": [
+    "\ue469"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_recettes_retour.png",
+   "ascent": -94,
+   "height": 17,
+   "chars": [
+    "\ue468"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_recettes_choisi.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue467"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_recettes_onglet.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue466"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_recettes_detail.png",
+   "ascent": -22,
+   "height": 54,
+   "chars": [
+    "\ue465"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_recettes_liste.png",
+   "ascent": -22,
+   "height": 72,
+   "chars": [
+    "\ue464"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_recettes.png",
+   "ascent": 24,
+   "height": 233,
+   "chars": [
+    "\ue404"
+   ]
+  },
+  {
+   "type": "bitmap",
    "file": "rpgplugin:font/menu_accessoire.png",
    "ascent": -58,
    "height": 18,

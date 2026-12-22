@@ -334,6 +334,9 @@
     },
     "menu_cadenas": {
       "textures": "textures/items/menu_cadenas"
+    },
+    "menu_recettes": {
+      "textures": "textures/items/menu_recettes"
     }
   }
 }
