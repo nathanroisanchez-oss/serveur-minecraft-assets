@@ -155,6 +155,24 @@
   },
   {
    "type": "bitmap",
+   "file": "rpgplugin:font/menu_mimique_1.png",
+   "ascent": 22,
+   "height": 141,
+   "chars": [
+    "\ue407"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_mimique_2.png",
+   "ascent": 22,
+   "height": 159,
+   "chars": [
+    "\ue408"
+   ]
+  },
+  {
+   "type": "bitmap",
    "file": "rpgplugin:font/menu_bouton_vert.png",
    "ascent": -4,
    "height": 17,
@@ -1919,6 +1937,762 @@
   },
   {
    "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_eitri_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue664"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_eitri_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue665"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_eitri_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue666"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_eitri_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue667"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_xur_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue668"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_xur_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue669"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_xur_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue66a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_xur_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue66b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_encheres_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue66c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_encheres_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue66d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_encheres_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue66e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_encheres_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue66f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_troc_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue670"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_troc_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue671"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_troc_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue672"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_troc_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue673"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_sorts_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue674"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_sorts_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue675"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_sorts_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue676"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_sorts_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue677"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cuisine_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue678"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cuisine_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue679"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cuisine_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue67a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cuisine_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue67b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_metiers_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue67c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_metiers_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue67d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_metiers_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue67e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_metiers_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue67f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_pass_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue680"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_pass_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue681"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_pass_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue682"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_pass_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue683"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_succes_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue684"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_succes_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue685"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_succes_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue686"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_succes_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue687"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_votes_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue688"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_votes_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue689"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_votes_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue68a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_votes_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue68b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_parrainage_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue68c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_parrainage_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue68d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_parrainage_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue68e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_parrainage_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue68f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_poubelle_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue690"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_poubelle_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue691"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_poubelle_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue692"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_poubelle_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue693"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_clan_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue694"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_clan_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue695"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_clan_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue696"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_clan_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue697"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_groupe_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue698"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_groupe_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue699"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_groupe_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue69a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_groupe_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue69b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_terre_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue69c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_terre_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue69d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_terre_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue69e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_terre_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue69f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_double_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue6a0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_double_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue6a1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_double_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue6a2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_double_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue6a3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_creatif_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue6a4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_creatif_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue6a5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_creatif_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue6a6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_creatif_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue6a7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_reglages_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue6a8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_reglages_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue6a9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_reglages_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue6aa"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_reglages_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue6ab"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cercle_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue6ac"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cercle_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue6ad"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cercle_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue6ae"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cercle_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue6af"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cellules_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue6b0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cellules_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue6b1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cellules_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue6b2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_cellules_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue6b3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_mimique_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue6b4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_mimique_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue6b5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_mimique_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue6b6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_mimique_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue6b7"
+   ]
+  },
+  {
+   "type": "bitmap",
    "file": "rpgplugin:font/menu_cases_1.png",
    "ascent": -4,
    "height": 18,
@@ -2077,6 +2851,60 @@
    "height": 18,
    "chars": [
     "\ue4bd"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_case_doree.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue4c0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_case_doree.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue4c1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_case_doree.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue4c2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_case_doree.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue4c3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_case_doree.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue4c4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_case_doree.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue4c5"
    ]
   },
   {
