@@ -5222,5 +5222,141 @@
     "sounds": [
       "pnjvoix:mage_ce_qui_retient_sans_blesser_terminee"
     ]
+  },
+  "tuto.abondance": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_abondance",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.alfred": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_alfred",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.auberge": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_auberge",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.clans": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_clans",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.creatures": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_creatures",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.depart": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_depart",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.fin": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_fin",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.magie": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_magie",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.menu": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_menu",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.metiers": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_metiers",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.parcelle": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_parcelle",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.pass": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_pass",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.podium": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_podium",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.principe": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_principe",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.puits": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_puits",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.survie": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_survie",
+        "stream": true
+      }
+    ]
+  },
+  "tuto.ventes": {
+    "sounds": [
+      {
+        "name": "pnjvoix:tuto_ventes",
+        "stream": true
+      }
+    ]
   }
 }

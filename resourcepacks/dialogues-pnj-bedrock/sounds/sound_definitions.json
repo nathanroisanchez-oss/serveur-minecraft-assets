@@ -4591,7 +4591,7 @@
     "pnjvoix:pnj.vegapunklinventeur.faire_connaissance_avec_vegapunk.recompense": {
       "category": "master",
       "sounds": [
-        "sounds/pnjvoix/vegapunklinventeur_faire_connaissance_avec_vegapunk_recompense"
+        "sounds/pnjvoix/vegapunk_connaissance_recompense"
       ]
     },
     "pnjvoix:pnj.vegapunklinventeur.le_grappin_de_vegapunk.propose": {
@@ -6586,6 +6586,159 @@
       "category": "master",
       "sounds": [
         "sounds/pnjvoix/mage_ce_qui_retient_sans_blesser_terminee"
+      ]
+    },
+    "pnjvoix:tuto.abondance": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_abondance",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.alfred": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_alfred",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.auberge": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_auberge",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.clans": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_clans",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.creatures": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_creatures",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.depart": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_depart",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.fin": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_fin",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.magie": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_magie",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.menu": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_menu",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.metiers": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_metiers",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.parcelle": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_parcelle",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.pass": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_pass",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.podium": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_podium",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.principe": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_principe",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.puits": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_puits",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.survie": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_survie",
+          "stream": true
+        }
+      ]
+    },
+    "pnjvoix:tuto.ventes": {
+      "category": "master",
+      "sounds": [
+        {
+          "name": "sounds/pnjvoix/tuto_ventes",
+          "stream": true
+        }
       ]
     }
   }
