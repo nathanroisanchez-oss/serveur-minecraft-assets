@@ -6590,8 +6590,6 @@
     },
     "pnjvoix:tuto.abondance": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_abondance",
@@ -6601,8 +6599,6 @@
     },
     "pnjvoix:tuto.alfred": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_alfred",
@@ -6612,8 +6608,6 @@
     },
     "pnjvoix:tuto.auberge": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_auberge",
@@ -6623,8 +6617,6 @@
     },
     "pnjvoix:tuto.clans": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_clans",
@@ -6634,8 +6626,6 @@
     },
     "pnjvoix:tuto.creatures": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_creatures",
@@ -6645,8 +6635,6 @@
     },
     "pnjvoix:tuto.depart": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_depart",
@@ -6656,8 +6644,6 @@
     },
     "pnjvoix:tuto.fin": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_fin",
@@ -6667,8 +6653,6 @@
     },
     "pnjvoix:tuto.magie": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_magie",
@@ -6678,8 +6662,6 @@
     },
     "pnjvoix:tuto.menu": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_menu",
@@ -6689,8 +6671,6 @@
     },
     "pnjvoix:tuto.metiers": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_metiers",
@@ -6700,8 +6680,6 @@
     },
     "pnjvoix:tuto.parcelle": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_parcelle",
@@ -6711,8 +6689,6 @@
     },
     "pnjvoix:tuto.pass": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_pass",
@@ -6722,8 +6698,6 @@
     },
     "pnjvoix:tuto.podium": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_podium",
@@ -6733,8 +6707,6 @@
     },
     "pnjvoix:tuto.principe": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_principe",
@@ -6744,8 +6716,6 @@
     },
     "pnjvoix:tuto.puits": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_puits",
@@ -6755,8 +6725,6 @@
     },
     "pnjvoix:tuto.survie": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_survie",
@@ -6766,8 +6734,6 @@
     },
     "pnjvoix:tuto.ventes": {
       "category": "master",
-      "min_distance": 48.0,
-      "max_distance": 96.0,
       "sounds": [
         {
           "name": "sounds/pnjvoix/tuto_ventes",
