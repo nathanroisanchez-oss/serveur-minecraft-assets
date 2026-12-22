@@ -5398,5 +5398,75 @@
     "sounds": [
       "pnjvoix:davy_apprivoiser_sans_brusquer_terminee"
     ]
+  },
+  "pnj.ozlemage.le_venin_et_le_remede.propose": {
+    "sounds": [
+      "pnjvoix:mage_le_venin_et_le_remede_propose"
+    ]
+  },
+  "pnj.ozlemage.le_venin_et_le_remede.refus": {
+    "sounds": [
+      "pnjvoix:mage_le_venin_et_le_remede_refus"
+    ]
+  },
+  "pnj.ozlemage.le_venin_et_le_remede.rappel": {
+    "sounds": [
+      "pnjvoix:mage_le_venin_et_le_remede_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_venin_et_le_remede.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_venin_et_le_remede_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_venin_et_le_remede.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_venin_et_le_remede_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.deux_seuils.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_deux_seuils_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.deux_seuils.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_deux_seuils_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.deux_seuils.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_deux_seuils_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.deux_seuils.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_deux_seuils_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.deux_seuils.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_deux_seuils_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.une_goutte_suffit.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_une_goutte_suffit_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.une_goutte_suffit.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_une_goutte_suffit_rappel"
+    ]
+  },
+  "pnj.ozlemage.une_goutte_suffit.recompense": {
+    "sounds": [
+      "pnjvoix:mage_une_goutte_suffit_recompense"
+    ]
+  },
+  "pnj.ozlemage.une_goutte_suffit.terminee": {
+    "sounds": [
+      "pnjvoix:mage_une_goutte_suffit_terminee"
+    ]
   }
 }

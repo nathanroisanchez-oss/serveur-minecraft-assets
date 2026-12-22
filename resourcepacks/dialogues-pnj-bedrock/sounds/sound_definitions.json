@@ -6822,6 +6822,90 @@
       "sounds": [
         "sounds/pnjvoix/davy_apprivoiser_sans_brusquer_terminee"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.le_venin_et_le_remede.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_venin_et_le_remede_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_venin_et_le_remede.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_venin_et_le_remede_refus"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_venin_et_le_remede.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_venin_et_le_remede_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_venin_et_le_remede.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_venin_et_le_remede_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_venin_et_le_remede.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_venin_et_le_remede_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.deux_seuils.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_deux_seuils_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.deux_seuils.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_deux_seuils_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.deux_seuils.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_deux_seuils_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.deux_seuils.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_deux_seuils_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.deux_seuils.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_deux_seuils_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.une_goutte_suffit.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_une_goutte_suffit_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.une_goutte_suffit.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_une_goutte_suffit_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.une_goutte_suffit.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_une_goutte_suffit_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.une_goutte_suffit.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_une_goutte_suffit_terminee"
+      ]
     }
   }
 }
