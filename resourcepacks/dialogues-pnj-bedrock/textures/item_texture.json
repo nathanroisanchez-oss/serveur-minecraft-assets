@@ -343,6 +343,9 @@
     },
     "potion_discretion": {
       "textures": "textures/items/potion_discretion"
+    },
+    "familier_herisson": {
+      "textures": "textures/items/familier_herisson"
     }
   }
 }

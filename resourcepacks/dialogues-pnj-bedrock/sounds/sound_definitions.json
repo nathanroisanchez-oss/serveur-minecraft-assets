@@ -6798,6 +6798,30 @@
       "sounds": [
         "sounds/pnjvoix/maomao_vivre_cache_terminee"
       ]
+    },
+    "pnjvoix:pnj.davyletrappeur.apprivoiser_sans_brusquer.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_apprivoiser_sans_brusquer_propose"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.apprivoiser_sans_brusquer.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_apprivoiser_sans_brusquer_rappel"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.apprivoiser_sans_brusquer.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_apprivoiser_sans_brusquer_recompense"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.apprivoiser_sans_brusquer.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_apprivoiser_sans_brusquer_terminee"
+      ]
     }
   }
 }

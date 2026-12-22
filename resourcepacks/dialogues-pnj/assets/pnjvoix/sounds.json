@@ -5378,5 +5378,25 @@
     "sounds": [
       "pnjvoix:maomao_vivre_cache_terminee"
     ]
+  },
+  "pnj.davyletrappeur.apprivoiser_sans_brusquer.propose": {
+    "sounds": [
+      "pnjvoix:davy_apprivoiser_sans_brusquer_propose"
+    ]
+  },
+  "pnj.davyletrappeur.apprivoiser_sans_brusquer.rappel": {
+    "sounds": [
+      "pnjvoix:davy_apprivoiser_sans_brusquer_rappel"
+    ]
+  },
+  "pnj.davyletrappeur.apprivoiser_sans_brusquer.recompense": {
+    "sounds": [
+      "pnjvoix:davy_apprivoiser_sans_brusquer_recompense"
+    ]
+  },
+  "pnj.davyletrappeur.apprivoiser_sans_brusquer.terminee": {
+    "sounds": [
+      "pnjvoix:davy_apprivoiser_sans_brusquer_terminee"
+    ]
   }
 }

@@ -1598,6 +1598,22 @@
           "minecraft:max_stack_size": 16
         }
       }
+    ],
+    "minecraft:clay_ball": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:familier_herisson",
+        "bedrock_identifier": "rpgplugin:familier_herisson",
+        "display_name": "Hérisson",
+        "bedrock_options": {
+          "icon": "familier_herisson",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      }
     ]
   }
 }
