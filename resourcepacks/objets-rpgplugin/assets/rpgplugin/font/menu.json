@@ -137,6 +137,15 @@
   },
   {
    "type": "bitmap",
+   "file": "rpgplugin:font/menu_puits.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue405"
+   ]
+  },
+  {
+   "type": "bitmap",
    "file": "rpgplugin:font/menu_bouton_vert.png",
    "ascent": -4,
    "height": 17,
@@ -268,6 +277,60 @@
    "height": 17,
    "chars": [
     "\ue422"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_bleu_large.png",
+   "ascent": -4,
+   "height": 17,
+   "chars": [
+    "\ue424"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_bleu_large.png",
+   "ascent": -22,
+   "height": 17,
+   "chars": [
+    "\ue425"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_bleu_large.png",
+   "ascent": -40,
+   "height": 17,
+   "chars": [
+    "\ue426"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_gris_large.png",
+   "ascent": -4,
+   "height": 17,
+   "chars": [
+    "\ue428"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_gris_large.png",
+   "ascent": -22,
+   "height": 17,
+   "chars": [
+    "\ue429"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_bouton_gris_large.png",
+   "ascent": -40,
+   "height": 17,
+   "chars": [
+    "\ue42a"
    ]
   },
   {
