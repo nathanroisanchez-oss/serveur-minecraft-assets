@@ -6906,6 +6906,90 @@
       "sounds": [
         "sounds/pnjvoix/mage_une_goutte_suffit_terminee"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.la_lumiere_qui_fuit.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_lumiere_qui_fuit_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_lumiere_qui_fuit.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_lumiere_qui_fuit_refus"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_lumiere_qui_fuit.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_lumiere_qui_fuit_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_lumiere_qui_fuit.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_lumiere_qui_fuit_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.la_lumiere_qui_fuit.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_la_lumiere_qui_fuit_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_fil_entre_deux_etres.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_fil_entre_deux_etres_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_fil_entre_deux_etres.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_fil_entre_deux_etres_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_fil_entre_deux_etres.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_fil_entre_deux_etres_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_fil_entre_deux_etres.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_fil_entre_deux_etres_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.le_fil_entre_deux_etres.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_le_fil_entre_deux_etres_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.une_flamme_qui_te_suit.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_une_flamme_qui_te_suit_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.une_flamme_qui_te_suit.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_une_flamme_qui_te_suit_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.une_flamme_qui_te_suit.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_une_flamme_qui_te_suit_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.une_flamme_qui_te_suit.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_une_flamme_qui_te_suit_terminee"
+      ]
     }
   }
 }

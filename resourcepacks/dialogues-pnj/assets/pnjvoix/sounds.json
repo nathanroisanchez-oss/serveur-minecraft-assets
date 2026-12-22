@@ -5468,5 +5468,75 @@
     "sounds": [
       "pnjvoix:mage_une_goutte_suffit_terminee"
     ]
+  },
+  "pnj.ozlemage.la_lumiere_qui_fuit.propose": {
+    "sounds": [
+      "pnjvoix:mage_la_lumiere_qui_fuit_propose"
+    ]
+  },
+  "pnj.ozlemage.la_lumiere_qui_fuit.refus": {
+    "sounds": [
+      "pnjvoix:mage_la_lumiere_qui_fuit_refus"
+    ]
+  },
+  "pnj.ozlemage.la_lumiere_qui_fuit.rappel": {
+    "sounds": [
+      "pnjvoix:mage_la_lumiere_qui_fuit_rappel"
+    ]
+  },
+  "pnj.ozlemage.la_lumiere_qui_fuit.recompense": {
+    "sounds": [
+      "pnjvoix:mage_la_lumiere_qui_fuit_recompense"
+    ]
+  },
+  "pnj.ozlemage.la_lumiere_qui_fuit.terminee": {
+    "sounds": [
+      "pnjvoix:mage_la_lumiere_qui_fuit_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_fil_entre_deux_etres.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_le_fil_entre_deux_etres_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_fil_entre_deux_etres.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_le_fil_entre_deux_etres_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_fil_entre_deux_etres.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_le_fil_entre_deux_etres_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_fil_entre_deux_etres.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_le_fil_entre_deux_etres_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.le_fil_entre_deux_etres.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_le_fil_entre_deux_etres_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.une_flamme_qui_te_suit.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_une_flamme_qui_te_suit_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.une_flamme_qui_te_suit.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_une_flamme_qui_te_suit_rappel"
+    ]
+  },
+  "pnj.ozlemage.une_flamme_qui_te_suit.recompense": {
+    "sounds": [
+      "pnjvoix:mage_une_flamme_qui_te_suit_recompense"
+    ]
+  },
+  "pnj.ozlemage.une_flamme_qui_te_suit.terminee": {
+    "sounds": [
+      "pnjvoix:mage_une_flamme_qui_te_suit_terminee"
+    ]
   }
 }
