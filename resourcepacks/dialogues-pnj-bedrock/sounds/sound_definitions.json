@@ -7104,6 +7104,60 @@
       "sounds": [
         "sounds/pnjvoix/merrin_la_lumiere_des_morts_terminee"
       ]
+    },
+    "pnjvoix:pnj.davyletrappeur.esprits.ours_1": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_esprits_ours_1"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.esprits.ours_2": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_esprits_ours_2"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.esprits.axolotl_1": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_esprits_axolotl_1"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.esprits.axolotl_2": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_esprits_axolotl_2"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.esprits.chat_1": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_esprits_chat_1"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.esprits.chat_2": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_esprits_chat_2"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.esprits.attente": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_esprits_attente"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.esprits.arc_fini": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/oz_esprits_arc_fini"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.esprits.arc_fini": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_esprits_arc_fini"
+      ]
     }
   }
 }

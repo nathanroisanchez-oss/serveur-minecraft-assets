@@ -5633,5 +5633,50 @@
     "sounds": [
       "pnjvoix:merrin_la_lumiere_des_morts_terminee"
     ]
+  },
+  "pnj.davyletrappeur.esprits.ours_1": {
+    "sounds": [
+      "pnjvoix:davy_esprits_ours_1"
+    ]
+  },
+  "pnj.davyletrappeur.esprits.ours_2": {
+    "sounds": [
+      "pnjvoix:davy_esprits_ours_2"
+    ]
+  },
+  "pnj.davyletrappeur.esprits.axolotl_1": {
+    "sounds": [
+      "pnjvoix:davy_esprits_axolotl_1"
+    ]
+  },
+  "pnj.davyletrappeur.esprits.axolotl_2": {
+    "sounds": [
+      "pnjvoix:davy_esprits_axolotl_2"
+    ]
+  },
+  "pnj.davyletrappeur.esprits.chat_1": {
+    "sounds": [
+      "pnjvoix:davy_esprits_chat_1"
+    ]
+  },
+  "pnj.davyletrappeur.esprits.chat_2": {
+    "sounds": [
+      "pnjvoix:davy_esprits_chat_2"
+    ]
+  },
+  "pnj.davyletrappeur.esprits.attente": {
+    "sounds": [
+      "pnjvoix:davy_esprits_attente"
+    ]
+  },
+  "pnj.ozlemage.esprits.arc_fini": {
+    "sounds": [
+      "pnjvoix:oz_esprits_arc_fini"
+    ]
+  },
+  "pnj.yenneferlasorciere.esprits.arc_fini": {
+    "sounds": [
+      "pnjvoix:yennefer_esprits_arc_fini"
+    ]
   }
 }
