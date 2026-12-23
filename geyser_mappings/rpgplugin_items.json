@@ -1475,6 +1475,62 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:ticket_pass_commun",
+        "bedrock_identifier": "rpgplugin:ticket_pass_commun",
+        "display_name": "Ticket d'XP du pass Commun",
+        "bedrock_options": {
+          "icon": "ticket_pass_commun",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:ticket_pass_rare",
+        "bedrock_identifier": "rpgplugin:ticket_pass_rare",
+        "display_name": "Ticket d'XP du pass Rare",
+        "bedrock_options": {
+          "icon": "ticket_pass_rare",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:ticket_pass_epique",
+        "bedrock_identifier": "rpgplugin:ticket_pass_epique",
+        "display_name": "Ticket d'XP du pass Épique",
+        "bedrock_options": {
+          "icon": "ticket_pass_epique",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:ticket_pass_legendaire",
+        "bedrock_identifier": "rpgplugin:ticket_pass_legendaire",
+        "display_name": "Ticket d'XP du pass Légendaire",
+        "bedrock_options": {
+          "icon": "ticket_pass_legendaire",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:menu_oui",
         "bedrock_identifier": "rpgplugin:menu_oui",
         "display_name": "Récupéré",

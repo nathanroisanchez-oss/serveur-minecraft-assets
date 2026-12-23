@@ -361,6 +361,18 @@
     },
     "menu_oui": {
       "textures": "textures/items/menu_oui"
+    },
+    "ticket_pass_commun": {
+      "textures": "textures/items/ticket_pass_commun"
+    },
+    "ticket_pass_rare": {
+      "textures": "textures/items/ticket_pass_rare"
+    },
+    "ticket_pass_epique": {
+      "textures": "textures/items/ticket_pass_epique"
+    },
+    "ticket_pass_legendaire": {
+      "textures": "textures/items/ticket_pass_legendaire"
     }
   }
 }
