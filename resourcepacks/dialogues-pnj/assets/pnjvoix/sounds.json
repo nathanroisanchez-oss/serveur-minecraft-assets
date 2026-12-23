@@ -5538,5 +5538,75 @@
     "sounds": [
       "pnjvoix:mage_une_flamme_qui_te_suit_terminee"
     ]
+  },
+  "pnj.ozlemage.le_coeur_qui_saigne_encore.propose": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_saigne_encore_propose"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_saigne_encore.refus": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_saigne_encore_refus"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_saigne_encore.rappel": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_saigne_encore_rappel"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_saigne_encore.recompense": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_saigne_encore_recompense"
+    ]
+  },
+  "pnj.ozlemage.le_coeur_qui_saigne_encore.terminee": {
+    "sounds": [
+      "pnjvoix:mage_le_coeur_qui_saigne_encore_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.celui_qui_te_ressemble.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_celui_qui_te_ressemble_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.celui_qui_te_ressemble.refus": {
+    "sounds": [
+      "pnjvoix:yennefer_celui_qui_te_ressemble_refus"
+    ]
+  },
+  "pnj.yenneferlasorciere.celui_qui_te_ressemble.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_celui_qui_te_ressemble_rappel"
+    ]
+  },
+  "pnj.yenneferlasorciere.celui_qui_te_ressemble.recompense": {
+    "sounds": [
+      "pnjvoix:yennefer_celui_qui_te_ressemble_recompense"
+    ]
+  },
+  "pnj.yenneferlasorciere.celui_qui_te_ressemble.terminee": {
+    "sounds": [
+      "pnjvoix:yennefer_celui_qui_te_ressemble_terminee"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_l_on_donne.propose": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_l_on_donne_propose"
+    ]
+  },
+  "pnj.yenneferlasorciere.ce_que_l_on_donne.rappel": {
+    "sounds": [
+      "pnjvoix:yennefer_ce_que_l_on_donne_rappel"
+    ]
+  },
+  "pnj.ozlemage.ce_que_l_on_donne.recompense": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_l_on_donne_recompense"
+    ]
+  },
+  "pnj.ozlemage.ce_que_l_on_donne.terminee": {
+    "sounds": [
+      "pnjvoix:mage_ce_que_l_on_donne_terminee"
+    ]
   }
 }

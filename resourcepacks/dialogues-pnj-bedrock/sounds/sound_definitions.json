@@ -6990,6 +6990,90 @@
       "sounds": [
         "sounds/pnjvoix/mage_une_flamme_qui_te_suit_terminee"
       ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_saigne_encore.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_saigne_encore_propose"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_saigne_encore.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_saigne_encore_refus"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_saigne_encore.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_saigne_encore_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_saigne_encore.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_saigne_encore_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.le_coeur_qui_saigne_encore.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_le_coeur_qui_saigne_encore_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.celui_qui_te_ressemble.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_celui_qui_te_ressemble_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.celui_qui_te_ressemble.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_celui_qui_te_ressemble_refus"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.celui_qui_te_ressemble.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_celui_qui_te_ressemble_rappel"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.celui_qui_te_ressemble.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_celui_qui_te_ressemble_recompense"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.celui_qui_te_ressemble.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_celui_qui_te_ressemble_terminee"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_que_l_on_donne.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_que_l_on_donne_propose"
+      ]
+    },
+    "pnjvoix:pnj.yenneferlasorciere.ce_que_l_on_donne.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/yennefer_ce_que_l_on_donne_rappel"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_que_l_on_donne.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_que_l_on_donne_recompense"
+      ]
+    },
+    "pnjvoix:pnj.ozlemage.ce_que_l_on_donne.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/mage_ce_que_l_on_donne_terminee"
+      ]
     }
   }
 }
