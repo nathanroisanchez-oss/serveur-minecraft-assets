@@ -7074,6 +7074,36 @@
       "sounds": [
         "sounds/pnjvoix/mage_ce_que_l_on_donne_terminee"
       ]
+    },
+    "pnjvoix:pnj.peremerrinlepretre.la_lumiere_des_morts.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/merrin_la_lumiere_des_morts_propose"
+      ]
+    },
+    "pnjvoix:pnj.peremerrinlepretre.la_lumiere_des_morts.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/merrin_la_lumiere_des_morts_refus"
+      ]
+    },
+    "pnjvoix:pnj.peremerrinlepretre.la_lumiere_des_morts.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/merrin_la_lumiere_des_morts_rappel"
+      ]
+    },
+    "pnjvoix:pnj.peremerrinlepretre.la_lumiere_des_morts.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/merrin_la_lumiere_des_morts_recompense"
+      ]
+    },
+    "pnjvoix:pnj.peremerrinlepretre.la_lumiere_des_morts.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/merrin_la_lumiere_des_morts_terminee"
+      ]
     }
   }
 }

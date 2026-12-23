@@ -5608,5 +5608,30 @@
     "sounds": [
       "pnjvoix:mage_ce_que_l_on_donne_terminee"
     ]
+  },
+  "pnj.peremerrinlepretre.la_lumiere_des_morts.propose": {
+    "sounds": [
+      "pnjvoix:merrin_la_lumiere_des_morts_propose"
+    ]
+  },
+  "pnj.peremerrinlepretre.la_lumiere_des_morts.refus": {
+    "sounds": [
+      "pnjvoix:merrin_la_lumiere_des_morts_refus"
+    ]
+  },
+  "pnj.peremerrinlepretre.la_lumiere_des_morts.rappel": {
+    "sounds": [
+      "pnjvoix:merrin_la_lumiere_des_morts_rappel"
+    ]
+  },
+  "pnj.peremerrinlepretre.la_lumiere_des_morts.recompense": {
+    "sounds": [
+      "pnjvoix:merrin_la_lumiere_des_morts_recompense"
+    ]
+  },
+  "pnj.peremerrinlepretre.la_lumiere_des_morts.terminee": {
+    "sounds": [
+      "pnjvoix:merrin_la_lumiere_des_morts_terminee"
+    ]
   }
 }
