@@ -1,0 +1,36 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:esprit_ours",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/esprit_ours"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.esprit_ours"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.esprit_ours.idle",
+    "walk": "animation.rpgplugin.esprit_ours.walk",
+    "attack": "animation.rpgplugin.esprit_ours.attack",
+    "appel": "animation.rpgplugin.esprit_ours.appel"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}

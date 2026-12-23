@@ -52,7 +52,10 @@ egare_enchaine
 egare_fendu
 egare_transperce
 egare_veilleur
+esprit_axolotl
+esprit_chat
 esprit_loup
+esprit_ours
 fee_lueur
 fee_lueur_fuite
 gelee

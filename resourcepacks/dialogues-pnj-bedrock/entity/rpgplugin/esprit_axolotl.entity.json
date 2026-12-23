@@ -1,0 +1,35 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "rpgplugin:esprit_axolotl",
+   "materials": {
+    "default": "entity_emissive_alpha"
+   },
+   "textures": {
+    "default": "textures/entity/rpgplugin/esprit_axolotl"
+   },
+   "geometry": {
+    "default": "geometry.rpgplugin.esprit_axolotl"
+   },
+   "animations": {
+    "idle": "animation.rpgplugin.esprit_axolotl.idle",
+    "walk": "animation.rpgplugin.esprit_axolotl.walk",
+    "soin": "animation.rpgplugin.esprit_axolotl.soin"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     },
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ]
+  }
+ }
+}
