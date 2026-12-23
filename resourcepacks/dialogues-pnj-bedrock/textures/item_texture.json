@@ -349,6 +349,18 @@
     },
     "familier_leo_junior": {
       "textures": "textures/items/familier_leo_junior"
+    },
+    "bulle_protection": {
+      "textures": "textures/items/bulle_protection"
+    },
+    "fragment_ame_titan": {
+      "textures": "textures/items/fragment_ame_titan"
+    },
+    "page_carnet_xur": {
+      "textures": "textures/items/page_carnet_xur"
+    },
+    "menu_oui": {
+      "textures": "textures/items/menu_oui"
     }
   }
 }

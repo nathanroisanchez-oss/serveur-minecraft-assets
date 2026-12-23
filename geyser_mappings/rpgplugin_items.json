@@ -1458,6 +1458,34 @@
           "allow_offhand": false,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:page_carnet_xur",
+        "bedrock_identifier": "rpgplugin:page_carnet_xur",
+        "display_name": "Page du carnet de Xûr",
+        "bedrock_options": {
+          "icon": "page_carnet_xur",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_oui",
+        "bedrock_identifier": "rpgplugin:menu_oui",
+        "display_name": "Récupéré",
+        "bedrock_options": {
+          "icon": "menu_oui",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
+        }
       }
     ],
     "minecraft:snowball": [
@@ -1626,6 +1654,38 @@
         },
         "components": {
           "minecraft:max_stack_size": 1
+        }
+      }
+    ],
+    "minecraft:heart_of_the_sea": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:bulle_protection",
+        "bedrock_identifier": "rpgplugin:bulle_protection",
+        "display_name": "Bulle de protection",
+        "bedrock_options": {
+          "icon": "bulle_protection",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
+        }
+      }
+    ],
+    "minecraft:echo_shard": [
+      {
+        "type": "definition",
+        "model": "rpgplugin:fragment_ame_titan",
+        "bedrock_identifier": "rpgplugin:fragment_ame_titan",
+        "display_name": "Fragment d'âme de titan",
+        "bedrock_options": {
+          "icon": "fragment_ame_titan",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 64
         }
       }
     ]
