@@ -1727,6 +1727,34 @@
         "components": {
           "minecraft:max_stack_size": 64
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:capteur_animal",
+        "bedrock_identifier": "rpgplugin:capteur_animal",
+        "display_name": "Capteur animalier",
+        "bedrock_options": {
+          "icon": "capteur_animal",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 16
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:capteur_animal_plein",
+        "bedrock_identifier": "rpgplugin:capteur_animal_plein",
+        "display_name": "Capteur animalier plein",
+        "bedrock_options": {
+          "icon": "capteur_animal_plein",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
       }
     ],
     "minecraft:echo_shard": [

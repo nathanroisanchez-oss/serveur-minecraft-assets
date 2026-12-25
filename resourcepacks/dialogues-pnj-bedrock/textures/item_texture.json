@@ -373,6 +373,12 @@
     },
     "ticket_pass_legendaire": {
       "textures": "textures/items/ticket_pass_legendaire"
+    },
+    "capteur_animal": {
+      "textures": "textures/items/capteur_animal"
+    },
+    "capteur_animal_plein": {
+      "textures": "textures/items/capteur_animal_plein"
     }
   }
 }
