@@ -306,5 +306,6 @@
       }
     ],
     "subtitle": "Un dernier rire"
-  }
+  },
+  "hub.harpe": {"sounds": [{"name": "rpgplugin:hub/harpe", "stream": true}]}
 }

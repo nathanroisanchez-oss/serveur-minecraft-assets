@@ -7158,6 +7158,6 @@
       "sounds": [
         "sounds/pnjvoix/yennefer_esprits_arc_fini"
       ]
-    }
-  }
-}
+    },
+"rpgplugin:hub.harpe": {"category": "music", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/hub/harpe", "stream": true}]}
+}}
