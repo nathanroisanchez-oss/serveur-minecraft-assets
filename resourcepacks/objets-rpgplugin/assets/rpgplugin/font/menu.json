@@ -2900,6 +2900,42 @@
   },
   {
    "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_moba_3.png",
+   "ascent": 22,
+   "height": 177,
+   "chars": [
+    "\ue6c4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_moba_4.png",
+   "ascent": 22,
+   "height": 195,
+   "chars": [
+    "\ue6c5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_moba_5.png",
+   "ascent": 22,
+   "height": 213,
+   "chars": [
+    "\ue6c6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "rpgplugin:font/menu_t_moba_6.png",
+   "ascent": 22,
+   "height": 231,
+   "chars": [
+    "\ue6c7"
+   ]
+  },
+  {
+   "type": "bitmap",
    "file": "rpgplugin:font/menu_cases_1.png",
    "ascent": -4,
    "height": 18,
