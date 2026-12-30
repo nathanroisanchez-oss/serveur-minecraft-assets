@@ -7159,35 +7159,756 @@
         "sounds/pnjvoix/yennefer_esprits_arc_fini"
       ]
     },
-"rpgplugin:hub.harpe": {"category": "music", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/hub/harpe", "stream": true}]},
-"rpgplugin:amb.vent": {"category": "ambient", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/amb/vent1", "volume": 0.014, "stream": true}, {"name": "sounds/rpgplugin/amb/vent2", "volume": 0.0131, "stream": true}, {"name": "sounds/rpgplugin/amb/vent3", "volume": 0.0122, "stream": true}, {"name": "sounds/rpgplugin/amb/vent4", "volume": 0.0132, "stream": true}, {"name": "sounds/rpgplugin/amb/vent5", "volume": 0.0134, "stream": true}, {"name": "sounds/rpgplugin/amb/vent6", "volume": 0.0118, "stream": true}, {"name": "sounds/rpgplugin/amb/vent7", "volume": 0.0135, "stream": true}, {"name": "sounds/rpgplugin/amb/vent8", "volume": 0.0115, "stream": true}]},
-"rpgplugin:amb.grive": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/grive1", "volume": 0.0251}, {"name": "sounds/rpgplugin/amb/grive2", "volume": 0.0229}, {"name": "sounds/rpgplugin/amb/grive3", "volume": 0.0231}]},
-"rpgplugin:amb.merle": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/merle1", "volume": 0.0273}, {"name": "sounds/rpgplugin/amb/merle2", "volume": 0.0271}, {"name": "sounds/rpgplugin/amb/merle3", "volume": 0.028}]},
-"rpgplugin:amb.mesange": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/mesange1", "volume": 0.0212}, {"name": "sounds/rpgplugin/amb/mesange2", "volume": 0.0241}, {"name": "sounds/rpgplugin/amb/mesange3", "volume": 0.032}]},
-"rpgplugin:amb.troglodyte": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/troglodyte1", "volume": 0.0204}, {"name": "sounds/rpgplugin/amb/troglodyte2", "volume": 0.0206}]},
-"rpgplugin:amb.bruant": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/bruant1", "volume": 0.0151}, {"name": "sounds/rpgplugin/amb/bruant2", "volume": 0.0175}]},
-"rpgplugin:amb.roitelet": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/roitelet1", "volume": 0.0201}, {"name": "sounds/rpgplugin/amb/roitelet2", "volume": 0.017}, {"name": "sounds/rpgplugin/amb/roitelet3", "volume": 0.0181}]},
-"rpgplugin:amb.vireo": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/vireo1", "volume": 0.0218}, {"name": "sounds/rpgplugin/amb/vireo2", "volume": 0.0197}, {"name": "sounds/rpgplugin/amb/vireo3", "volume": 0.0229}]},
-"rpgplugin:amb.corbeau": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/corbeau1", "volume": 0.0224}, {"name": "sounds/rpgplugin/amb/corbeau2", "volume": 0.0235}]},
-"rpgplugin:amb.grillons": {"category": "ambient", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/amb/grillons1", "volume": 0.0173, "stream": true}, {"name": "sounds/rpgplugin/amb/grillons2", "volume": 0.0172, "stream": true}]},
-"rpgplugin:amb.grillons_net": {"category": "ambient", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/amb/grillons_net1", "volume": 0.0202, "stream": true}, {"name": "sounds/rpgplugin/amb/grillons_net2", "volume": 0.0193, "stream": true}]},
-"rpgplugin:amb.hibou": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/hibou1", "volume": 0.0275}, {"name": "sounds/rpgplugin/amb/hibou2", "volume": 0.0302}]},
-"rpgplugin:amb.loup": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/loup1", "volume": 0.0331}, {"name": "sounds/rpgplugin/amb/loup2", "volume": 0.0269}, {"name": "sounds/rpgplugin/amb/loup3", "volume": 0.0415}]},
-"rpgplugin:amb.coyote": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/coyote1", "volume": 0.0158}, {"name": "sounds/rpgplugin/amb/coyote2", "volume": 0.0229}]},
-"rpgplugin:amb.renard": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/renard1", "volume": 0.0715}, {"name": "sounds/rpgplugin/amb/renard2", "volume": 0.0693}]},
-"rpgplugin:amb.pas": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/pas1", "volume": 0.0756}, {"name": "sounds/rpgplugin/amb/pas2", "volume": 0.0837}, {"name": "sounds/rpgplugin/amb/pas3", "volume": 0.0704}]},
-"rpgplugin:amb.vent_chante": {"category": "ambient", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/amb/vent_chante1", "volume": 0.0294, "stream": true}, {"name": "sounds/rpgplugin/amb/vent_chante2", "volume": 0.0293, "stream": true}]},
-"rpgplugin:amb.coeur": {"category": "ambient", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/amb/coeur1", "volume": 0.0944, "stream": true}]},
-"rpgplugin:amb.vague": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/vague1", "volume": 0.0222}, {"name": "sounds/rpgplugin/amb/vague2", "volume": 0.0313}, {"name": "sounds/rpgplugin/amb/vague3", "volume": 0.0227}, {"name": "sounds/rpgplugin/amb/vague4", "volume": 0.0243}, {"name": "sounds/rpgplugin/amb/vague5", "volume": 0.0245}, {"name": "sounds/rpgplugin/amb/vague6", "volume": 0.0219}, {"name": "sounds/rpgplugin/amb/vague7", "volume": 0.0211}]},
-"rpgplugin:amb.goeland": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/goeland1", "volume": 0.022}, {"name": "sounds/rpgplugin/amb/goeland2", "volume": 0.0243}, {"name": "sounds/rpgplugin/amb/goeland3", "volume": 0.022}]},
-"rpgplugin:amb.plongeon": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/plongeon1", "volume": 0.0344}]},
-"rpgplugin:amb.bateau": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/bateau1", "volume": 0.031}, {"name": "sounds/rpgplugin/amb/bateau2", "volume": 0.032}]},
-"rpgplugin:amb.bois": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/bois1", "volume": 0.0466}]},
-"rpgplugin:amb.cloche": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/cloche1", "volume": 0.0253}]},
-"rpgplugin:amb.chaines": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/chaines1", "volume": 0.0389}]},
-"rpgplugin:amb.forge": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/forge1", "volume": 0.0171}]},
-"rpgplugin:amb.goutte": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/goutte1", "volume": 0.0227}, {"name": "sounds/rpgplugin/amb/goutte2", "volume": 0.0301}, {"name": "sounds/rpgplugin/amb/goutte3", "volume": 0.0198}, {"name": "sounds/rpgplugin/amb/goutte4", "volume": 0.027}, {"name": "sounds/rpgplugin/amb/goutte5", "volume": 0.0221}, {"name": "sounds/rpgplugin/amb/goutte6", "volume": 0.018}, {"name": "sounds/rpgplugin/amb/goutte7", "volume": 0.0222}, {"name": "sounds/rpgplugin/amb/goutte8", "volume": 0.022}]},
-"rpgplugin:amb.gronde": {"category": "ambient", "min_distance": 500.0, "max_distance": 1000.0, "sounds": [{"name": "sounds/rpgplugin/amb/gronde1", "volume": 0.0355, "stream": true}]},
-"rpgplugin:amb.racle": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/racle1", "volume": 0.039}]},
-"rpgplugin:amb.pas_loin": {"category": "ambient", "min_distance": 10.0, "max_distance": 64.0, "sounds": [{"name": "sounds/rpgplugin/amb/pas_loin1", "volume": 0.0373}]}
-}}
+    "rpgplugin:hub.harpe": {
+      "category": "music",
+      "min_distance": 500.0,
+      "max_distance": 1000.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/hub/harpe",
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:amb.vent": {
+      "category": "ambient",
+      "min_distance": 500.0,
+      "max_distance": 1000.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/vent1",
+          "volume": 0.014,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent2",
+          "volume": 0.0131,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent3",
+          "volume": 0.0122,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent4",
+          "volume": 0.0132,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent5",
+          "volume": 0.0134,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent6",
+          "volume": 0.0118,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent7",
+          "volume": 0.0135,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent8",
+          "volume": 0.0115,
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:amb.grive": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/grive1",
+          "volume": 0.0251
+        },
+        {
+          "name": "sounds/rpgplugin/amb/grive2",
+          "volume": 0.0229
+        },
+        {
+          "name": "sounds/rpgplugin/amb/grive3",
+          "volume": 0.0231
+        }
+      ]
+    },
+    "rpgplugin:amb.merle": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/merle1",
+          "volume": 0.0273
+        },
+        {
+          "name": "sounds/rpgplugin/amb/merle2",
+          "volume": 0.0271
+        },
+        {
+          "name": "sounds/rpgplugin/amb/merle3",
+          "volume": 0.028
+        }
+      ]
+    },
+    "rpgplugin:amb.mesange": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/mesange1",
+          "volume": 0.0212
+        },
+        {
+          "name": "sounds/rpgplugin/amb/mesange2",
+          "volume": 0.0241
+        },
+        {
+          "name": "sounds/rpgplugin/amb/mesange3",
+          "volume": 0.032
+        }
+      ]
+    },
+    "rpgplugin:amb.troglodyte": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/troglodyte1",
+          "volume": 0.0204
+        },
+        {
+          "name": "sounds/rpgplugin/amb/troglodyte2",
+          "volume": 0.0206
+        }
+      ]
+    },
+    "rpgplugin:amb.bruant": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/bruant1",
+          "volume": 0.0151
+        },
+        {
+          "name": "sounds/rpgplugin/amb/bruant2",
+          "volume": 0.0175
+        }
+      ]
+    },
+    "rpgplugin:amb.roitelet": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/roitelet1",
+          "volume": 0.0201
+        },
+        {
+          "name": "sounds/rpgplugin/amb/roitelet2",
+          "volume": 0.017
+        },
+        {
+          "name": "sounds/rpgplugin/amb/roitelet3",
+          "volume": 0.0181
+        }
+      ]
+    },
+    "rpgplugin:amb.vireo": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/vireo1",
+          "volume": 0.0218
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vireo2",
+          "volume": 0.0197
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vireo3",
+          "volume": 0.0229
+        }
+      ]
+    },
+    "rpgplugin:amb.corbeau": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/corbeau1",
+          "volume": 0.0224
+        },
+        {
+          "name": "sounds/rpgplugin/amb/corbeau2",
+          "volume": 0.0235
+        }
+      ]
+    },
+    "rpgplugin:amb.grillons": {
+      "category": "ambient",
+      "min_distance": 500.0,
+      "max_distance": 1000.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/grillons1",
+          "volume": 0.0173,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/grillons2",
+          "volume": 0.0172,
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:amb.grillons_net": {
+      "category": "ambient",
+      "min_distance": 500.0,
+      "max_distance": 1000.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/grillons_net1",
+          "volume": 0.0202,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/grillons_net2",
+          "volume": 0.0193,
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:amb.hibou": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/hibou1",
+          "volume": 0.0275
+        },
+        {
+          "name": "sounds/rpgplugin/amb/hibou2",
+          "volume": 0.0302
+        }
+      ]
+    },
+    "rpgplugin:amb.loup": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/loup1",
+          "volume": 0.0331
+        },
+        {
+          "name": "sounds/rpgplugin/amb/loup2",
+          "volume": 0.0269
+        },
+        {
+          "name": "sounds/rpgplugin/amb/loup3",
+          "volume": 0.0415
+        }
+      ]
+    },
+    "rpgplugin:amb.coyote": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/coyote1",
+          "volume": 0.0158
+        },
+        {
+          "name": "sounds/rpgplugin/amb/coyote2",
+          "volume": 0.0229
+        }
+      ]
+    },
+    "rpgplugin:amb.renard": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/renard1",
+          "volume": 0.0715
+        },
+        {
+          "name": "sounds/rpgplugin/amb/renard2",
+          "volume": 0.0693
+        }
+      ]
+    },
+    "rpgplugin:amb.pas": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/pas1",
+          "volume": 0.0756
+        },
+        {
+          "name": "sounds/rpgplugin/amb/pas2",
+          "volume": 0.0837
+        },
+        {
+          "name": "sounds/rpgplugin/amb/pas3",
+          "volume": 0.0704
+        }
+      ]
+    },
+    "rpgplugin:amb.vent_chante": {
+      "category": "ambient",
+      "min_distance": 500.0,
+      "max_distance": 1000.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/vent_chante1",
+          "volume": 0.0294,
+          "stream": true
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vent_chante2",
+          "volume": 0.0293,
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:amb.coeur": {
+      "category": "ambient",
+      "min_distance": 500.0,
+      "max_distance": 1000.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/coeur1",
+          "volume": 0.0944,
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:amb.vague": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/vague1",
+          "volume": 0.0222
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vague2",
+          "volume": 0.0313
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vague3",
+          "volume": 0.0227
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vague4",
+          "volume": 0.0243
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vague5",
+          "volume": 0.0245
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vague6",
+          "volume": 0.0219
+        },
+        {
+          "name": "sounds/rpgplugin/amb/vague7",
+          "volume": 0.0211
+        }
+      ]
+    },
+    "rpgplugin:amb.goeland": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/goeland1",
+          "volume": 0.022
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goeland2",
+          "volume": 0.0243
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goeland3",
+          "volume": 0.022
+        }
+      ]
+    },
+    "rpgplugin:amb.plongeon": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/plongeon1",
+          "volume": 0.0344
+        }
+      ]
+    },
+    "rpgplugin:amb.bateau": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/bateau1",
+          "volume": 0.031
+        },
+        {
+          "name": "sounds/rpgplugin/amb/bateau2",
+          "volume": 0.032
+        }
+      ]
+    },
+    "rpgplugin:amb.bois": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/bois1",
+          "volume": 0.0466
+        }
+      ]
+    },
+    "rpgplugin:amb.cloche": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/cloche1",
+          "volume": 0.0253
+        }
+      ]
+    },
+    "rpgplugin:amb.chaines": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/chaines1",
+          "volume": 0.0389
+        }
+      ]
+    },
+    "rpgplugin:amb.forge": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/forge1",
+          "volume": 0.0171
+        }
+      ]
+    },
+    "rpgplugin:amb.goutte": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/goutte1",
+          "volume": 0.0227
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goutte2",
+          "volume": 0.0301
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goutte3",
+          "volume": 0.0198
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goutte4",
+          "volume": 0.027
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goutte5",
+          "volume": 0.0221
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goutte6",
+          "volume": 0.018
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goutte7",
+          "volume": 0.0222
+        },
+        {
+          "name": "sounds/rpgplugin/amb/goutte8",
+          "volume": 0.022
+        }
+      ]
+    },
+    "rpgplugin:amb.gronde": {
+      "category": "ambient",
+      "min_distance": 500.0,
+      "max_distance": 1000.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/gronde1",
+          "volume": 0.0355,
+          "stream": true
+        }
+      ]
+    },
+    "rpgplugin:amb.racle": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/racle1",
+          "volume": 0.039
+        }
+      ]
+    },
+    "rpgplugin:amb.pas_loin": {
+      "category": "ambient",
+      "min_distance": 10.0,
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/rpgplugin/amb/pas_loin1",
+          "volume": 0.0373
+        }
+      ]
+    },
+    "pnjvoix:pnj.gimlilemineur.metier.premiere": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/gimli_metier_premiere"
+      ]
+    },
+    "pnjvoix:pnj.gimlilemineur.metier.merci": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/gimli_metier_merci"
+      ]
+    },
+    "pnjvoix:pnj.gimlilemineur.metier.jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/gimli_metier_jour"
+      ]
+    },
+    "pnjvoix:pnj.gimlilemineur.metier.merci_jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/gimli_metier_merci_jour"
+      ]
+    },
+    "pnjvoix:pnj.gimlilemineur.metier.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/gimli_metier_rappel"
+      ]
+    },
+    "pnjvoix:pnj.gimlilemineur.metier.epreuve_garde": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/gimli_metier_epreuve_garde"
+      ]
+    },
+    "pnjvoix:pnj.gimlilemineur.metier.epreuve": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/gimli_metier_epreuve"
+      ]
+    },
+    "pnjvoix:pnj.woodylebucheron.metier.premiere": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/woody_metier_premiere"
+      ]
+    },
+    "pnjvoix:pnj.woodylebucheron.metier.merci": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/woody_metier_merci"
+      ]
+    },
+    "pnjvoix:pnj.woodylebucheron.metier.jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/woody_metier_jour"
+      ]
+    },
+    "pnjvoix:pnj.woodylebucheron.metier.merci_jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/woody_metier_merci_jour"
+      ]
+    },
+    "pnjvoix:pnj.woodylebucheron.metier.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/woody_metier_rappel"
+      ]
+    },
+    "pnjvoix:pnj.woodylebucheron.metier.epreuve_garde": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/woody_metier_epreuve_garde"
+      ]
+    },
+    "pnjvoix:pnj.woodylebucheron.metier.epreuve": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/woody_metier_epreuve"
+      ]
+    },
+    "pnjvoix:pnj.charleslefermier.metier.premiere": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/charles_metier_premiere"
+      ]
+    },
+    "pnjvoix:pnj.charleslefermier.metier.merci": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/charles_metier_merci"
+      ]
+    },
+    "pnjvoix:pnj.charleslefermier.metier.jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/charles_metier_jour"
+      ]
+    },
+    "pnjvoix:pnj.charleslefermier.metier.merci_jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/charles_metier_merci_jour"
+      ]
+    },
+    "pnjvoix:pnj.charleslefermier.metier.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/charles_metier_rappel"
+      ]
+    },
+    "pnjvoix:pnj.charleslefermier.metier.epreuve_garde": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/charles_metier_epreuve_garde"
+      ]
+    },
+    "pnjvoix:pnj.charleslefermier.metier.epreuve": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/charles_metier_epreuve"
+      ]
+    },
+    "pnjvoix:pnj.thon-ylepecheur.metier.premiere": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/thony_metier_premiere"
+      ]
+    },
+    "pnjvoix:pnj.thon-ylepecheur.metier.merci": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/thony_metier_merci"
+      ]
+    },
+    "pnjvoix:pnj.thon-ylepecheur.metier.jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/thony_metier_jour"
+      ]
+    },
+    "pnjvoix:pnj.thon-ylepecheur.metier.merci_jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/thony_metier_merci_jour"
+      ]
+    },
+    "pnjvoix:pnj.thon-ylepecheur.metier.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/thony_metier_rappel"
+      ]
+    },
+    "pnjvoix:pnj.thon-ylepecheur.metier.epreuve_garde": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/thony_metier_epreuve_garde"
+      ]
+    },
+    "pnjvoix:pnj.thon-ylepecheur.metier.epreuve": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/thony_metier_epreuve"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.metier.premiere": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_metier_premiere"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.metier.merci": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_metier_merci"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.metier.jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_metier_jour"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.metier.merci_jour": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_metier_merci_jour"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.metier.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_metier_rappel"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.metier.epreuve_garde": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_metier_epreuve_garde"
+      ]
+    },
+    "pnjvoix:pnj.davyletrappeur.metier.epreuve": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/davy_metier_epreuve"
+      ]
+    }
+  }
+}

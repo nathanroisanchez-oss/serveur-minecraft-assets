@@ -5678,5 +5678,180 @@
     "sounds": [
       "pnjvoix:yennefer_esprits_arc_fini"
     ]
+  },
+  "pnj.gimlilemineur.metier.premiere": {
+    "sounds": [
+      "pnjvoix:gimli_metier_premiere"
+    ]
+  },
+  "pnj.gimlilemineur.metier.merci": {
+    "sounds": [
+      "pnjvoix:gimli_metier_merci"
+    ]
+  },
+  "pnj.gimlilemineur.metier.jour": {
+    "sounds": [
+      "pnjvoix:gimli_metier_jour"
+    ]
+  },
+  "pnj.gimlilemineur.metier.merci_jour": {
+    "sounds": [
+      "pnjvoix:gimli_metier_merci_jour"
+    ]
+  },
+  "pnj.gimlilemineur.metier.rappel": {
+    "sounds": [
+      "pnjvoix:gimli_metier_rappel"
+    ]
+  },
+  "pnj.gimlilemineur.metier.epreuve_garde": {
+    "sounds": [
+      "pnjvoix:gimli_metier_epreuve_garde"
+    ]
+  },
+  "pnj.gimlilemineur.metier.epreuve": {
+    "sounds": [
+      "pnjvoix:gimli_metier_epreuve"
+    ]
+  },
+  "pnj.woodylebucheron.metier.premiere": {
+    "sounds": [
+      "pnjvoix:woody_metier_premiere"
+    ]
+  },
+  "pnj.woodylebucheron.metier.merci": {
+    "sounds": [
+      "pnjvoix:woody_metier_merci"
+    ]
+  },
+  "pnj.woodylebucheron.metier.jour": {
+    "sounds": [
+      "pnjvoix:woody_metier_jour"
+    ]
+  },
+  "pnj.woodylebucheron.metier.merci_jour": {
+    "sounds": [
+      "pnjvoix:woody_metier_merci_jour"
+    ]
+  },
+  "pnj.woodylebucheron.metier.rappel": {
+    "sounds": [
+      "pnjvoix:woody_metier_rappel"
+    ]
+  },
+  "pnj.woodylebucheron.metier.epreuve_garde": {
+    "sounds": [
+      "pnjvoix:woody_metier_epreuve_garde"
+    ]
+  },
+  "pnj.woodylebucheron.metier.epreuve": {
+    "sounds": [
+      "pnjvoix:woody_metier_epreuve"
+    ]
+  },
+  "pnj.charleslefermier.metier.premiere": {
+    "sounds": [
+      "pnjvoix:charles_metier_premiere"
+    ]
+  },
+  "pnj.charleslefermier.metier.merci": {
+    "sounds": [
+      "pnjvoix:charles_metier_merci"
+    ]
+  },
+  "pnj.charleslefermier.metier.jour": {
+    "sounds": [
+      "pnjvoix:charles_metier_jour"
+    ]
+  },
+  "pnj.charleslefermier.metier.merci_jour": {
+    "sounds": [
+      "pnjvoix:charles_metier_merci_jour"
+    ]
+  },
+  "pnj.charleslefermier.metier.rappel": {
+    "sounds": [
+      "pnjvoix:charles_metier_rappel"
+    ]
+  },
+  "pnj.charleslefermier.metier.epreuve_garde": {
+    "sounds": [
+      "pnjvoix:charles_metier_epreuve_garde"
+    ]
+  },
+  "pnj.charleslefermier.metier.epreuve": {
+    "sounds": [
+      "pnjvoix:charles_metier_epreuve"
+    ]
+  },
+  "pnj.thon-ylepecheur.metier.premiere": {
+    "sounds": [
+      "pnjvoix:thony_metier_premiere"
+    ]
+  },
+  "pnj.thon-ylepecheur.metier.merci": {
+    "sounds": [
+      "pnjvoix:thony_metier_merci"
+    ]
+  },
+  "pnj.thon-ylepecheur.metier.jour": {
+    "sounds": [
+      "pnjvoix:thony_metier_jour"
+    ]
+  },
+  "pnj.thon-ylepecheur.metier.merci_jour": {
+    "sounds": [
+      "pnjvoix:thony_metier_merci_jour"
+    ]
+  },
+  "pnj.thon-ylepecheur.metier.rappel": {
+    "sounds": [
+      "pnjvoix:thony_metier_rappel"
+    ]
+  },
+  "pnj.thon-ylepecheur.metier.epreuve_garde": {
+    "sounds": [
+      "pnjvoix:thony_metier_epreuve_garde"
+    ]
+  },
+  "pnj.thon-ylepecheur.metier.epreuve": {
+    "sounds": [
+      "pnjvoix:thony_metier_epreuve"
+    ]
+  },
+  "pnj.davyletrappeur.metier.premiere": {
+    "sounds": [
+      "pnjvoix:davy_metier_premiere"
+    ]
+  },
+  "pnj.davyletrappeur.metier.merci": {
+    "sounds": [
+      "pnjvoix:davy_metier_merci"
+    ]
+  },
+  "pnj.davyletrappeur.metier.jour": {
+    "sounds": [
+      "pnjvoix:davy_metier_jour"
+    ]
+  },
+  "pnj.davyletrappeur.metier.merci_jour": {
+    "sounds": [
+      "pnjvoix:davy_metier_merci_jour"
+    ]
+  },
+  "pnj.davyletrappeur.metier.rappel": {
+    "sounds": [
+      "pnjvoix:davy_metier_rappel"
+    ]
+  },
+  "pnj.davyletrappeur.metier.epreuve_garde": {
+    "sounds": [
+      "pnjvoix:davy_metier_epreuve_garde"
+    ]
+  },
+  "pnj.davyletrappeur.metier.epreuve": {
+    "sounds": [
+      "pnjvoix:davy_metier_epreuve"
+    ]
   }
 }
