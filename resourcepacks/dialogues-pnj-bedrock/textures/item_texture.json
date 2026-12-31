@@ -379,6 +379,9 @@
     },
     "capteur_animal_plein": {
       "textures": "textures/items/capteur_animal_plein"
+    },
+    "menu_vocal": {
+      "textures": "textures/items/menu_vocal"
     }
   }
 }

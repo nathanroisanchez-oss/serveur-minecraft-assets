@@ -1329,6 +1329,17 @@
       },
       {
         "type": "definition",
+        "model": "rpgplugin:menu_vocal",
+        "bedrock_identifier": "rpgplugin:menu_vocal",
+        "display_name": "Chat vocal",
+        "bedrock_options": {
+          "icon": "menu_vocal",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
         "model": "rpgplugin:menu_force",
         "bedrock_identifier": "rpgplugin:menu_force",
         "display_name": "Force",
