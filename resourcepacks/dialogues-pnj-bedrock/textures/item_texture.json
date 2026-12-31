@@ -382,6 +382,9 @@
     },
     "menu_vocal": {
       "textures": "textures/items/menu_vocal"
+    },
+    "potion_resurrection": {
+      "textures": "textures/items/potion_resurrection"
     }
   }
 }

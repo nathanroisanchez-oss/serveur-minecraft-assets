@@ -1692,6 +1692,20 @@
         "components": {
           "minecraft:max_stack_size": 16
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:potion_resurrection",
+        "bedrock_identifier": "rpgplugin:potion_resurrection",
+        "display_name": "Potion de résurrection",
+        "bedrock_options": {
+          "icon": "potion_resurrection",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 16
+        }
       }
     ],
     "minecraft:clay_ball": [
