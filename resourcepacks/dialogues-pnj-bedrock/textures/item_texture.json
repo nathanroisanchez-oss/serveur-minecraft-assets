@@ -505,6 +505,165 @@
     },
     "menu_sort_lames": {
       "textures": "textures/items/menu_sort_lames"
+    },
+    "carte_c_2": {
+      "textures": "textures/items/carte_c_2"
+    },
+    "carte_c_3": {
+      "textures": "textures/items/carte_c_3"
+    },
+    "carte_c_4": {
+      "textures": "textures/items/carte_c_4"
+    },
+    "carte_c_5": {
+      "textures": "textures/items/carte_c_5"
+    },
+    "carte_c_6": {
+      "textures": "textures/items/carte_c_6"
+    },
+    "carte_c_7": {
+      "textures": "textures/items/carte_c_7"
+    },
+    "carte_c_8": {
+      "textures": "textures/items/carte_c_8"
+    },
+    "carte_c_9": {
+      "textures": "textures/items/carte_c_9"
+    },
+    "carte_c_10": {
+      "textures": "textures/items/carte_c_10"
+    },
+    "carte_c_11": {
+      "textures": "textures/items/carte_c_11"
+    },
+    "carte_c_12": {
+      "textures": "textures/items/carte_c_12"
+    },
+    "carte_c_13": {
+      "textures": "textures/items/carte_c_13"
+    },
+    "carte_c_14": {
+      "textures": "textures/items/carte_c_14"
+    },
+    "carte_k_2": {
+      "textures": "textures/items/carte_k_2"
+    },
+    "carte_k_3": {
+      "textures": "textures/items/carte_k_3"
+    },
+    "carte_k_4": {
+      "textures": "textures/items/carte_k_4"
+    },
+    "carte_k_5": {
+      "textures": "textures/items/carte_k_5"
+    },
+    "carte_k_6": {
+      "textures": "textures/items/carte_k_6"
+    },
+    "carte_k_7": {
+      "textures": "textures/items/carte_k_7"
+    },
+    "carte_k_8": {
+      "textures": "textures/items/carte_k_8"
+    },
+    "carte_k_9": {
+      "textures": "textures/items/carte_k_9"
+    },
+    "carte_k_10": {
+      "textures": "textures/items/carte_k_10"
+    },
+    "carte_k_11": {
+      "textures": "textures/items/carte_k_11"
+    },
+    "carte_k_12": {
+      "textures": "textures/items/carte_k_12"
+    },
+    "carte_k_13": {
+      "textures": "textures/items/carte_k_13"
+    },
+    "carte_k_14": {
+      "textures": "textures/items/carte_k_14"
+    },
+    "carte_t_2": {
+      "textures": "textures/items/carte_t_2"
+    },
+    "carte_t_3": {
+      "textures": "textures/items/carte_t_3"
+    },
+    "carte_t_4": {
+      "textures": "textures/items/carte_t_4"
+    },
+    "carte_t_5": {
+      "textures": "textures/items/carte_t_5"
+    },
+    "carte_t_6": {
+      "textures": "textures/items/carte_t_6"
+    },
+    "carte_t_7": {
+      "textures": "textures/items/carte_t_7"
+    },
+    "carte_t_8": {
+      "textures": "textures/items/carte_t_8"
+    },
+    "carte_t_9": {
+      "textures": "textures/items/carte_t_9"
+    },
+    "carte_t_10": {
+      "textures": "textures/items/carte_t_10"
+    },
+    "carte_t_11": {
+      "textures": "textures/items/carte_t_11"
+    },
+    "carte_t_12": {
+      "textures": "textures/items/carte_t_12"
+    },
+    "carte_t_13": {
+      "textures": "textures/items/carte_t_13"
+    },
+    "carte_t_14": {
+      "textures": "textures/items/carte_t_14"
+    },
+    "carte_p_2": {
+      "textures": "textures/items/carte_p_2"
+    },
+    "carte_p_3": {
+      "textures": "textures/items/carte_p_3"
+    },
+    "carte_p_4": {
+      "textures": "textures/items/carte_p_4"
+    },
+    "carte_p_5": {
+      "textures": "textures/items/carte_p_5"
+    },
+    "carte_p_6": {
+      "textures": "textures/items/carte_p_6"
+    },
+    "carte_p_7": {
+      "textures": "textures/items/carte_p_7"
+    },
+    "carte_p_8": {
+      "textures": "textures/items/carte_p_8"
+    },
+    "carte_p_9": {
+      "textures": "textures/items/carte_p_9"
+    },
+    "carte_p_10": {
+      "textures": "textures/items/carte_p_10"
+    },
+    "carte_p_11": {
+      "textures": "textures/items/carte_p_11"
+    },
+    "carte_p_12": {
+      "textures": "textures/items/carte_p_12"
+    },
+    "carte_p_13": {
+      "textures": "textures/items/carte_p_13"
+    },
+    "carte_p_14": {
+      "textures": "textures/items/carte_p_14"
+    },
+    "carte_dos": {
+      "textures": "textures/items/carte_dos"
     }
   }
 }

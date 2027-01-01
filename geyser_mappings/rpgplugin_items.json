@@ -1993,6 +1993,589 @@
           "allow_offhand": false,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_2",
+        "bedrock_identifier": "rpgplugin:carte_c_2",
+        "display_name": "2 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_2",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_3",
+        "bedrock_identifier": "rpgplugin:carte_c_3",
+        "display_name": "3 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_3",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_4",
+        "bedrock_identifier": "rpgplugin:carte_c_4",
+        "display_name": "4 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_4",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_5",
+        "bedrock_identifier": "rpgplugin:carte_c_5",
+        "display_name": "5 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_5",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_6",
+        "bedrock_identifier": "rpgplugin:carte_c_6",
+        "display_name": "6 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_6",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_7",
+        "bedrock_identifier": "rpgplugin:carte_c_7",
+        "display_name": "7 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_7",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_8",
+        "bedrock_identifier": "rpgplugin:carte_c_8",
+        "display_name": "8 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_8",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_9",
+        "bedrock_identifier": "rpgplugin:carte_c_9",
+        "display_name": "9 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_9",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_10",
+        "bedrock_identifier": "rpgplugin:carte_c_10",
+        "display_name": "10 de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_10",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_11",
+        "bedrock_identifier": "rpgplugin:carte_c_11",
+        "display_name": "Valet de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_11",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_12",
+        "bedrock_identifier": "rpgplugin:carte_c_12",
+        "display_name": "Dame de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_12",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_13",
+        "bedrock_identifier": "rpgplugin:carte_c_13",
+        "display_name": "Roi de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_13",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_c_14",
+        "bedrock_identifier": "rpgplugin:carte_c_14",
+        "display_name": "As de cœur",
+        "bedrock_options": {
+          "icon": "carte_c_14",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_2",
+        "bedrock_identifier": "rpgplugin:carte_k_2",
+        "display_name": "2 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_2",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_3",
+        "bedrock_identifier": "rpgplugin:carte_k_3",
+        "display_name": "3 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_3",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_4",
+        "bedrock_identifier": "rpgplugin:carte_k_4",
+        "display_name": "4 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_4",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_5",
+        "bedrock_identifier": "rpgplugin:carte_k_5",
+        "display_name": "5 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_5",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_6",
+        "bedrock_identifier": "rpgplugin:carte_k_6",
+        "display_name": "6 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_6",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_7",
+        "bedrock_identifier": "rpgplugin:carte_k_7",
+        "display_name": "7 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_7",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_8",
+        "bedrock_identifier": "rpgplugin:carte_k_8",
+        "display_name": "8 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_8",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_9",
+        "bedrock_identifier": "rpgplugin:carte_k_9",
+        "display_name": "9 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_9",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_10",
+        "bedrock_identifier": "rpgplugin:carte_k_10",
+        "display_name": "10 de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_10",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_11",
+        "bedrock_identifier": "rpgplugin:carte_k_11",
+        "display_name": "Valet de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_11",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_12",
+        "bedrock_identifier": "rpgplugin:carte_k_12",
+        "display_name": "Dame de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_12",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_13",
+        "bedrock_identifier": "rpgplugin:carte_k_13",
+        "display_name": "Roi de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_13",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_k_14",
+        "bedrock_identifier": "rpgplugin:carte_k_14",
+        "display_name": "As de carreau",
+        "bedrock_options": {
+          "icon": "carte_k_14",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_2",
+        "bedrock_identifier": "rpgplugin:carte_t_2",
+        "display_name": "2 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_2",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_3",
+        "bedrock_identifier": "rpgplugin:carte_t_3",
+        "display_name": "3 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_3",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_4",
+        "bedrock_identifier": "rpgplugin:carte_t_4",
+        "display_name": "4 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_4",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_5",
+        "bedrock_identifier": "rpgplugin:carte_t_5",
+        "display_name": "5 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_5",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_6",
+        "bedrock_identifier": "rpgplugin:carte_t_6",
+        "display_name": "6 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_6",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_7",
+        "bedrock_identifier": "rpgplugin:carte_t_7",
+        "display_name": "7 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_7",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_8",
+        "bedrock_identifier": "rpgplugin:carte_t_8",
+        "display_name": "8 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_8",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_9",
+        "bedrock_identifier": "rpgplugin:carte_t_9",
+        "display_name": "9 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_9",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_10",
+        "bedrock_identifier": "rpgplugin:carte_t_10",
+        "display_name": "10 de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_10",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_11",
+        "bedrock_identifier": "rpgplugin:carte_t_11",
+        "display_name": "Valet de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_11",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_12",
+        "bedrock_identifier": "rpgplugin:carte_t_12",
+        "display_name": "Dame de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_12",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_13",
+        "bedrock_identifier": "rpgplugin:carte_t_13",
+        "display_name": "Roi de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_13",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_t_14",
+        "bedrock_identifier": "rpgplugin:carte_t_14",
+        "display_name": "As de trèfle",
+        "bedrock_options": {
+          "icon": "carte_t_14",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_2",
+        "bedrock_identifier": "rpgplugin:carte_p_2",
+        "display_name": "2 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_2",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_3",
+        "bedrock_identifier": "rpgplugin:carte_p_3",
+        "display_name": "3 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_3",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_4",
+        "bedrock_identifier": "rpgplugin:carte_p_4",
+        "display_name": "4 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_4",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_5",
+        "bedrock_identifier": "rpgplugin:carte_p_5",
+        "display_name": "5 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_5",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_6",
+        "bedrock_identifier": "rpgplugin:carte_p_6",
+        "display_name": "6 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_6",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_7",
+        "bedrock_identifier": "rpgplugin:carte_p_7",
+        "display_name": "7 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_7",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_8",
+        "bedrock_identifier": "rpgplugin:carte_p_8",
+        "display_name": "8 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_8",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_9",
+        "bedrock_identifier": "rpgplugin:carte_p_9",
+        "display_name": "9 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_9",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_10",
+        "bedrock_identifier": "rpgplugin:carte_p_10",
+        "display_name": "10 de pique",
+        "bedrock_options": {
+          "icon": "carte_p_10",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_11",
+        "bedrock_identifier": "rpgplugin:carte_p_11",
+        "display_name": "Valet de pique",
+        "bedrock_options": {
+          "icon": "carte_p_11",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_12",
+        "bedrock_identifier": "rpgplugin:carte_p_12",
+        "display_name": "Dame de pique",
+        "bedrock_options": {
+          "icon": "carte_p_12",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_13",
+        "bedrock_identifier": "rpgplugin:carte_p_13",
+        "display_name": "Roi de pique",
+        "bedrock_options": {
+          "icon": "carte_p_13",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_p_14",
+        "bedrock_identifier": "rpgplugin:carte_p_14",
+        "display_name": "As de pique",
+        "bedrock_options": {
+          "icon": "carte_p_14",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:carte_dos",
+        "bedrock_identifier": "rpgplugin:carte_dos",
+        "display_name": "Carte cachée",
+        "bedrock_options": {
+          "icon": "carte_dos",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [
