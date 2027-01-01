@@ -1553,6 +1553,435 @@
         "components": {
           "minecraft:max_stack_size": 64
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_boule",
+        "bedrock_identifier": "rpgplugin:menu_sort_boule",
+        "display_name": "Boule de feu",
+        "bedrock_options": {
+          "icon": "menu_sort_boule",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_givre",
+        "bedrock_identifier": "rpgplugin:menu_sort_givre",
+        "display_name": "Givre",
+        "bedrock_options": {
+          "icon": "menu_sort_givre",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_foudre",
+        "bedrock_identifier": "rpgplugin:menu_sort_foudre",
+        "display_name": "Foudre",
+        "bedrock_options": {
+          "icon": "menu_sort_foudre",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_dard",
+        "bedrock_identifier": "rpgplugin:menu_sort_dard",
+        "display_name": "Dard",
+        "bedrock_options": {
+          "icon": "menu_sort_dard",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_souffle",
+        "bedrock_identifier": "rpgplugin:menu_sort_souffle",
+        "display_name": "Souffle",
+        "bedrock_options": {
+          "icon": "menu_sort_souffle",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_faille",
+        "bedrock_identifier": "rpgplugin:menu_sort_faille",
+        "display_name": "Faille",
+        "bedrock_options": {
+          "icon": "menu_sort_faille",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_lianes",
+        "bedrock_identifier": "rpgplugin:menu_sort_lianes",
+        "display_name": "Lianes",
+        "bedrock_options": {
+          "icon": "menu_sort_lianes",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_silence",
+        "bedrock_identifier": "rpgplugin:menu_sort_silence",
+        "display_name": "Silence",
+        "bedrock_options": {
+          "icon": "menu_sort_silence",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_dodo",
+        "bedrock_identifier": "rpgplugin:menu_sort_dodo",
+        "display_name": "Dodo",
+        "bedrock_options": {
+          "icon": "menu_sort_dodo",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_egide",
+        "bedrock_identifier": "rpgplugin:menu_sort_egide",
+        "display_name": "Égide",
+        "bedrock_options": {
+          "icon": "menu_sort_egide",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_mur",
+        "bedrock_identifier": "rpgplugin:menu_sort_mur",
+        "display_name": "Mur de terre",
+        "bedrock_options": {
+          "icon": "menu_sort_mur",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_voile",
+        "bedrock_identifier": "rpgplugin:menu_sort_voile",
+        "display_name": "Voile",
+        "bedrock_options": {
+          "icon": "menu_sort_voile",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_lien",
+        "bedrock_identifier": "rpgplugin:menu_sort_lien",
+        "display_name": "Lien de sang",
+        "bedrock_options": {
+          "icon": "menu_sort_lien",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_source",
+        "bedrock_identifier": "rpgplugin:menu_sort_source",
+        "display_name": "Source",
+        "bedrock_options": {
+          "icon": "menu_sort_source",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_antidote",
+        "bedrock_identifier": "rpgplugin:menu_sort_antidote",
+        "display_name": "Antidote",
+        "bedrock_options": {
+          "icon": "menu_sort_antidote",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_bond",
+        "bedrock_identifier": "rpgplugin:menu_sort_bond",
+        "display_name": "Bond",
+        "bedrock_options": {
+          "icon": "menu_sort_bond",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_clin_d_oeil",
+        "bedrock_identifier": "rpgplugin:menu_sort_clin_d_oeil",
+        "display_name": "Clin d'œil",
+        "bedrock_options": {
+          "icon": "menu_sort_clin_d_oeil",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_ancre",
+        "bedrock_identifier": "rpgplugin:menu_sort_ancre",
+        "display_name": "Ancre",
+        "bedrock_options": {
+          "icon": "menu_sort_ancre",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_echange",
+        "bedrock_identifier": "rpgplugin:menu_sort_echange",
+        "display_name": "Échange",
+        "bedrock_options": {
+          "icon": "menu_sort_echange",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_porte",
+        "bedrock_identifier": "rpgplugin:menu_sort_porte",
+        "display_name": "Porte",
+        "bedrock_options": {
+          "icon": "menu_sort_porte",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_appel",
+        "bedrock_identifier": "rpgplugin:menu_sort_appel",
+        "display_name": "Appel",
+        "bedrock_options": {
+          "icon": "menu_sort_appel",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_balai",
+        "bedrock_identifier": "rpgplugin:menu_sort_balai",
+        "display_name": "Balai magique",
+        "bedrock_options": {
+          "icon": "menu_sort_balai",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_invocation",
+        "bedrock_identifier": "rpgplugin:menu_sort_invocation",
+        "display_name": "Invocation",
+        "bedrock_options": {
+          "icon": "menu_sort_invocation",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_double",
+        "bedrock_identifier": "rpgplugin:menu_sort_double",
+        "display_name": "Double du vide",
+        "bedrock_options": {
+          "icon": "menu_sort_double",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_horde",
+        "bedrock_identifier": "rpgplugin:menu_sort_horde",
+        "display_name": "Horde",
+        "bedrock_options": {
+          "icon": "menu_sort_horde",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_lanterne",
+        "bedrock_identifier": "rpgplugin:menu_sort_lanterne",
+        "display_name": "Lanterne",
+        "bedrock_options": {
+          "icon": "menu_sort_lanterne",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_vision",
+        "bedrock_identifier": "rpgplugin:menu_sort_vision",
+        "display_name": "Vision partagée",
+        "bedrock_options": {
+          "icon": "menu_sort_vision",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_croissance",
+        "bedrock_identifier": "rpgplugin:menu_sort_croissance",
+        "display_name": "Croissance rapide",
+        "bedrock_options": {
+          "icon": "menu_sort_croissance",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_meteo",
+        "bedrock_identifier": "rpgplugin:menu_sort_meteo",
+        "display_name": "Météo",
+        "bedrock_options": {
+          "icon": "menu_sort_meteo",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_alea",
+        "bedrock_identifier": "rpgplugin:menu_sort_alea",
+        "display_name": "Alea jacta",
+        "bedrock_options": {
+          "icon": "menu_sort_alea",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_petit",
+        "bedrock_identifier": "rpgplugin:menu_sort_petit",
+        "display_name": "Rétrécissement",
+        "bedrock_options": {
+          "icon": "menu_sort_petit",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_grand",
+        "bedrock_identifier": "rpgplugin:menu_sort_grand",
+        "display_name": "Agrandissement",
+        "bedrock_options": {
+          "icon": "menu_sort_grand",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_famille_attaque",
+        "bedrock_identifier": "rpgplugin:menu_famille_attaque",
+        "display_name": "Attaque",
+        "bedrock_options": {
+          "icon": "menu_famille_attaque",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_famille_controle",
+        "bedrock_identifier": "rpgplugin:menu_famille_controle",
+        "display_name": "Contrôle",
+        "bedrock_options": {
+          "icon": "menu_famille_controle",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_famille_protection",
+        "bedrock_identifier": "rpgplugin:menu_famille_protection",
+        "display_name": "Protection et soin",
+        "bedrock_options": {
+          "icon": "menu_famille_protection",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_famille_deplacement",
+        "bedrock_identifier": "rpgplugin:menu_famille_deplacement",
+        "display_name": "Déplacement",
+        "bedrock_options": {
+          "icon": "menu_famille_deplacement",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_famille_invocation",
+        "bedrock_identifier": "rpgplugin:menu_famille_invocation",
+        "display_name": "Invocation",
+        "bedrock_options": {
+          "icon": "menu_famille_invocation",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_famille_utilitaire",
+        "bedrock_identifier": "rpgplugin:menu_famille_utilitaire",
+        "display_name": "Utilitaires",
+        "bedrock_options": {
+          "icon": "menu_famille_utilitaire",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_famille_farce",
+        "bedrock_identifier": "rpgplugin:menu_famille_farce",
+        "display_name": "Farces",
+        "bedrock_options": {
+          "icon": "menu_famille_farce",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [

@@ -385,6 +385,123 @@
     },
     "potion_resurrection": {
       "textures": "textures/items/potion_resurrection"
+    },
+    "menu_sort_boule": {
+      "textures": "textures/items/menu_sort_boule"
+    },
+    "menu_sort_givre": {
+      "textures": "textures/items/menu_sort_givre"
+    },
+    "menu_sort_foudre": {
+      "textures": "textures/items/menu_sort_foudre"
+    },
+    "menu_sort_dard": {
+      "textures": "textures/items/menu_sort_dard"
+    },
+    "menu_sort_souffle": {
+      "textures": "textures/items/menu_sort_souffle"
+    },
+    "menu_sort_faille": {
+      "textures": "textures/items/menu_sort_faille"
+    },
+    "menu_sort_lianes": {
+      "textures": "textures/items/menu_sort_lianes"
+    },
+    "menu_sort_silence": {
+      "textures": "textures/items/menu_sort_silence"
+    },
+    "menu_sort_dodo": {
+      "textures": "textures/items/menu_sort_dodo"
+    },
+    "menu_sort_egide": {
+      "textures": "textures/items/menu_sort_egide"
+    },
+    "menu_sort_mur": {
+      "textures": "textures/items/menu_sort_mur"
+    },
+    "menu_sort_voile": {
+      "textures": "textures/items/menu_sort_voile"
+    },
+    "menu_sort_lien": {
+      "textures": "textures/items/menu_sort_lien"
+    },
+    "menu_sort_source": {
+      "textures": "textures/items/menu_sort_source"
+    },
+    "menu_sort_antidote": {
+      "textures": "textures/items/menu_sort_antidote"
+    },
+    "menu_sort_bond": {
+      "textures": "textures/items/menu_sort_bond"
+    },
+    "menu_sort_clin_d_oeil": {
+      "textures": "textures/items/menu_sort_clin_d_oeil"
+    },
+    "menu_sort_ancre": {
+      "textures": "textures/items/menu_sort_ancre"
+    },
+    "menu_sort_echange": {
+      "textures": "textures/items/menu_sort_echange"
+    },
+    "menu_sort_porte": {
+      "textures": "textures/items/menu_sort_porte"
+    },
+    "menu_sort_appel": {
+      "textures": "textures/items/menu_sort_appel"
+    },
+    "menu_sort_balai": {
+      "textures": "textures/items/menu_sort_balai"
+    },
+    "menu_sort_invocation": {
+      "textures": "textures/items/menu_sort_invocation"
+    },
+    "menu_sort_double": {
+      "textures": "textures/items/menu_sort_double"
+    },
+    "menu_sort_horde": {
+      "textures": "textures/items/menu_sort_horde"
+    },
+    "menu_sort_lanterne": {
+      "textures": "textures/items/menu_sort_lanterne"
+    },
+    "menu_sort_vision": {
+      "textures": "textures/items/menu_sort_vision"
+    },
+    "menu_sort_croissance": {
+      "textures": "textures/items/menu_sort_croissance"
+    },
+    "menu_sort_meteo": {
+      "textures": "textures/items/menu_sort_meteo"
+    },
+    "menu_sort_alea": {
+      "textures": "textures/items/menu_sort_alea"
+    },
+    "menu_sort_petit": {
+      "textures": "textures/items/menu_sort_petit"
+    },
+    "menu_sort_grand": {
+      "textures": "textures/items/menu_sort_grand"
+    },
+    "menu_famille_attaque": {
+      "textures": "textures/items/menu_famille_attaque"
+    },
+    "menu_famille_controle": {
+      "textures": "textures/items/menu_famille_controle"
+    },
+    "menu_famille_protection": {
+      "textures": "textures/items/menu_famille_protection"
+    },
+    "menu_famille_deplacement": {
+      "textures": "textures/items/menu_famille_deplacement"
+    },
+    "menu_famille_invocation": {
+      "textures": "textures/items/menu_famille_invocation"
+    },
+    "menu_famille_utilitaire": {
+      "textures": "textures/items/menu_famille_utilitaire"
+    },
+    "menu_famille_farce": {
+      "textures": "textures/items/menu_famille_farce"
     }
   }
 }
