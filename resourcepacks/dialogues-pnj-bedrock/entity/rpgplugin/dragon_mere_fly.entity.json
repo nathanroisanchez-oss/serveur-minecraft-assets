@@ -4,7 +4,8 @@
   "description": {
    "identifier": "rpgplugin:dragon_mere_fly",
    "materials": {
-    "default": "entity_emissive_alpha"
+    "default": "entity_alphatest",
+    "lueur": "entity_emissive_alpha"
    },
    "textures": {
     "default": "textures/entity/rpgplugin/dragon_mere"
@@ -20,6 +21,7 @@
     "deploy": "animation.rpgplugin.dragon_mere.deploy",
     "fold": "animation.rpgplugin.dragon_mere.fold",
     "bite": "animation.rpgplugin.dragon_mere.bite",
+    "roar": "animation.rpgplugin.dragon_mere.roar",
     "death": "animation.rpgplugin.dragon_mere.death",
     "combat": "animation.rpgplugin.dragon_mere.combat"
    },
@@ -29,7 +31,7 @@
     ]
    },
    "render_controllers": [
-    "controller.render.default"
+    "controller.render.rpgplugin.dragon_mere"
    ]
   }
  }
