@@ -1982,6 +1982,17 @@
           "allow_offhand": false,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:menu_sort_lames",
+        "bedrock_identifier": "rpgplugin:menu_sort_lames",
+        "display_name": "Lames gardiennes",
+        "bedrock_options": {
+          "icon": "menu_sort_lames",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [

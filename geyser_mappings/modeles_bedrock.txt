@@ -122,3 +122,5 @@ vipere_foret
 vipere_jungle
 wendigo
 dos_balai
+dos_epees
+dos_epee

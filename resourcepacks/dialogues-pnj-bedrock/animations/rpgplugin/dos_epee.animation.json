@@ -1,0 +1,1 @@
+{"format_version": "1.8.0", "animations": {"animation.rpgplugin.dos_epee.pose": {"loop": true, "bones": {"racine": {"position": ["0", "16 * query.property('rpgplugin:dy')", "16 * query.property('rpgplugin:dz')"]}, "epee": {"rotation": ["query.property('rpgplugin:vol') > 0.001 ? query.property('rpgplugin:vol') * 180 - 90 : 0", "0", "0"]}}}}}

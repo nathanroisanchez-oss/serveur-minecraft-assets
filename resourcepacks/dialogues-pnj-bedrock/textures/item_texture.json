@@ -502,6 +502,9 @@
     },
     "menu_famille_farce": {
       "textures": "textures/items/menu_famille_farce"
+    },
+    "menu_sort_lames": {
+      "textures": "textures/items/menu_sort_lames"
     }
   }
 }
