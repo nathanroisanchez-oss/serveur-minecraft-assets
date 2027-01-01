@@ -1259,6 +1259,26 @@
      }
     }
    }
+  },
+  "animation.rpgplugin.dirigeable.idle": {
+   "loop": true,
+   "animation_length": 4,
+   "bones": {
+    "corps": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "4.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
   }
  }
 }

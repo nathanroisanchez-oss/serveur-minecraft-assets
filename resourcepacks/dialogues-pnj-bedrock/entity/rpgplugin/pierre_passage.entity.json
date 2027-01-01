@@ -13,10 +13,15 @@
     "default": "geometry.rpgplugin.pierre_passage"
    },
    "animations": {
-    "active": "animation.rpgplugin.pierre_passage.active"
+    "active": "animation.rpgplugin.pierre_passage.active",
+    "idle": "animation.rpgplugin.pierre_passage.idle"
    },
    "scripts": {
-    "animate": []
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     }
+    ]
    },
    "render_controllers": [
     "controller.render.default"

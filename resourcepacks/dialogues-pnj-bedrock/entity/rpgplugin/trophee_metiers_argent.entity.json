@@ -12,9 +12,15 @@
    "geometry": {
     "default": "geometry.rpgplugin.trophee_metiers_argent"
    },
-   "animations": {},
+   "animations": {
+    "idle": "animation.rpgplugin.trophee_metiers_argent.idle"
+   },
    "scripts": {
-    "animate": []
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     }
+    ]
    },
    "render_controllers": [
     "controller.render.default"

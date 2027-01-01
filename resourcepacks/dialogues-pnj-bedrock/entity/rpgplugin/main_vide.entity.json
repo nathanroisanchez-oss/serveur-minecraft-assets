@@ -23,9 +23,6 @@
      {
       "idle": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed <= 0.02"
      },
-     {
-      "walk": "query.property('rpgplugin:dz') < 0.5 && query.modified_move_speed > 0.02"
-     },
      "gestes"
     ]
    },

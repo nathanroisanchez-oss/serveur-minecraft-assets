@@ -12,9 +12,15 @@
    "geometry": {
     "default": "geometry.rpgplugin.poubelle"
    },
-   "animations": {},
+   "animations": {
+    "idle": "animation.rpgplugin.poubelle.idle"
+   },
    "scripts": {
-    "animate": []
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     }
+    ]
    },
    "render_controllers": [
     "controller.render.default"

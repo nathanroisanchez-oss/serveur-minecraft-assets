@@ -15,10 +15,15 @@
    "animations": {
     "vol": "animation.rpgplugin.dirigeable.vol",
     "largage": "animation.rpgplugin.dirigeable.largage",
-    "pose": "animation.rpgplugin.dirigeable.pose"
+    "pose": "animation.rpgplugin.dirigeable.pose",
+    "idle": "animation.rpgplugin.dirigeable.idle"
    },
    "scripts": {
-    "animate": []
+    "animate": [
+     {
+      "idle": "query.modified_move_speed <= 0.02"
+     }
+    ]
    },
    "render_controllers": [
     "controller.render.default"

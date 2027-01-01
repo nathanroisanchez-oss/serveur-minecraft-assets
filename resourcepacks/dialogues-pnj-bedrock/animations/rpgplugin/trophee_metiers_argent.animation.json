@@ -1,4 +1,25 @@
 {
  "format_version": "1.8.0",
- "animations": {}
+ "animations": {
+  "animation.rpgplugin.trophee_metiers_argent.idle": {
+   "loop": true,
+   "animation_length": 4,
+   "bones": {
+    "socle": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "4.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  }
+ }
 }

@@ -1,4 +1,25 @@
 {
  "format_version": "1.8.0",
- "animations": {}
+ "animations": {
+  "animation.rpgplugin.poubelle_ouverte.idle": {
+   "loop": true,
+   "animation_length": 4,
+   "bones": {
+    "corps": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "4.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  }
+ }
 }
