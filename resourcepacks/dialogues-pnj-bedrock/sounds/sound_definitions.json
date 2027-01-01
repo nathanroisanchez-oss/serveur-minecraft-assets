@@ -7909,6 +7909,36 @@
       "sounds": [
         "sounds/pnjvoix/davy_metier_epreuve"
       ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.pas_encore_l_heure.propose": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_pas_encore_propose"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.pas_encore_l_heure.refus": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_pas_encore_refus"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.pas_encore_l_heure.rappel": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_pas_encore_rappel"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.pas_encore_l_heure.recompense": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_pas_encore_recompense"
+      ]
+    },
+    "pnjvoix:pnj.maomaolapothicaire.pas_encore_l_heure.terminee": {
+      "category": "master",
+      "sounds": [
+        "sounds/pnjvoix/maomao_pas_encore_terminee"
+      ]
     }
   }
 }
