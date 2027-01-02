@@ -2576,6 +2576,127 @@
           "allow_offhand": false,
           "display_handheld": false
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_sept",
+        "bedrock_identifier": "rpgplugin:machine_sept",
+        "display_name": "7",
+        "bedrock_options": {
+          "icon": "machine_sept",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_sept_sombre",
+        "bedrock_identifier": "rpgplugin:machine_sept_sombre",
+        "display_name": "7",
+        "bedrock_options": {
+          "icon": "machine_sept_sombre",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_cloche",
+        "bedrock_identifier": "rpgplugin:machine_cloche",
+        "display_name": "Cloche",
+        "bedrock_options": {
+          "icon": "machine_cloche",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_cloche_sombre",
+        "bedrock_identifier": "rpgplugin:machine_cloche_sombre",
+        "display_name": "Cloche",
+        "bedrock_options": {
+          "icon": "machine_cloche_sombre",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_cerises",
+        "bedrock_identifier": "rpgplugin:machine_cerises",
+        "display_name": "Cerises",
+        "bedrock_options": {
+          "icon": "machine_cerises",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_cerises_sombre",
+        "bedrock_identifier": "rpgplugin:machine_cerises_sombre",
+        "display_name": "Cerises",
+        "bedrock_options": {
+          "icon": "machine_cerises_sombre",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_citron",
+        "bedrock_identifier": "rpgplugin:machine_citron",
+        "display_name": "Citron",
+        "bedrock_options": {
+          "icon": "machine_citron",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_citron_sombre",
+        "bedrock_identifier": "rpgplugin:machine_citron_sombre",
+        "display_name": "Citron",
+        "bedrock_options": {
+          "icon": "machine_citron_sombre",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_fleche_d",
+        "bedrock_identifier": "rpgplugin:machine_fleche_d",
+        "display_name": "Ligne de gain",
+        "bedrock_options": {
+          "icon": "machine_fleche_d",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_fleche_g",
+        "bedrock_identifier": "rpgplugin:machine_fleche_g",
+        "display_name": "Ligne de gain",
+        "bedrock_options": {
+          "icon": "machine_fleche_g",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:machine_aide",
+        "bedrock_identifier": "rpgplugin:machine_aide",
+        "display_name": "Combinaisons gagnantes",
+        "bedrock_options": {
+          "icon": "machine_aide",
+          "allow_offhand": false,
+          "display_handheld": false
+        }
       }
     ],
     "minecraft:snowball": [

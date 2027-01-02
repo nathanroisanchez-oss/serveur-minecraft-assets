@@ -664,6 +664,39 @@
     },
     "carte_dos": {
       "textures": "textures/items/carte_dos"
+    },
+    "machine_sept": {
+      "textures": "textures/items/machine_sept"
+    },
+    "machine_sept_sombre": {
+      "textures": "textures/items/machine_sept_sombre"
+    },
+    "machine_cloche": {
+      "textures": "textures/items/machine_cloche"
+    },
+    "machine_cloche_sombre": {
+      "textures": "textures/items/machine_cloche_sombre"
+    },
+    "machine_cerises": {
+      "textures": "textures/items/machine_cerises"
+    },
+    "machine_cerises_sombre": {
+      "textures": "textures/items/machine_cerises_sombre"
+    },
+    "machine_citron": {
+      "textures": "textures/items/machine_citron"
+    },
+    "machine_citron_sombre": {
+      "textures": "textures/items/machine_citron_sombre"
+    },
+    "machine_fleche_d": {
+      "textures": "textures/items/machine_fleche_d"
+    },
+    "machine_fleche_g": {
+      "textures": "textures/items/machine_fleche_g"
+    },
+    "machine_aide": {
+      "textures": "textures/items/machine_aide"
     }
   }
 }
