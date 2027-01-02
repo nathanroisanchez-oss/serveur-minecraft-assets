@@ -2850,6 +2850,48 @@
         "components": {
           "minecraft:max_stack_size": 16
         }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:boisson_pluie_or",
+        "bedrock_identifier": "rpgplugin:boisson_pluie_or",
+        "display_name": "Pluie d'or",
+        "bedrock_options": {
+          "icon": "boisson_pluie_or",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:boisson_groin",
+        "bedrock_identifier": "rpgplugin:boisson_groin",
+        "display_name": "Groin-Groin",
+        "bedrock_options": {
+          "icon": "boisson_groin",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "rpgplugin:boisson_nuage",
+        "bedrock_identifier": "rpgplugin:boisson_nuage",
+        "display_name": "Petit Nuage",
+        "bedrock_options": {
+          "icon": "boisson_nuage",
+          "allow_offhand": true,
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:max_stack_size": 1
+        }
       }
     ],
     "minecraft:clay_ball": [

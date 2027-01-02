@@ -697,6 +697,15 @@
     },
     "machine_aide": {
       "textures": "textures/items/machine_aide"
+    },
+    "boisson_pluie_or": {
+      "textures": "textures/items/boisson_pluie_or"
+    },
+    "boisson_groin": {
+      "textures": "textures/items/boisson_groin"
+    },
+    "boisson_nuage": {
+      "textures": "textures/items/boisson_nuage"
     }
   }
 }
